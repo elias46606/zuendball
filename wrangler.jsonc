@@ -3,12 +3,10 @@
   "name": "zuendball",
   "main": "server/index.ts",
   "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./dist",
-    "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
-  },
+  "workers_dev": true,
+  "preview_urls": false,
+  // Die Seite steckt als eine Datei im Server (dist-einzel/index.html, vorher `npm run einzeldatei`).
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": false }],
   "durable_objects": { "bindings": [{ "name": "RAUM", "class_name": "RaumDO" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RaumDO"] }],
   "observability": { "enabled": false }

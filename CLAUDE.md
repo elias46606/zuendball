@@ -52,7 +52,8 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
 - `npm test` – Vitest
 - `npm run typen` – Typprüfung (Seite und Server)
-- `npm run server` – baut die Seite und startet Seite + Server lokal mit `wrangler dev` auf http://127.0.0.1:8787 (Raum-Link: `/r/CODE`). Für Vite mit Hot Reload: `npm run dev` zusätzlich, `/api` wird an 8787 weitergereicht.
+- `npm run veroeffentlichen` – Einzeldatei bauen und mit `wrangler deploy` hochladen (nur mit Okay des Auftraggebers; hier mit `CLOUDFLARE_API_TOKEN=proxy-injected CLOUDFLARE_ACCOUNT_ID=3f41f92ae7a0bcda6f3798f0e504c091 WRANGLER_SEND_METRICS=false`, der echte Token kommt vom Proxy)
+- `npm run server` – baut die Einzeldatei und startet Seite + Server lokal mit `wrangler dev` auf http://127.0.0.1:8787 (Raum-Link: `/r/CODE`). Für Vite mit Hot Reload: `npm run dev` zusätzlich, `/api` wird an 8787 weitergereicht.
 - `node tools/pruef/netz.mjs` – Server ohne Browser: Raum, zwei Leute + Bot, Wegfall/Rückkehr, Spiel bis Abpfiff
 - `node tools/pruef/mehr.mjs <ordner>` – drei Browser (Chromium, WebKit, Chromium 390×400): aufmachen, per Link und per Code rein, Neuladen mitten im Spiel, Bilder
 - `node tools/pruef/zehn.mjs <ordner>` – zehn Leute auf dem Platz, Bilder bei 844 und 400
@@ -99,4 +100,5 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-16: Vorschlag und Auswahl bei „meinst du“/„welcher?“ gehen nur an den Spieler selbst (sind Antworten); Mittippen wird nur von dem gezeigt, der dran ist.
 - 2026-12-16: Server-Herzschlag: Handy schickt alle 20 s „ping“, das Durable Object antwortet automatisch ohne aufzuwachen; nach Sperre/App-Wechsel klopft das Handy an und verbindet neu, wenn nichts zurückkommt.
 - 2026-12-16: Leerer Raum (niemand verbunden) wird nach 6 h gelöscht.
-- Noch nicht online: Veröffentlichen braucht ein Cloudflare-Konto des Auftraggebers und sein ausdrückliches Okay.
+- 2026-12-16: Online auf Wunsch des Auftraggebers: https://zuendball.elihesse2008.workers.dev (Cloudflare Free, Worker „zuendball“).
+- 2026-12-16: Die Seite steckt als Einzeldatei im Worker (Text-Modul), nicht als Workers Assets: der Asset-Upload braucht einen eigenen Upload-Schlüssel, den der Proxy dieser Umgebung durch den API-Token ersetzt (401). Seite mit ETag + no-cache, damit Updates sofort ankommen.

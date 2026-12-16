@@ -11,7 +11,8 @@
     "stills": "node tools/stills.mjs",
     "einzeldatei": "tsc --noEmit && vite build -c vite.einzel.config.ts",
     "typen": "tsc --noEmit && tsc -p server --noEmit",
-    "server": "vite build && wrangler dev --port 8787 --ip 127.0.0.1"
+    "server": "npm run einzeldatei && wrangler dev --port 8787 --ip 127.0.0.1",
+    "veroeffentlichen": "npm run einzeldatei && wrangler deploy"
   },
   "dependencies": {
     "phaser": "^4.3.0"

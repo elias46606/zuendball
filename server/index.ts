@@ -5,8 +5,19 @@ import { DurableObject } from 'cloudflare:workers';
 import { Raum, type Raus, type RaumStand } from '../shared/raum';
 import { FRAGEN, NAMEN } from '../shared/daten';
 import { CODE_ZEICHEN, istCode, type VomHandy } from '../shared/protokoll';
+// Die ganze Seite als eine Datei (Bilder, Schriften, Skript eingebettet)
+import SEITE from '../dist-einzel/index.html';
 
-interface Env { RAUM: DurableObjectNamespace<RaumDO>; ASSETS: Fetcher }
+let seitenTag = '';
+async function etag() {
+  if (!seitenTag) {
+    const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(SEITE));
+    seitenTag = '"' + Array.from(new Uint8Array(h).slice(0, 12), (b) => b.toString(16).padStart(2, '0')).join('') + '"';
+  }
+  return seitenTag;
+}
+
+interface Env { RAUM: DurableObjectNamespace<RaumDO> }
 
 const json = (x: unknown, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 
@@ -36,7 +47,12 @@ export default {
       return env.RAUM.get(env.RAUM.idFromName(code)).fetch(req);
     }
     if (url.pathname.startsWith('/api/')) return json({ fehler: 'unbekannt' }, 404);
-    return env.ASSETS.fetch(req);
+    // Jede andere Adresse (/, /r/CODE) ist die Seite
+    if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Nur GET', { status: 405 });
+    const tag = await etag();
+    const kopf = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', etag: tag, 'x-content-type-options': 'nosniff', 'referrer-policy': 'no-referrer' };
+    if (req.headers.get('if-none-match') === tag) return new Response(null, { status: 304, headers: kopf });
+    return new Response(req.method === 'HEAD' ? null : SEITE, { headers: kopf });
   },
 } satisfies ExportedHandler<Env>;
 
