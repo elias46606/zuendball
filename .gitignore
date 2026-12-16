@@ -4,3 +4,4 @@ dist
 art-quellen/*.png
 referenz-topbinz/
 *.log
+__pycache__/
