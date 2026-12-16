@@ -7,6 +7,7 @@ import '@fontsource/alfa-slab-one';
 import './styles/basis.css';
 import './styles/look-a.css';
 import './styles/spiel.css';
+import { lies, schreib } from './spiel/speicher';
 import { Spiel, type Figur, type BlasenArt } from './scene/Spiel';
 import { LokalerRaum } from './spiel/lokal';
 import { BOTS, ICH_AUSSEHEN } from './spiel/kader';
@@ -35,7 +36,7 @@ if (import.meta.env.DEV && new URLSearchParams(location.search).get('test') === 
 const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
-let meinName = localStorage.getItem('zb-name') || '';
+let meinName = lies('zb-name') || '';
 let szene: Spiel | null = null;
 let game: Phaser.Game | null = null;
 let raum: LokalerRaum | null = null;
@@ -349,7 +350,7 @@ function neuesSpiel() {
 $('.bereit').addEventListener('click', () => {
   entsperren();
   meinName = nameFeld.value.trim().slice(0, 14) || 'Neuling';
-  localStorage.setItem('zb-name', meinName);
+  schreib('zb-name', meinName);
   // Fokus jetzt setzen (iPhone: nur im Tipp erlaubt) und das ganze Spiel über halten
   input.focus();
   $('.start').hidden = true;

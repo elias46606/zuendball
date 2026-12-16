@@ -1,15 +1,17 @@
 // Alle Geräusche werden im Browser erzeugt (WebAudio), keine fremden Dateien.
 // Ton erst nach einem Tipp (iPhone-Regel). Alles Wichtige ist auch sichtbar.
 
+import { lies, schreib } from './speicher';
+
 let ctx: AudioContext | null = null;
 let haupt: GainNode | null = null;
 let zischen: { src: AudioBufferSourceNode; g: GainNode; f: BiquadFilterNode } | null = null;
-let an = localStorage.getItem('zb-ton') !== 'aus';
+let an = lies('zb-ton') !== 'aus';
 
 export const tonAn = () => an;
 export function setzeTon(x: boolean) {
   an = x;
-  localStorage.setItem('zb-ton', x ? 'an' : 'aus');
+  schreib('zb-ton', x ? 'an' : 'aus');
   if (haupt && ctx) haupt.gain.setTargetAtTime(x ? 0.9 : 0, ctx.currentTime, 0.02);
 }
 
