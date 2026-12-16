@@ -1,4 +1,4 @@
-// Etappe 2: eine Übungsrunde gegen drei Bots, Look A.
+// Zündball, Look A: Start, Kabine, Spiel. Der Raum (Server oder Übung im Browser) sagt, was passiert.
 import Phaser from 'phaser';
 import '@fontsource/atkinson-hyperlegible-next/500.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
@@ -9,15 +9,17 @@ import './styles/look-a.css';
 import './styles/spiel.css';
 import { lies, schreib } from './spiel/speicher';
 import { Spiel, type Figur, type BlasenArt } from './scene/Spiel';
-import { LokalerRaum } from './spiel/lokal';
-import { BOTS, ICH_AUSSEHEN } from './spiel/kader';
+import { figur } from './spiel/kader';
+import { figurSVG } from './art/figure';
+import platzBild from './assets/platz-a.jpg';
+import { online, uebung, neuerRaum, serverDa, type Verbindung, type Status } from './netz/verbindung';
 import { TON, entsperren, setzeTon, tonAn } from './spiel/ton';
 import { FRAGEN, NAMEN } from '../shared/daten';
 import { baueVorschlagIndex, vorschlaege, type VorschlagIndex } from '../shared/logik/erkennen';
-import { seltenheit, type AnHandy, type SpielerInfo } from '../shared/protokoll';
+import { seltenheit, istCode, type AnHandy, type SpielerInfo, type VomHandy } from '../shared/protokoll';
 import type { Art } from '../shared/logik/typen';
 
-const ICH = 'ich';
+let ICH = '';
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T;
 const app = $('#app');
 const input = $<HTMLInputElement>('#antwort');
@@ -28,18 +30,17 @@ const lunte = $('.lunte');
 const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dpr = Math.min(3, window.devicePixelRatio || 1);
 
-// Reihenfolge der Fragen: von Stammtisch zu Kenner
-const FOLGE = ['wm2014-kader', 'wm2022-teilnehmer', 'deutsche-meister', 'bl-torschuetzenkoenige', 'ballon-dor'];
-const fragen = FOLGE.map((id) => FRAGEN.find((f) => f.id === id)!);
-// Nur beim Entwickeln: ?test=leer spielt mit einer Mini-Frage, um "leer gespielt" zu sehen
-if (import.meta.env.DEV && new URLSearchParams(location.search).get('test') === 'leer') fragen[0] = { ...fragen[0], antworten: fragen[0].antworten.slice(0, 3) };
 const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
 let meinName = lies('zb-name') || '';
 let szene: Spiel | null = null;
 let game: Phaser.Game | null = null;
-let raum: LokalerRaum | null = null;
+let verb: Verbindung | null = null;
+let spielNr = -1;
+let kab: Extract<AnHandy, { t: 'kabine' }> | null = null;
+let imRaum = false;
+let bereit = false; // in der Kabine „Bereit“ getippt: Feld hat Fokus, Tastatur bleibt offen
 let laeuft = false;
 let dran = '';
 let art: Art = 'person';
@@ -75,25 +76,33 @@ window.addEventListener('resize', masse);
 
 // ---------- Szene ----------
 
-function figuren(): Figur[] {
-  const ich: Figur = { id: ICH, name: meinName, aussehen: ICH_AUSSEHEN, herzen: 3, herzenMax: 3, ich: true };
-  return [ich, ...BOTS.map((b) => ({ id: b.id, name: b.name, aussehen: b.aussehen, herzen: 3, herzenMax: 3 }))];
+function figurenAus(sp: SpielerInfo[]): Figur[] {
+  return sp.map((x) => ({ id: x.id, name: x.name, aussehen: figur(x.figur), herzen: x.herzen, herzenMax: x.herzenMax, ich: x.id === ICH }));
 }
 
-function starteSzene(): Promise<void> {
+function warteAufSzene(fertig: () => void) {
+  const s = game!.scene.getScene('Spiel') as Spiel | null;
+  if (s && s.sys.settings.status === Phaser.Scenes.RUNNING) { szene = s; fertig(); } else setTimeout(() => warteAufSzene(fertig), 40);
+}
+
+/** Szene für ein neues Spiel bauen (beim ersten Mal das Phaser-Spiel anlegen). */
+function baueSzene(sp: SpielerInfo[]): Promise<void> {
   return new Promise((fertig) => {
+    app.classList.remove('vor-dem-spiel');
     const { W, H } = masse();
-    game = new Phaser.Game({
-      type: Phaser.WEBGL, parent: 'buehne', backgroundColor: '#2f5a24',
-      scale: { mode: Phaser.Scale.NONE, width: W * dpr, height: H * dpr, zoom: 1 / dpr },
-      banner: false, scene: [],
-    });
-    game.scene.add('Spiel', Spiel, true, { figuren: figuren(), dpr, flaeche: flaeche(), reduziert });
-    const warte = () => {
-      const s = game!.scene.getScene('Spiel') as Spiel;
-      if (s && s.sys.settings.status === Phaser.Scenes.RUNNING) { szene = s; fertig(); } else setTimeout(warte, 50);
-    };
-    warte();
+    const daten = { figuren: figurenAus(sp), dpr, flaeche: flaeche(), reduziert };
+    szene = null;
+    if (!game) {
+      game = new Phaser.Game({
+        type: Phaser.WEBGL, parent: 'buehne', backgroundColor: '#2f5a24',
+        scale: { mode: Phaser.Scale.NONE, width: W * dpr, height: H * dpr, zoom: 1 / dpr },
+        banner: false, scene: [],
+      });
+      game.scene.add('Spiel', Spiel, true, daten);
+    } else {
+      game.scene.getScene('Spiel')!.scene.restart(daten);
+    }
+    setTimeout(() => warteAufSzene(fertig), 40);
   });
 }
 
@@ -134,10 +143,11 @@ function herzSVG(voll: boolean) {
 
 input.addEventListener('input', () => {
   zeigeVorschlaege();
-  raum?.vomHandy({ t: 'tippe', text: input.value });
+  sende({ t: 'tippe', text: input.value });
 });
 
 form.addEventListener('submit', (e) => { e.preventDefault(); schiessen(); });
+function sende(m: VomHandy) { verb?.senden(m); }
 
 function schiessen() {
   const text = input.value.trim();
@@ -150,13 +160,15 @@ function schiessen() {
   // sofort ausholen, bevor der Spielleiter antwortet
   szene?.ausholen(ICH);
   TON.kick();
-  raum?.vomHandy({ t: 'antwort', text });
+  sende({ t: 'antwort', text });
 }
 
 // Fokus halten: jeder Tipp irgendwo holt das Feld zurück
-document.addEventListener('pointerup', () => { if (laeuft && document.activeElement !== input) input.focus({ preventScroll: true }); });
+document.addEventListener('pointerup', (e) => {
+  if ((laeuft || bereit) && document.activeElement !== input && !(e.target as HTMLElement).closest('input, .start')) input.focus({ preventScroll: true });
+});
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible' && laeuft) {
+  if (document.visibilityState === 'visible' && (laeuft || bereit)) {
     $('.zurueck').hidden = document.activeElement === input;
     masse();
   }
@@ -191,13 +203,14 @@ requestAnimationFrame(uhr);
 // ---------- Ereignisse vom Spielleiter ----------
 
 function name(id: string) { return id === ICH ? 'Du' : namen.get(id) ?? id; }
+const meinNameImSpiel = () => namen.get(ICH) ?? meinName;
 
 function setzeSpieler(sp: SpielerInfo[]) {
-  for (const s of sp) szene?.setzeHerzen(s.id, s.herzen);
+  for (const s of sp) { szene?.setzeHerzen(s.id, s.herzen); namen.set(s.id, s.name); }
 }
 
 async function ereignis(e: AnHandy) {
-  if (!szene) return;
+  if (!szene || !dabei) return;
   switch (e.t) {
     case 'runde': {
       rundeAktiv = true; rundeNr = e.runde;
@@ -209,6 +222,10 @@ async function ereignis(e: AnHandy) {
       $('.stufe').textContent = STUFE[e.frage.stufe];
       $('.frage-text').textContent = e.frage.text;
       $('.genannt').innerHTML = '';
+      if (e.nachholen) {
+        rundeSeit = performance.now() - e.nachholen.seitMs;
+        for (const n of e.nachholen.genannt) { const c = document.createElement('span'); c.textContent = n; $('.genannt').prepend(c); }
+      }
       $('.knall-text').classList.remove('an');
       $('.noch-moeglich').classList.remove('an');
       lunte.classList.remove('aus');
@@ -218,7 +235,9 @@ async function ereignis(e: AnHandy) {
       szene.neuerBall(e.dran, e.dran === ICH);
       setzeIchDran(e.dran === ICH);
       masse();
-      melde(e.dran === ICH ? 'Du hast Anstoß.' : `${esc(name(e.dran))} hat Anstoß.`);
+      for (const x of e.spieler) szene.setzeStatus(x.id, x.weg, x.herzen <= 0);
+      if (e.nachholen) melde('Wieder drin.');
+      else melde(e.dran === ICH ? 'Du hast Anstoß.' : `${esc(name(e.dran))} hat Anstoß.`);
       if (e.dran === ICH) TON.dran();
       zeigeVorschlaege();
       break;
@@ -245,10 +264,27 @@ async function ereignis(e: AnHandy) {
       TON.annahme();
       if (dran === e.an) {
         setzeIchDran(e.an === ICH);
-        if (e.an === ICH) { TON.dran(); zeigeVorschlaege(); }
+        if (e.an === ICH) { TON.dran(); zeigeVorschlaege(); if (input.value) sende({ t: 'tippe', text: input.value }); }
       }
       break;
     }
+    case 'weiter': {
+      szene.blase(e.von, 'weg', 'info', undefined, 1600);
+      dran = e.an;
+      setzeIchDran(false);
+      szene.setzeDran(e.an, e.an === ICH);
+      await szene.passe(e.von, e.an, false);
+      if (dran === e.an) {
+        setzeIchDran(e.an === ICH);
+        melde(e.an === ICH ? `${esc(name(e.von))} ist weg – Ball zu dir.` : `${esc(name(e.von))} ist weg – Ball zu ${esc(name(e.an))}.`);
+        if (e.an === ICH) { TON.dran(); zeigeVorschlaege(); if (input.value) sende({ t: 'tippe', text: input.value }); }
+      }
+      break;
+    }
+    case 'leute':
+      setzeSpieler(e.spieler);
+      for (const x of e.spieler) szene.setzeStatus(x.id, x.weg, x.herzen <= 0 && x.weg);
+      break;
     case 'fehler': {
       const grund = { doppelt: 'war schon', passtnicht: 'passt nicht', unbekannt: 'kenn ich nicht', meinstdu: 'meinst du …?', mehrdeutig: 'welcher?', leer: '' }[e.grund];
       if (e.id === ICH) {
@@ -260,9 +296,9 @@ async function ereignis(e: AnHandy) {
           vorschlagBox.append(knopf(`${e.vorschlag}?`, () => { input.value = e.vorschlag!; schiessen(); }));
         } else if (e.grund === 'mehrdeutig' && e.kandidaten) {
           melde('<b>Welchen meinst du?</b>', true, 4000);
-          for (const k of e.kandidaten) vorschlagBox.append(knopf(k.name, () => raum?.vomHandy({ t: 'wahl', idx: k.idx }), k.schon ? 'schon' : ''));
+          for (const k of e.kandidaten) vorschlagBox.append(knopf(k.name, () => sende({ t: 'wahl', idx: k.idx }), k.schon ? 'schon' : ''));
         } else {
-          const wer = e.grund === 'doppelt' && e.wer ? ` (${esc(e.wer === namen.get(ICH) ? 'du selbst' : e.wer)})` : '';
+          const wer = e.grund === 'doppelt' && e.wer ? ` (${esc(e.wer === meinNameImSpiel() ? 'du selbst' : e.wer)})` : '';
           melde(`<b>${grund}</b>${wer} · ${esc(e.spruch)}`, true);
         }
         input.select();
@@ -324,55 +360,216 @@ async function ereignis(e: AnHandy) {
       $('.noch-moeglich').classList.remove('an');
       const liste = [...e.spieler].sort((a, b) => b.herzen - a.herzen);
       $('.ende-spruch').textContent = e.spruch;
-      $('.tabelle').innerHTML = liste.map((s) => `<li><span>${esc(s.id === ICH ? `${meinName} (du)` : s.name)}</span><span>${Array.from({ length: s.herzenMax }, (_, i) => herzSVG(i < s.herzen)).join('')}</span></li>`).join('');
+      $('.tabelle').innerHTML = liste.map((s) => `<li><span>${esc(s.id === ICH ? `${meinNameImSpiel()} (du)` : s.name)}</span><span>${Array.from({ length: s.herzenMax }, (_, i) => herzSVG(i < s.herzen)).join('')}</span></li>`).join('');
       $('.ende').hidden = false;
+      $('.nochmal').textContent = verb?.online ? 'Zurück in die Kabine' : 'Nochmal';
       input.blur();
       break;
     }
   }
 }
 
+// ---------- Nachrichten vom Raum ----------
+
+let szeneBereit: Promise<void> = Promise.resolve();
+let dabei = false; // spiele ich in diesem Spiel mit (oder schaue ich nur zu)?
+
+function empfange(e: AnHandy) {
+  switch (e.t) {
+    case 'willkommen':
+      ICH = e.id;
+      if (verb?.online) history.replaceState(null, '', `/r/${e.code}`);
+      return;
+    case 'abgelehnt':
+      zeigeStart(e.text);
+      return;
+    case 'kabine':
+      kab = e;
+      zeigeKabine();
+      return;
+    case 'anpfiff': {
+      dabei = e.spieler.some((x) => x.id === ICH);
+      if (!dabei) return;
+      if (e.spiel === spielNr && szene) return; // Stand nachgeholt, Szene steht schon
+      spielNr = e.spiel;
+      namen = new Map(e.spieler.map((x) => [x.id, x.name]));
+      laeuft = true;
+      $('.ende').hidden = true; $('.kabine').hidden = true; $('.start').hidden = true;
+      $('.frage-text').textContent = 'Anpfiff!';
+      $('.runde').textContent = 'Gleich geht’s los';
+      $('.genannt').innerHTML = '';
+      szeneBereit = baueSzene(e.spieler).then(() => { $('.zurueck').hidden = document.activeElement === input; });
+      return;
+    }
+  }
+  if (e.t === 'ende') laeuft = false;
+  szeneBereit.then(() => ereignis(e));
+}
+
+function status(s: Status) {
+  $('.netz').hidden = !(s === 'weg' || (s === 'verbinde' && imRaum && ICH !== ''));
+}
+
+// ---------- Kabine ----------
+
+const avatare = new Map<number, string>();
+function avatar(i: number) {
+  if (!avatare.has(i)) avatare.set(i, 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(figurSVG(figur(i), { pose: 'stehen', ansicht: 'vorne', stil: 'kreis', blick: 0 })));
+  return avatare.get(i)!;
+}
+
+function zeigeKabine() {
+  if (!kab || !verb?.online) return;
+  const k = kab;
+  const ich = k.leute.find((l) => l.id === ICH);
+  const chef = k.chef === ICH;
+  $('.k-code').textContent = k.code;
+  $('.k-leute').innerHTML = k.leute.map((l) => `<li class="${l.verbunden ? '' : 'weg'}"><img alt="" src="${avatar(l.figur)}"><span class="n">${esc(l.name)}</span>${
+    l.id === ICH ? '<em>du</em>' : ''}${l.id === k.chef ? '<em>Chef</em>' : ''}${l.bot ? '<em class="bot">Bot</em>' : ''}${!l.verbunden && !l.bot ? '<em class="weg">weg</em>' : ''}${
+    chef && l.bot && k.phase === 'kabine' ? `<button class="raus" type="button" data-bot="${esc(l.id)}" aria-label="${esc(l.name)} raus">×</button>` : ''}</li>`).join('');
+  const mit = k.leute.filter((l) => l.bot || l.verbunden).length;
+  $('.k-chef').hidden = !chef || k.phase !== 'kabine';
+  const kb = $('.k-bereit');
+  kb.hidden = chef || k.phase !== 'kabine' || !!ich?.zuschauer;
+  kb.textContent = bereit ? 'Du bist bereit' : 'Bereit';
+  kb.classList.toggle('ist-bereit', bereit);
+  $<HTMLButtonElement>('.anpfiff').disabled = mit < 2;
+  $<HTMLButtonElement>('.bot-dazu').disabled = k.leute.length >= 10;
+  const chefName = k.leute.find((l) => l.id === k.chef)?.name ?? '';
+  $('.k-warten').textContent =
+    k.phase === 'spiel' && ich?.zuschauer ? `Läuft gerade${k.stand ? `: Runde ${k.stand.runde}/${k.stand.von}` : ''}. Du bist ab der nächsten Partie dabei.`
+    : k.phase === 'spiel' ? '' : k.phase === 'ende' ? 'Abpfiff. Gleich geht’s weiter.'
+    : chef ? (mit < 2 ? 'Mindestens zwei auf dem Platz. Link schicken oder Bot dazu.' : '') : bereit ? `Warten, bis ${chefName} anpfeift.` : 'Tipp auf Bereit, dann geht’s los, sobald angepfiffen ist.';
+  // Sichtbar, solange kein Spiel mit mir läuft und kein Abpfiff-Bild offen ist
+  const zeigen = k.phase === 'kabine' ? $('.ende').hidden : k.phase === 'spiel' ? !!ich?.zuschauer || !dabei : false;
+  if (k.phase === 'kabine') { laeuft = false; dabei = false; rundeAktiv = false; TON.zischen(0); }
+  $('.kabine').hidden = !zeigen;
+  if (zeigen) $('.start').hidden = true;
+}
+
+$('.k-leute').addEventListener('click', (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-bot]');
+  if (b) sende({ t: 'botweg', id: b.dataset.bot! });
+});
+$('.bot-dazu').addEventListener('click', () => sende({ t: 'bot' }));
+$('.k-bereit').addEventListener('click', () => { entsperren(); bereit = true; input.focus({ preventScroll: true }); zeigeKabine(); });
+$('.anpfiff').addEventListener('click', () => { entsperren(); bereit = true; input.focus({ preventScroll: true }); sende({ t: 'anpfiff' }); });
+$('.teilen').addEventListener('click', async () => {
+  if (!kab) return;
+  const url = `${location.origin}/r/${kab.code}`;
+  const b = $('.teilen');
+  try {
+    if (navigator.share) { await navigator.share({ title: 'Zündball', text: `Komm in die Kabine – Code ${kab.code}`, url }); return; }
+    await navigator.clipboard.writeText(url);
+    b.textContent = 'Link kopiert';
+  } catch (err) {
+    if ((err as Error).name === 'AbortError') return;
+    b.textContent = url.replace(/^https?:\/\//, '');
+  }
+  setTimeout(() => { b.textContent = 'Link schicken'; }, 2600);
+});
+$('.verlassen').addEventListener('click', () => {
+  verb?.schliessen(); verb = null; imRaum = false; kab = null; ICH = '';
+  history.replaceState(null, '', '/');
+  zeigeStart();
+});
+
 // ---------- Start ----------
 
 const nameFeld = $<HTMLInputElement>('#spitzname');
+const codeFeld = $<HTMLInputElement>('#code-feld');
 nameFeld.value = meinName;
+const einladung = (() => {
+  const m = location.pathname.match(/^\/r\/([A-Za-z]{4})\/?$/) ?? location.hash.match(/^#([A-Za-z]{4})$/);
+  const c = m?.[1].toUpperCase();
+  return c && istCode(c) ? c : '';
+})();
+let mitServer = false;
 
-function neuesSpiel() {
-  raum?.stopp();
-  namen = new Map([[ICH, meinName], ...BOTS.map((b) => [b.id, b.name] as [string, string])]);
-  const spieler = [{ id: ICH, name: meinName }, ...BOTS.map((b) => ({ id: b.id, name: b.name }))];
-  raum = new LokalerRaum(spieler, fragen, NAMEN, new Map(BOTS.map((b) => [b.id, b.profil])), ICH, (e) => void ereignis(e));
-  laeuft = true;
-  // Jule fängt an, dann Kofi, dann du: der Ball kommt schnell zu dir
-  setTimeout(() => raum!.start('jule'), 700);
-}
-
-$('.bereit').addEventListener('click', () => {
+function nimmName() {
   entsperren();
+  bereit = false;
   meinName = nameFeld.value.trim().slice(0, 14) || 'Neuling';
   schreib('zb-name', meinName);
-  // Fokus jetzt setzen (iPhone: nur im Tipp erlaubt) und das ganze Spiel über halten
-  input.focus();
+  // Fokus jetzt setzen (iPhone: nur im Tipp erlaubt) und bis zum Abpfiff halten
+  input.focus({ preventScroll: true });
+}
+
+function zeigeStart(fehler = '') {
+  $('.start').hidden = false; $('.kabine').hidden = true; $('.ende').hidden = true;
+  laeuft = false; imRaum = false;
+  $('.start-fehler').textContent = fehler;
+  const ein = !!einladung && !fehler;
+  $('.einladung').hidden = !ein; $('.allgemein').hidden = ein;
+  if (ein) $('.ein-code').textContent = einladung;
+  $('.kabine-rein').hidden = !ein || !mitServer;
+  $('.kabine-rein').textContent = lies('zb-platz-' + einladung) ? 'Zurück in die Kabine' : 'Rein in die Kabine';
+  $('.online-wahl').hidden = ein || !mitServer;
+  $('.nur-offline').hidden = mitServer;
+  const ueben = $('.ueben');
+  ueben.textContent = mitServer ? 'Erst üben – gegen drei Bots' : 'Bereit';
+  ueben.classList.toggle('leise-art', mitServer);
+  if (mitServer && !einladung) codeFeld.value = '';
+}
+
+function betrete(code: string) {
+  verb?.schliessen();
+  ICH = ''; kab = null; dabei = false; spielNr = -1; imRaum = true;
   $('.start').hidden = true;
-  const go = () => { neuesSpiel(); };
-  if (szene) go(); else starteSzene().then(go);
+  verb = online(code, () => meinName, { nachricht: empfange, status });
+}
+
+$('.aufmachen').addEventListener('click', async () => {
+  nimmName();
+  const b = $<HTMLButtonElement>('.aufmachen');
+  b.disabled = true; b.textContent = 'Kabine wird aufgeschlossen …';
+  try { betrete(await neuerRaum()); }
+  catch (err) { zeigeStart((err as Error).message || 'Server nicht erreichbar.'); }
+  finally { b.disabled = false; b.textContent = 'Raum aufmachen'; }
+});
+function codeRein() {
+  const c = codeFeld.value.trim().toUpperCase();
+  if (!istCode(c)) { $('.start-fehler').textContent = 'Der Code hat vier Buchstaben, z. B. KMBX.'; codeFeld.focus(); return; }
+  nimmName();
+  betrete(c);
+}
+$('.rein').addEventListener('click', codeRein);
+codeFeld.addEventListener('keydown', (e) => { if (e.key === 'Enter') codeRein(); });
+codeFeld.addEventListener('input', () => { codeFeld.value = codeFeld.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4); });
+$('.kabine-rein').addEventListener('click', () => { nimmName(); betrete(einladung); });
+
+$('.ueben').addEventListener('click', () => {
+  nimmName();
+  verb?.schliessen();
+  ICH = ''; kab = null; dabei = false; spielNr = -1; imRaum = false;
+  $('.start').hidden = true;
+  bereit = true;
+  verb = uebung(meinName, { nachricht: empfange, status });
 });
 
 $('.nochmal').addEventListener('click', () => {
   entsperren();
-  input.focus();
+  bereit = true;
+  input.focus({ preventScroll: true });
   $('.ende').hidden = true;
-  szene?.scene.restart({ figuren: figuren(), dpr, flaeche: flaeche(), reduziert });
-  const warte = () => {
-    const s = game!.scene.getScene('Spiel') as Spiel;
-    if (s.sys.settings.status === Phaser.Scenes.RUNNING) { szene = s; neuesSpiel(); } else setTimeout(warte, 50);
-  };
-  setTimeout(warte, 50);
+  if (verb?.online) {
+    if (kab?.phase === 'ende') sende({ t: 'kabine' });
+    else zeigeKabine();
+  } else {
+    verb?.schliessen();
+    ICH = ''; dabei = false; spielNr = -1;
+    verb = uebung(meinName, { nachricht: empfange, status });
+  }
 });
 
+app.classList.add('vor-dem-spiel');
+app.style.setProperty('--platz', `url(${platzBild})`);
+masse();
+zeigeStart();
+serverDa().then((ja) => { mitServer = ja; zeigeStart(); });
 document.fonts.ready.then(() => Promise.all([
   document.fonts.load('800 16px "Atkinson Hyperlegible Next"'), document.fonts.load('24px "Alfa Slab One"'),
-])).then(() => starteSzene());
+]));
 
 // Für Tests: Zugriff auf den Zustand
-(window as unknown as { zb: unknown }).zb = { get dran() { return dran; }, get laeuft() { return laeuft; } };
+(window as unknown as { zb: unknown }).zb = { get dran() { return dran; }, get laeuft() { return laeuft; }, get ich() { return ICH; }, get code() { return kab?.code ?? ''; } };

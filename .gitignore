@@ -6,3 +6,4 @@ referenz-topbinz/
 *.log
 __pycache__/
 dist-einzel
+.wrangler/

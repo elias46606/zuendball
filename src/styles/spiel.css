@@ -86,3 +86,67 @@
 .mit-tastatur .start { align-items: start; padding-top: 10px; }
 .mit-tastatur .tafel .regeln, .mit-tastatur .tafel .unter { display: none; }
 .mit-tastatur .tafel h1 { font-size: 32px; margin-bottom: 8px; }
+
+/* ---------- Etappe 3: Start, Kabine, Verbindung ---------- */
+.start, .ende, .kabine { position: absolute; inset: 0; z-index: 10; display: grid; place-items: center; padding: calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 14px); background: rgba(20, 34, 14, .38); overflow-y: auto; }
+.kabine[hidden] { display: none; }
+#app.vor-dem-spiel { background: #2f5a24 var(--platz) center top / cover no-repeat; }
+.tafel .haupt, .tafel .neben, .tafel .leise { display: block; width: 100%; font: 400 22px 'Alfa Slab One', serif; color: var(--ol); border: 3px solid var(--ol); border-radius: 12px; }
+.tafel .haupt { height: 58px; background: #f5e7b8; box-shadow: 0 5px 0 var(--ol); font-size: 24px; }
+.tafel .neben { height: 50px; background: #fffdf6; box-shadow: 0 4px 0 var(--ol); }
+.tafel .leise { height: 46px; margin-top: 12px; background: transparent; border-color: rgba(245,231,184,.55); color: #f5e7b8; font: 800 17px var(--text); }
+.tafel .haupt:active, .tafel .neben:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ol); }
+.tafel .haupt:disabled { opacity: .5; transform: none; box-shadow: 0 5px 0 var(--ol); }
+.tafel button:focus-visible, .tafel input:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.online-wahl { display: grid; gap: 12px; margin-bottom: 4px; }
+.online-wahl[hidden] { display: none; }
+.code-zeile { display: grid; grid-template-columns: minmax(0, 1fr) 110px; gap: 10px; }
+.code-zeile input { height: 50px; padding: 0 12px; font: 400 24px 'Alfa Slab One', serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ol); background: #fffdf6; border: 3px solid var(--ol); border-radius: 12px; box-shadow: 0 4px 0 var(--ol); outline: none; min-width: 0; }
+.code-zeile input::placeholder { letter-spacing: 0; color: #8a8270; font: 800 18px var(--text); }
+.start .ueben.leise-art { height: 46px; margin-top: 14px; background: transparent; border: 3px solid rgba(245,231,184,.55); color: #f5e7b8; font: 800 17px var(--text); box-shadow: none; }
+.tafel .hinweis { margin: 10px 0 0; font-size: 15px; color: rgba(255,255,255,.8); }
+.tafel .hinweis[hidden] { display: none; }
+.start-fehler { margin: 10px 0 0; min-height: 0; font-size: 16px; font-weight: 800; color: #ffd5c2; }
+.start-fehler:empty { display: none; }
+
+.k-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.code-gross { text-align: right; line-height: 1; }
+.code-gross span { display: block; font-size: 15px; font-weight: 800; color: rgba(245,231,184,.8); margin-bottom: 3px; }
+.code-gross b { font: 400 40px 'Alfa Slab One', serif; letter-spacing: .12em; color: #fffdf6; text-shadow: 0 3px 0 var(--ol); }
+.k-hinweis { margin: 8px 0 10px; font-size: 15px; color: rgba(255,255,255,.82); }
+.k-leute { list-style: none; margin: 0 0 14px; padding: 0; max-height: 46vh; overflow-y: auto; }
+.k-leute li { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 2px 2px; border-bottom: 1.5px dashed rgba(255,255,255,.28); font-size: 18px; font-weight: 800; }
+.k-leute img { width: 34px; height: 50px; object-fit: cover; object-position: top; flex: none; }
+.k-leute .n { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.k-leute em { font-style: normal; font-size: 15px; font-weight: 800; padding: 1px 8px; border-radius: 4px; border: 2px solid var(--ol); background: #f5e7b8; color: var(--ol); }
+.k-leute em.bot { background: #cfe0f4; } .k-leute em.weg { background: #e8c9bf; }
+.k-leute li.weg { opacity: .6; }
+.k-leute .raus { width: 44px; height: 44px; flex: none; border: 2.5px solid var(--ol); border-radius: 10px; background: #fffdf6; color: var(--ol); font: 800 22px var(--text); line-height: 1; }
+.k-chef { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 10px; }
+.k-chef[hidden] { display: none; }
+.k-warten { margin: 0; font-size: 17px; font-weight: 800; color: #f5e7b8; }
+.k-warten:empty { display: none; }
+.mit-tastatur .kabine { align-items: start; }
+.mit-tastatur .k-hinweis { display: none; }
+.mit-tastatur .k-leute { max-height: 132px; }
+.mit-tastatur .code-gross b { font-size: 30px; }
+.mit-tastatur .tafel .leise { display: none; }
+
+.netz { position: absolute; left: 50%; top: calc(env(safe-area-inset-top) + 8px); transform: translateX(-50%); z-index: 30; max-width: calc(100% - 24px);
+  background: #fffdf6; color: var(--ol); border: 3px solid var(--ol); border-radius: 10px; padding: 7px 14px; font-weight: 800; font-size: 16px; box-shadow: 0 4px 0 var(--ol); }
+.netz[hidden] { display: none; }
+.tafel .k-bereit { margin-bottom: 10px; }
+.tafel .k-bereit[hidden] { display: none; }
+.tafel .k-bereit.ist-bereit { background: #cfe3c4; }
+.tafel [hidden] { display: none !important; }
+/* Vor dem ersten Anpfiff: nur der Platz, kein Spielfeld-HUD (Feld bleibt fokussierbar) */
+.vor-dem-spiel #hud { opacity: 0; pointer-events: none; }
+/* Kabine mit offener Tastatur: Leute als kompakte Namensschilder */
+.mit-tastatur .k-leute { display: flex; flex-wrap: wrap; gap: 6px; max-height: 118px; margin-bottom: 10px; }
+.mit-tastatur .k-leute li { min-height: 0; padding: 3px 8px 3px 4px; gap: 4px; border: 2px solid rgba(255,255,255,.35); border-radius: 8px; font-size: 16px; }
+.mit-tastatur .k-leute img { width: 18px; height: 26px; }
+.mit-tastatur .k-leute em { font-size: 15px; padding: 0 5px; }
+.mit-tastatur .k-leute .raus { width: 30px; height: 30px; font-size: 18px; }
+.mit-tastatur .tafel .neben, .mit-tastatur .tafel .haupt { height: 46px; font-size: 20px; }
+.mit-tastatur .k-kopf { margin-bottom: 8px; }
+.mit-tastatur .kabine .tafel { padding: 12px 14px 14px; }

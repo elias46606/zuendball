@@ -1,0 +1,15 @@
+// Zündball: Seite und Server unter derselben Adresse. Ein Durable Object (SQLite) je Raum.
+{
+  "name": "zuendball",
+  "main": "server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": { "bindings": [{ "name": "RAUM", "class_name": "RaumDO" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RaumDO"] }],
+  "observability": { "enabled": false }
+}

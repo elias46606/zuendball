@@ -22,9 +22,9 @@ const versuche = ['Ballack', 'Müller', 'Schweinstaiga', 'Durm', 'Götze', 'Lahm
 let i = 0, letzt = 0;
 const t0 = Date.now();
 while (Date.now() - t0 < dauer) {
-  const z = await p.evaluate(() => ({ dran: window.zb.dran, laeuft: window.zb.laeuft }));
+  const z = await p.evaluate(() => ({ dran: window.zb.dran, laeuft: window.zb.laeuft, ich: window.zb.ich }));
   if (!z.laeuft && Date.now() - t0 > 3000) { await p.waitForTimeout(800); await shot('ende'); break; }
-  if (z.dran === 'ich') {
+  if (z.dran && z.dran === z.ich) {
     await p.waitForTimeout(500);
     await p.fill('#antwort', versuche[i++ % versuche.length]);
     await p.waitForTimeout(200);

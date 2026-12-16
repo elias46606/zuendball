@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#2f5a24">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Zündball</title>
-  <meta name="claude:search" content="Fußball-Partyspiel auf Deutsch gegen drei Bots: Ein Lederball mit brennender Lunte geht reihum, jeder tippt schnell eine passende Antwort zur Quizfrage, die noch keiner genannt hat. Wer beim Knall den Ball hat, verliert ein Herz. Gezeichneter Kreisliga-Platz am Sonntagmorgen mit Vereinsheim und Figuren in Trikots. Ähnlich wie heiße Kartoffel oder ein Fußball-Quiz.">
+  <meta name="claude:search" content="Fußball-Partyspiel auf Deutsch für 2–10 Leute am eigenen Handy oder gegen Bots: Ein Lederball mit brennender Lunte geht reihum, jeder tippt schnell eine passende Antwort zur Quizfrage, die noch keiner genannt hat. Wer beim Knall den Ball hat, verliert ein Herz. Gezeichneter Kreisliga-Platz am Sonntagmorgen mit Vereinsheim und Figuren in Trikots. Ähnlich wie heiße Kartoffel oder ein Fußball-Quiz.">
 </head>
 <body>
 <div id="app" class="look-a spiel">
@@ -35,7 +35,8 @@
   <section class="start">
     <div class="tafel">
       <h1>Zündball</h1>
-      <p class="unter">Übungsrunde gegen Linus, Jule und Kofi. Fünf Fragen.</p>
+      <p class="unter einladung" hidden>Du bist eingeladen in die Kabine <b class="ein-code"></b>.</p>
+      <p class="unter allgemein">Fußball-Wissen unter Zeitdruck. 2–10 Leute, jeder am eigenen Handy.</p>
       <ol class="regeln">
         <li>Ball kommt zu dir: Antwort tippen, <b>Schuss!</b></li>
         <li>Jede Antwort nur einmal. Falsch kostet nur Zeit.</li>
@@ -43,7 +44,29 @@
         <li>Wer den Ball beim Knall hat, verliert ein Herz.</li>
       </ol>
       <label class="name">Dein Spitzname <input id="spitzname" maxlength="14" autocomplete="nickname" autocapitalize="words" placeholder="z. B. Elias"></label>
-      <button class="bereit" type="button">Bereit</button>
+      <div class="online-wahl" hidden>
+        <button class="haupt aufmachen" type="button">Raum aufmachen</button>
+        <div class="code-zeile">
+          <input id="code-feld" maxlength="4" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" enterkeyhint="go" placeholder="Code" aria-label="Raumcode">
+          <button class="neben rein" type="button">Rein</button>
+        </div>
+      </div>
+      <button class="haupt kabine-rein" type="button" hidden>Rein in die Kabine</button>
+      <button class="bereit ueben" type="button">Bereit</button>
+      <p class="hinweis nur-offline" hidden>Zusammen spielen geht über die Adresse des Spiels, nicht in dieser Datei.</p>
+      <p class="start-fehler" role="alert"></p>
+    </div>
+  </section>
+  <section class="kabine" hidden>
+    <div class="tafel">
+      <div class="k-kopf"><h2>Kabine</h2><div class="code-gross"><span>Code</span><b class="k-code"></b></div></div>
+      <button class="neben teilen" type="button">Link schicken</button>
+      <p class="k-hinweis">Die anderen öffnen den Link oder tippen den Code ein.</p>
+      <ul class="k-leute"></ul>
+      <div class="k-chef"><button class="neben bot-dazu" type="button">Bot dazu</button><button class="haupt anpfiff" type="button">Anpfiff</button></div>
+      <button class="haupt k-bereit" type="button" hidden>Bereit</button>
+      <p class="k-warten"></p>
+      <button class="leise verlassen" type="button">Kabine verlassen</button>
     </div>
   </section>
   <section class="ende" hidden>
@@ -54,6 +77,7 @@
       <button class="nochmal" type="button">Nochmal</button>
     </div>
   </section>
+  <div class="netz" hidden>Verbindung weg – komme gleich wieder rein …</div>
 </div>
 <script type="module" src="/src/main.ts"></script>
 </body>

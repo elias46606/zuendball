@@ -51,17 +51,24 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `npm run dev` – Vite auf http://127.0.0.1:5173 (`/stills.html?look=a|b|c&kb=0|1`, `/lab.html` Figuren, `/lab-ball.html` Ball)
 - `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
 - `npm test` – Vitest
-- `npx tsc --noEmit` – Typprüfung
+- `npm run typen` – Typprüfung (Seite und Server)
+- `npm run server` – baut die Seite und startet Seite + Server lokal mit `wrangler dev` auf http://127.0.0.1:8787 (Raum-Link: `/r/CODE`). Für Vite mit Hot Reload: `npm run dev` zusätzlich, `/api` wird an 8787 weitergereicht.
+- `node tools/pruef/netz.mjs` – Server ohne Browser: Raum, zwei Leute + Bot, Wegfall/Rückkehr, Spiel bis Abpfiff
+- `node tools/pruef/mehr.mjs <ordner>` – drei Browser (Chromium, WebKit, Chromium 390×400): aufmachen, per Link und per Code rein, Neuladen mitten im Spiel, Bilder
+- `node tools/pruef/zehn.mjs <ordner>` – zehn Leute auf dem Platz, Bilder bei 844 und 400
 - `npm run einzeldatei` – ganzes Spiel als eine Datei nach `dist-einzel/index.html` (läuft per Doppelklick, ohne Server)
 - `node tools/pruef/spiel.mjs <chromium|webkit> <höhe> <sekunden> <ordner>` – spielt automatisch und macht Bilder (Dev-Server muss laufen; `NUR_KNALL=1`, `URL=` für andere Adresse)
 - `/?test=leer` (nur Dev) – Frage 1 auf 3 Antworten gekürzt, um „leer gespielt“ zu sehen
 - `python3 tools/daten/baue_fragen.py` / `baue_namen.py` – Fragen und Namensdatenbank neu aus Wikipedia/Wikidata bauen
 
 ## Aufbau
+- `shared/raum.ts` – ein Spielraum: Kabine, Plätze, Chef, Bots, Spielablauf, 60-s-Rückkehr. Keine Timer: `frist()` sagt, wann `zeit(jetzt)` dran ist; Zustand ist reines JSON (`stand()`). Läuft auf dem Server und genauso in der Übungsrunde.
+- `server/index.ts` – Worker (`/api/neu`, `/api/raum/CODE` als WebSocket, sonst statische Seite) und `RaumDO` (Durable Object, SQLite, Hibernation, Alarm = nächste Frist); `wrangler.jsonc`
+- `src/netz/verbindung.ts` – online (WebSocket, Neuverbinden, Token je Raum in localStorage `zb-platz-CODE`) und Übung (Raum im Browser mit 3 Bots)
 - `shared/logik/` – reine Spiellogik mit Tests (`text`, `erkennen`, `lunte`, `runde`, `bots`, `simulation`); `shared/protokoll.ts` Nachrichten Server↔Handy; `shared/sprueche.ts` Sprüche
 - `data/fragen.json` (Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/`
-- `src/main.ts` – HTML-Oberfläche und Ablauf; `src/scene/Spiel.ts` – Phaser-Spielszene
-- `src/spiel/lokal.ts` – lokaler Spielleiter mit Bots (spielt dieselbe Rolle wie später das Durable Object); `src/spiel/ton.ts` WebAudio-Töne; `src/spiel/kader.ts` Bots
+- `src/main.ts` – HTML-Oberfläche und Ablauf (Start, Kabine, Spiel, Ende); `src/scene/Spiel.ts` – Phaser-Spielszene (ab 6 Leuten zwei Reihen + Seiten, mit Tastatur Zickzack)
+- `src/spiel/kader.ts` – zehn Trikots/Figuren, Platz-Nummer → Figur; `shared/bots.ts` – zehn Bot-Namen mit Profil; `src/spiel/ton.ts` WebAudio-Töne
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
 - `src/art/ball.ts` – Lederball mit Lunte, Nervosität 0–3
 - `src/scene/Platz.ts` – Phaser-Szene: Hintergrund, Figurenkreis, Ball
@@ -80,9 +87,16 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - Vorversion geprüft: `norm` macht ae/oe/ue → a/o/u auf beiden Seiten (passt), `finde` wählt bei mehrdeutigem Nachnamen still den ersten → muss nachfragen. Listen wirken aus dem Gedächtnis → jede gegen zwei Quellen prüfen.
 - Repo ist öffentlich: TopBinz-Screenshots bleiben lokal (`referenz-topbinz/` ist in .gitignore).
 - 2026-12-16: Look A „Kreisliga“ gewählt.
-- 2026-12-16: Etappe 2 läuft lokal: `LokalerRaum` simuliert den Server samt 40–100 ms Latenz; Etappe 3 ersetzt ihn durch das Durable Object mit gleichem Protokoll.
+- 2026-12-16: Etappe 3: Server und Übung benutzen dieselbe Klasse `Raum`; die Übung simuliert 40–100 ms Latenz.
 - 2026-12-16: Lunten-Anzeige absichtlich ungenau (Nervosität nach geschätzter Grundzeit, Seil nie leer, Ticken mit Zufall), damit sie den Knall nicht verrät.
 - 2026-12-16: Seltenheit = Sprachversionen des Wikipedia-Artikels relativ zur bekanntesten Antwort; „etwa 1 von N“ = round(1,5 / b^1,6); Steilpass ab N ≥ 5.
 - 2026-12-16: Quellen: de- und en-Wikipedia-Liste mit fester Revision, Abgleich per Wikidata-QID; Widersprüche in `data/abweichungen.json`, strittige Einträge raus.
 - 2026-12-16: Töne werden mit WebAudio erzeugt, keine Audiodateien.
 - 2026-12-16: WebKit-Tests brauchen die Umgebung „zuendball“ (erlaubt cdn.playwright.dev) und `npx playwright install-deps webkit`.
+- 2026-12-16: Raumcode 4 Buchstaben ohne I/O; Link `/r/CODE`. Erster Mensch ist Chef (pfeift an, holt/entfernt Bots); geht er, wird der Nächste Chef. Max. 10 Plätze, wer während eines Spiels kommt, spielt ab dem nächsten.
+- 2026-12-16: Wer weg ist, wird übersprungen (Ball springt mit Mindestzeit weiter, Meldung „weg“); nach 60 s ist er im Spiel raus, in der Kabine ist der Platz frei. Neu laden = mit Token zurück auf denselben Platz.
+- 2026-12-16: In der Kabine tippt jeder auf „Bereit“ (setzt den Fokus fürs Eingabefeld, iPhone-Regel); der Chef mit „Anpfiff“.
+- 2026-12-16: Vorschlag und Auswahl bei „meinst du“/„welcher?“ gehen nur an den Spieler selbst (sind Antworten); Mittippen wird nur von dem gezeigt, der dran ist.
+- 2026-12-16: Server-Herzschlag: Handy schickt alle 20 s „ping“, das Durable Object antwortet automatisch ohne aufzuwachen; nach Sperre/App-Wechsel klopft das Handy an und verbindet neu, wenn nichts zurückkommt.
+- 2026-12-16: Leerer Raum (niemand verbunden) wird nach 6 h gelöscht.
+- Noch nicht online: Veröffentlichen braucht ein Cloudflare-Konto des Auftraggebers und sein ausdrückliches Okay.

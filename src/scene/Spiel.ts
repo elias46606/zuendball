@@ -174,8 +174,44 @@ export class Spiel extends Phaser.Scene {
       aktiv.forEach((id, i) => {
         const k = (i - ichIdx + n) % n;
         const o = this.figs.get(id)!;
+        // Bei vielen Leuten im Zickzack, damit sich Namen und Herzen nicht überdecken
+        const zick = n > 6 ? 24 : 6;
         if (k === 0) o.pos = { x: rand + ichSlot * schritt, y: Math.min(f.y + f.h - 22, yReihe + 18), s: skVorne };
-        else o.pos = { x: rand + slots[k - 1] * schritt, y: yReihe + ((k % 2) ? 0 : -6), s: skHinten };
+        else o.pos = { x: rand + slots[k - 1] * schritt, y: yReihe + ((slots[k - 1] % 2) ? 0 : -zick), s: skHinten * (n > 6 ? 0.9 : 1) };
+      });
+    } else if (n > 5) {
+      // Viele Leute: hinten eine Reihe quer über den Platz, vorne links und rechts neben mir.
+      // Reihenfolge bleibt der Kreis: von links vorne über hinten nach rechts vorne.
+      const m = n - 1;
+      const vorne = m <= 6 ? 2 : 4, hinten = m - vorne, proSeite = vorne / 2;
+      const yHinten = f.y + kopfraum - 4;
+      const rxBreit = Math.min(f.w / 2 - 40, 178);
+      const sHinten = skHinten * (m > 6 ? 0.84 : 0.92);
+      const plaetze: Pos[] = [];
+      // neben mir: nah = fast auf meiner Höhe ganz außen, weiter = schräg dahinter
+      const seite = (v: number, t: number): Pos => {
+        const tief = proSeite === 1 ? 0.15 : t;
+        return { x: cx + v * rxBreit * (0.96 - 0.24 * tief), y: ichY - 26 - (ichY - 26 - yHinten) * (0.1 + 0.42 * tief), s: skVorne * 0.74 - (skVorne * 0.74 - sHinten) * tief * 0.6 };
+      };
+      // links vorne: von nah (unten außen) nach weiter hinten
+      for (let j = 0; j < proSeite; j++) {
+        const t = proSeite === 1 ? 0.5 : j / (proSeite - 1);
+        plaetze.push(seite(-1, t));
+      }
+      for (let j = 0; j < hinten; j++) {
+        const t = hinten === 1 ? 0.5 : j / (hinten - 1);
+        const x = cx - rxBreit * 0.86 + 2 * rxBreit * 0.86 * t;
+        // leichter Bogen und versetzt, damit Namen nicht auf einer Linie kleben
+        plaetze.push({ x, y: yHinten - Math.sin(Math.PI * t) * 10 + (j % 2 ? 14 : 0), s: sHinten });
+      }
+      for (let j = proSeite - 1; j >= 0; j--) {
+        const t = proSeite === 1 ? 0.5 : j / (proSeite - 1);
+        plaetze.push(seite(1, t));
+      }
+      aktiv.forEach((id, i) => {
+        const k = (i - ichIdx + n) % n;
+        const o = this.figs.get(id)!;
+        o.pos = k === 0 ? { x: cx, y: ichY, s: skVorne } : plaetze[k - 1];
       });
     } else aktiv.forEach((id, i) => {
       const k = (i - ichIdx + n) % n;
@@ -518,6 +554,23 @@ export class Spiel extends Phaser.Scene {
     }
     this.knallLaeuft = false;
     fertig();
+  }
+
+  /** Verbindung weg (halb durchsichtig, „weg“ am Schild) oder ganz raus (auf die Bank). */
+  setzeStatus(id: string, weg: boolean, raus: boolean) {
+    const o = this.figs.get(id); if (!o) return;
+    if (raus && !o.raus) {
+      o.raus = true; o.pose = 'bank';
+      o.fig.setTexture(`fig-${o.d.id}-bank`);
+      o.c.setAlpha(0.85);
+      this.layout(this.f, this.W, this.H);
+    }
+    if (o.weg !== weg) {
+      o.weg = weg;
+      if (!o.raus) o.c.setAlpha(weg ? 0.45 : 1);
+      o.schild.setText((o.d.ich ? 'Du' : o.d.name) + (weg ? ' · weg' : ''));
+      this.zeichneSchild(o);
+    }
   }
 
   /** Neue Runde: Ball ist wieder ganz, Lunte frisch. */

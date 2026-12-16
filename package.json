@@ -5,16 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "npm run typen && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "stills": "node tools/stills.mjs",
-    "einzeldatei": "tsc --noEmit && vite build -c vite.einzel.config.ts"
+    "einzeldatei": "tsc --noEmit && vite build -c vite.einzel.config.ts",
+    "typen": "tsc --noEmit && tsc -p server --noEmit",
+    "server": "vite build && wrangler dev --port 8787 --ip 127.0.0.1"
   },
   "dependencies": {
     "phaser": "^4.3.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261214.1",
     "@fontsource/alfa-slab-one": "^5.3.1",
     "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
     "@fontsource/bowlby-one": "^5.3.1",
@@ -23,6 +26,7 @@
     "typescript": "^5.9.3",
     "vite": "^8.4.4",
     "vite-plugin-singlefile": "^2.3.4",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.175.0"
   }
 }
