@@ -1,0 +1,2443 @@
+[
+ {
+  "id": "wm2014-kader",
+  "text": "Nenn einen Spieler aus dem deutschen WM-Kader 2014",
+  "stufe": "stammtisch",
+  "art": "person",
+  "hinweis": "",
+  "stichtag": "2026-12-16",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2014 FIFA World Cup squads#Germany",
+    "revision": 1386692994
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2014/Deutschland",
+    "revision": 271032979
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q104454",
+    "name": "Mario Götze",
+    "varianten": [
+     "Mario Gotze",
+     "Mario Goetze"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.781,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q110053",
+    "name": "Mats Hummels",
+    "varianten": [
+     "Mats Julian Hummels"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.74,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q131234",
+    "name": "Toni Kroos",
+    "varianten": [],
+    "sprachversionen": 81,
+    "bekanntheit": 0.844,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q134976",
+    "name": "Lukas Podolski",
+    "varianten": [
+     "Lukas Josef Podolski",
+     "Poldi",
+     "Łukasz Józef Podolski",
+     "Łukasz Podolski"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.833,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.958,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43682",
+    "name": "Philipp Lahm",
+    "varianten": [],
+    "sprachversionen": 80,
+    "bekanntheit": 0.833,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q44298",
+    "name": "Bastian Schweinsteiger",
+    "varianten": [
+     "Schweini"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q54094",
+    "name": "Sami Khedira",
+    "varianten": [],
+    "sprachversionen": 73,
+    "bekanntheit": 0.76,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q80471",
+    "name": "Miroslav Klose",
+    "varianten": [
+     "Mirosław Klose",
+     "Mirosław Marian Klose",
+     "Miroslav Josef Klose",
+     "Miro Klose",
+     "Klose"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q83488",
+    "name": "Mesut Özil",
+    "varianten": [
+     "Mezut Özil",
+     "Özil"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q152897",
+    "name": "Benedikt Höwedes",
+    "varianten": [
+     "Höwedes"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.604,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q315697",
+    "name": "Julian Draxler",
+    "varianten": [
+     "Draxler"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.677,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q58377",
+    "name": "André Schürrle",
+    "varianten": [
+     "André Horst Schürrle",
+     "Schürrle, André",
+     "Andre Horst Schurrle",
+     "Andre Horst Schuerrle",
+     "Andre Schurrle",
+     "Andre Schuerrle",
+     "Schurrle, Andre",
+     "Schuerrle, Andre"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.708,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q694014",
+    "name": "Shkodran Mustafi",
+    "varianten": [],
+    "sprachversionen": 64,
+    "bekanntheit": 0.667,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q70550",
+    "name": "Per Mertesacker",
+    "varianten": [
+     "Big Fucking German",
+     "Big German",
+     "BFG"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.688,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q129109",
+    "name": "Matthias Ginter",
+    "varianten": [
+     "Matthias Lukas Ginter"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.552,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q154397",
+    "name": "Roman Weidenfeller",
+    "varianten": [],
+    "sprachversionen": 54,
+    "bekanntheit": 0.562,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q1085348",
+    "name": "Christoph Kramer",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q155049",
+    "name": "Ron-Robert Zieler",
+    "varianten": [],
+    "sprachversionen": 46,
+    "bekanntheit": 0.479,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q158367",
+    "name": "Kevin Großkreutz",
+    "varianten": [
+     "Kevin Grosskreutz"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q823064",
+    "name": "Erik Durm",
+    "varianten": [],
+    "sprachversionen": 45,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   }
+  ]
+ },
+ {
+  "id": "deutsche-meister",
+  "text": "Nenn einen Verein, der schon mal Deutscher Meister war",
+  "stufe": "kenner",
+  "art": "verein",
+  "hinweis": "Männer, seit 1903, ohne DDR-Oberliga",
+  "stichtag": "2026-12-16",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of German football champions",
+    "revision": 1386029505
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der deutschen Fußballmeister",
+    "revision": 272975965
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q104761",
+    "name": "Bayer 04 Leverkusen",
+    "varianten": [
+     "Bayer 04",
+     "Bayer 04 Leverkusen Fußball GmbH",
+     "Bayer Leverkusen",
+     "Bayer",
+     "Leverkusen",
+     "Die Werkself",
+     "Bayer 04 Leverkusen Fußball GmbH Soccer",
+     "Bayer 04 Football",
+     "The Company XI"
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.741,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q15789",
+    "name": "FC Bayern München",
+    "varianten": [
+     "FC Bayern Munich",
+     "FCB",
+     "Bayern München",
+     "FC Bayern",
+     "Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Munich",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich"
+    ],
+    "sprachversionen": 116,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q32494",
+    "name": "FC Schalke 04",
+    "varianten": [
+     "Schalke 04",
+     "FC Gelsenkirchen-Schalke 04 e. V.",
+     "S04",
+     "Schalke",
+     "Königsblau",
+     "FC Gelsenkirchen-Schalke 04",
+     "F.C. Schalke 04",
+     "Schalke04",
+     "Schalke 0"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.733,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q38245",
+    "name": "Eintracht Frankfurt",
+    "varianten": [
+     "SG Eintracht Frankfurt",
+     "Eintracht Frankfurt Fußball AG",
+     "Frankfurter SG Eintracht",
+     "SGE",
+     "Eintracht Frankfurt e. V.",
+     "Frankfurter Sportgemeinde Eintracht",
+     "Eintracht Frankfurt e. V.",
+     "Frankfurt",
+     "Eintracht",
+     "Die Adler",
+     "The Eagles"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.871,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q41420",
+    "name": "Borussia Dortmund",
+    "varianten": [
+     "Ballspielverein Borussia 09 Dortmund",
+     "BV 09 Borussia Dortmund",
+     "Ballspielverein Borussia Dortmund",
+     "BV Borussia 09 Dortmund",
+     "BVB 09",
+     "BVB Dortmund",
+     "BVB 09 Dortmund",
+     "Ballspiel-Verein Borussia 1909",
+     "BV Borussia Dortmund",
+     "BVB09",
+     "Borussia 09",
+     "BVB",
+     "Borussia Dortmund GmbH & Co. KGaA",
+     "Dortmund",
+     "Die Borussen",
+     "Die Schwarzgelben",
+     "The Black and Yellows"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.828,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q4512",
+    "name": "VfB Stuttgart",
+    "varianten": [
+     "VfB",
+     "Die Schwaben",
+     "The Swabians"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.733,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q101859",
+    "name": "VfL Wolfsburg",
+    "varianten": [
+     "Verein für Leibesübungen Wolfsburg",
+     "Eintracht Wolfsburg",
+     "Wolfsburg",
+     "Die Wölfe",
+     "The Wolves"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.672,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q101959",
+    "name": "Borussia Mönchengladbach",
+    "varianten": [
+     "VfTuR München-Gladbach",
+     "Borussia M'Gladbach",
+     "Borussia VfL 1900",
+     "Fohlen-Elf",
+     "Fohlenelf",
+     "Bor. Mönchengladbach"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.698,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q102720",
+    "name": "Hertha BSC",
+    "varianten": [
+     "Hertha Berlin",
+     "SG Gesundbrunnen Berlin",
+     "Hertha BSC Berlin",
+     "Berliner FC Hertha 1892",
+     "Alte Dame",
+     "Hertha",
+     "Hertha Berliner Sport-Club e. V.",
+     "Hertha BSC e. V.",
+     "Hertha, Berliner Sport-Club e. V",
+     "Hertha Berliner Sport-Club"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.621,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q104770",
+    "name": "1. FC Köln",
+    "varianten": [
+     "1. Fußball-Club Köln 01/07",
+     "FC Köln",
+     "Kölner BC 01",
+     "SpVgg Sülz",
+     "Effzeh",
+     "1. Fußball-Club Köln 01/07 e. V.",
+     "1. FC Cologne",
+     "1. Fußball-Club Köln 01/07 e. V.",
+     "F.C. Köln",
+     "FC Koln",
+     "F.C. Koln",
+     "FCKoln"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.647,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q51974",
+    "name": "Hamburger SV",
+    "varianten": [
+     "Hamburger Sport-Verein e. V.",
+     "HSV",
+     "Hamburger Sport-Verein",
+     "HSV Hamburg",
+     "Hamburger",
+     "Hamburg SV",
+     "Hamburg Sport Club",
+     "Hamburg",
+     "H.S.V.",
+     "Hamburger S.V.",
+     "HamburgerSV"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.664,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q51976",
+    "name": "Werder Bremen",
+    "varianten": [
+     "SV Werder Bremen",
+     "Sportverein Werder Bremen",
+     "Werder",
+     "Die Werderaner",
+     "Die Grün-Weißen",
+     "The Green-Whites"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.69,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q131215",
+    "name": "SK Rapid Wien",
+    "varianten": [
+     "Sportklub Rapid Wien",
+     "Rapid Wien",
+     "Ultras Rapid",
+     "Sportclub Rapid",
+     "SK Rapid",
+     "Sportklub Rapid",
+     "Erster Wiener Arbeiter-Fußball-Club",
+     "Rapid Vienna"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.517,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q151747",
+    "name": "Fortuna Düsseldorf",
+    "varianten": [
+     "Fortuna 95",
+     "TSV Fortuna Düsseldorf",
+     "Fortuna Düsseldorf 1895",
+     "F95",
+     "Fortuna Dusseldorf",
+     "Die Fortuna",
+     "Fortuna"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.517,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q15786",
+    "name": "1. FC Nürnberg",
+    "varianten": [
+     "FCN",
+     "Der Club",
+     "1. FC Nurnberg",
+     "1. FCN"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.552,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q33748",
+    "name": "Hannover 96",
+    "varianten": [
+     "H96",
+     "Hannoverscher Sportverein",
+     "Hannoverscher Sportverein von 1896"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.586,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q8466",
+    "name": "1. FC Kaiserslautern",
+    "varianten": [
+     "1. Fußball-Club Kaiserslautern e. V.",
+     "1. FCK",
+     "FCK",
+     "Die roten Teufel",
+     "Kaiserslautern"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.552,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q105853",
+    "name": "Karlsruher SC",
+    "varianten": [
+     "Karlsruher Sport-Club",
+     "KSC",
+     "Karlsruher FC Phönix",
+     "Karlsruher FC Phoenix",
+     "Phoenix Karlsruhe",
+     "Phönix Karlsruhe",
+     "KFC Phoenix 1894",
+     "KSG Phönix/Germania Karlsruhe",
+     "FC Phönix Karlsruhe",
+     "FC Alemannia Karlsruhe"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.474,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q131603",
+    "name": "TSV 1860 München",
+    "varianten": [
+     "TSV München von 1860",
+     "1860 München",
+     "TSV München 1860",
+     "München 1860",
+     "Turn- und Sportverein München von 1860",
+     "Münchner Löwen",
+     "Sechziger",
+     "Achtzehnhundertsechzig",
+     "1860 Munich"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q153539",
+    "name": "SpVgg Greuther Fürth",
+    "varianten": [
+     "Tuspo Fürth",
+     "TSV Fürth",
+     "SpVgg. Greuther Fürth",
+     "SpVgg Fürth",
+     "Spielvereinigung Fürth",
+     "Spielvereinigung Greuther Fürth",
+     "Greuther Fürth",
+     "SpVgg. Fürth",
+     "Greuther Furth",
+     "Greuther",
+     "SGF"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.457,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q154053",
+    "name": "Eintracht Braunschweig",
+    "varianten": [
+     "BTSV Eintracht",
+     "TSV Braunschweig"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.44,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q157828",
+    "name": "Holstein Kiel",
+    "varianten": [
+     "KSV Holstein",
+     "Kieler Sportvereinigung Holstein",
+     "Die Störche",
+     "The Storks"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q155218",
+    "name": "Rot-Weiss Essen",
+    "varianten": [
+     "RW Essen",
+     "SC Rot-Weiß Essen",
+     "Rot-Weiß Essen",
+     "Rot-Weiß Essen e.V."
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.345,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q162317",
+    "name": "1. FC Lokomotive Leipzig",
+    "varianten": [
+     "VfB Leipzig",
+     "VfB Leipzig",
+     "VfB Sportbrüder 1893 Leipzig",
+     "Verein für Bewegungsspiele Leipzig"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.336,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q300355",
+    "name": "Dresdner SC",
+    "varianten": [
+     "Dresdner Sportclub 1898",
+     "DSC 1898"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.198,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q666179",
+    "name": "VfR Mannheim",
+    "varianten": [],
+    "sprachversionen": 23,
+    "bekanntheit": 0.198,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q702337",
+    "name": "Freiburger FC",
+    "varianten": [
+     "FC Freiburg",
+     "FFC"
+    ],
+    "sprachversionen": 16,
+    "bekanntheit": 0.138,
+    "etwa_1_von": 36
+   },
+   {
+    "qid": "Q13426883",
+    "name": "FC Viktoria 1889 Berlin",
+    "varianten": [
+     "Viktoria Berlin",
+     "FC Viktoria 1889 Berlin Fußball GmbH",
+     "FC Viktoria Berlin",
+     "BFC Viktoria 1889",
+     "BFC Viktoria 1889",
+     "Viktoria Berlin",
+     "Viktoria 1889 Cricket Club - Berlin",
+     "BTuFC Viktoria 89",
+     "SG Tempelhof",
+     "Viktoria 89 Berlin",
+     "Berliner Fußball-Club Viktoria 1889 e. V."
+    ],
+    "sprachversionen": 15,
+    "bekanntheit": 0.129,
+    "etwa_1_von": 40
+   },
+   {
+    "qid": "Q695784",
+    "name": "Karlsruher FV",
+    "varianten": [
+     "Karlsruher FV 91",
+     "Karlsruher FV 1891",
+     "Karlsruher Fußball Verein e. V."
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.121,
+    "etwa_1_von": 44
+   },
+   {
+    "qid": "Q819623",
+    "name": "Blau-Weiß 90 Berlin",
+    "varianten": [
+     "SV Blau Weiss Berlin",
+     "Union 92 Berlin",
+     "Union 92 Berlin",
+     "Union 1892 Berlin",
+     "BTuFC Union 1892"
+    ],
+    "sprachversionen": 9,
+    "bekanntheit": 0.078,
+    "etwa_1_von": 90
+   }
+  ]
+ },
+ {
+  "id": "bl-torschuetzenkoenige",
+  "text": "Nenn einen Torschützenkönig der Bundesliga",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "Torjägerkanone seit 1963/64",
+  "stichtag": "2026-12-16",
+  "quellen": [
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der Torschützenkönige der Fußball-Bundesliga",
+    "revision": 272836133
+   },
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of German football champions#Bundesliga",
+    "revision": 1386029505
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q151269",
+    "name": "Robert Lewandowski",
+    "varianten": [
+     "Lewy"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43744",
+    "name": "Gerd Müller",
+    "varianten": [
+     "Bomber der Nation",
+     "Kleines dickes Müller",
+     "Gerd Muller",
+     "Gerd Mueller",
+     "Gerhard Müller",
+     "Gerhard Muller",
+     "Gerhard Mueller"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.888,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q80471",
+    "name": "Miroslav Klose",
+    "varianten": [
+     "Mirosław Klose",
+     "Mirosław Marian Klose",
+     "Miroslav Josef Klose",
+     "Miro Klose",
+     "Klose"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.98,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q969725",
+    "name": "Harry Kane",
+    "varianten": [
+     "Harry Edward Kane"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.949,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q152871",
+    "name": "Karl-Heinz Rummenigge",
+    "varianten": [
+     "Kalle Rummenigge"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.602,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q153786",
+    "name": "Edin Džeko",
+    "varianten": [
+     "Edin Dzeko"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.673,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q26069",
+    "name": "Klaas-Jan Huntelaar",
+    "varianten": [
+     "Klaas Jan Huntelaar",
+     "Huntelaar",
+     "Dirk Jan Klaas Huntelaar"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.684,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q44977",
+    "name": "Pierre-Emerick Aubameyang",
+    "varianten": [],
+    "sprachversionen": 71,
+    "bekanntheit": 0.724,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q45766",
+    "name": "Mario Gómez",
+    "varianten": [
+     "Mario Gomez",
+     "Mario Gómez García",
+     "Mario Gomez Garcia",
+     "Gómez García",
+     "Gomez Garcia"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.714,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q57079",
+    "name": "Jürgen Klinsmann",
+    "varianten": [
+     "Jay Goeppingen",
+     "Jay Goppingen",
+     "Jay Göppingen",
+     "Jurgen Klinsmann",
+     "Juergen Klinsmann"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.724,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q152107",
+    "name": "Jupp Heynckes",
+    "varianten": [
+     "Josef Heynckes"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.582,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q186478",
+    "name": "Luca Toni",
+    "varianten": [],
+    "sprachversionen": 53,
+    "bekanntheit": 0.541,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q326159",
+    "name": "Niclas Füllkrug",
+    "varianten": [
+     "Fülle",
+     "Lücke",
+     "Niclas Fullkrug",
+     "Niclas Fuellkrug"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.52,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44464",
+    "name": "Rudi Völler",
+    "varianten": [
+     "Rudolf Völler",
+     "Tante Käthe",
+     "Rudi Voller",
+     "Rudi Voeller",
+     "Rudolf Voller",
+     "Rudolf Voeller"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.582,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44470",
+    "name": "Uwe Seeler",
+    "varianten": [
+     "Uns' Uwe",
+     "Uns Uwe",
+     "Uwe Erwin Seeler",
+     "Uwe E. Seeler",
+     "U. E. Seeler",
+     "U. Seeler",
+     "Seeler",
+     "Seeler, Uwe Erwin"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.531,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q106387",
+    "name": "Stefan Kießling",
+    "varianten": [],
+    "sprachversionen": 46,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q201885",
+    "name": "Theofanis Gekas",
+    "varianten": [
+     "Gekas",
+     "Fanis Gekas"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q21693199",
+    "name": "Christopher Nkunku",
+    "varianten": [
+     "Christopher Alan Nkunku"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q309731",
+    "name": "Márcio Amoroso",
+    "varianten": [
+     "Marcio Amoroso",
+     "Márcio Amoroso dos Santos"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q47470",
+    "name": "Uwe Rahn",
+    "varianten": [],
+    "sprachversionen": 46,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q159059",
+    "name": "Grafite",
+    "varianten": [
+     "Edinaldo Batista Líbano",
+     "Edinaldo Batista Libanio",
+     "Edinaldo Batista Libânio"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.388,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q166336",
+    "name": "Klaus Allofs",
+    "varianten": [],
+    "sprachversionen": 38,
+    "bekanntheit": 0.388,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q310519",
+    "name": "Ulf Kirsten",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.398,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q366559",
+    "name": "Horst Hrubesch",
+    "varianten": [
+     "Kopfballungeheuer",
+     "Hotte Hrubesch"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.398,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q437241",
+    "name": "Stefan Kuntz",
+    "varianten": [],
+    "sprachversionen": 37,
+    "bekanntheit": 0.378,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q44815",
+    "name": "Giovane Élber",
+    "varianten": [
+     "Giovane Elber",
+     "Élber de Souza"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.378,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q61219",
+    "name": "Fredi Bobic",
+    "varianten": [
+     "Fredi Bobič",
+     "Fredi Bobić"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.388,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q169999",
+    "name": "Klaus Fischer",
+    "varianten": [],
+    "sprachversionen": 34,
+    "bekanntheit": 0.347,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q366109",
+    "name": "Mario Basler",
+    "varianten": [],
+    "sprachversionen": 34,
+    "bekanntheit": 0.347,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q431455",
+    "name": "Sergej Barbarez",
+    "varianten": [],
+    "sprachversionen": 35,
+    "bekanntheit": 0.357,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q160363",
+    "name": "Aílton",
+    "varianten": [
+     "Aílton Gonçalves da Silva",
+     "Ailton Gonçalves da Silva",
+     "Ailton Goncalves da Silva",
+     "Ailton"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.337,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q313913",
+    "name": "Ebbe Sand",
+    "varianten": [],
+    "sprachversionen": 33,
+    "bekanntheit": 0.337,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q379603",
+    "name": "Anthony Yeboah",
+    "varianten": [
+     "Tony Yeboah"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.327,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q276731",
+    "name": "Alex Meier",
+    "varianten": [
+     "Alexander Meier"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.296,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q498257",
+    "name": "Lothar Emmerich",
+    "varianten": [
+     "Emma Emmerich",
+     "Emma"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.296,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q505800",
+    "name": "Thomas Christiansen",
+    "varianten": [
+     "Thomas Christiansen Tarin",
+     "Thomas Christiansen Tarín"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.296,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q60417",
+    "name": "Dieter Müller",
+    "varianten": [
+     "Dieter Kaster"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.296,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q702406",
+    "name": "Hannes Löhr",
+    "varianten": [
+     "Hennes Löhr",
+     "Johannes Löhr"
+    ],
+    "sprachversionen": 28,
+    "bekanntheit": 0.286,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q354774",
+    "name": "Marek Mintál",
+    "varianten": [
+     "Marek Mintal"
+    ],
+    "sprachversionen": 27,
+    "bekanntheit": 0.276,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q703224",
+    "name": "Thomas Allofs",
+    "varianten": [],
+    "sprachversionen": 27,
+    "bekanntheit": 0.276,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q1572946",
+    "name": "Jørn Andersen",
+    "varianten": [],
+    "sprachversionen": 26,
+    "bekanntheit": 0.265,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q703757",
+    "name": "Martin Max",
+    "varianten": [],
+    "sprachversionen": 25,
+    "bekanntheit": 0.255,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q677546",
+    "name": "Heiko Herrlich",
+    "varianten": [],
+    "sprachversionen": 24,
+    "bekanntheit": 0.245,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q644091",
+    "name": "Michael Preetz",
+    "varianten": [],
+    "sprachversionen": 23,
+    "bekanntheit": 0.235,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q683030",
+    "name": "Roland Wohlfarth",
+    "varianten": [],
+    "sprachversionen": 21,
+    "bekanntheit": 0.214,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q62162",
+    "name": "Fritz Walter",
+    "varianten": [],
+    "sprachversionen": 20,
+    "bekanntheit": 0.204,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q485817",
+    "name": "Rudolf Brunnenmeier",
+    "varianten": [
+     "Brunnenmeier",
+     "Rudi Brunnenmeier"
+    ],
+    "sprachversionen": 16,
+    "bekanntheit": 0.163,
+    "etwa_1_von": 27
+   },
+   {
+    "qid": "Q450869",
+    "name": "Lothar Kobluhn",
+    "varianten": [],
+    "sprachversionen": 15,
+    "bekanntheit": 0.153,
+    "etwa_1_von": 30
+   }
+  ]
+ },
+ {
+  "id": "ballon-dor",
+  "text": "Nenn einen Spieler, der den Ballon d’Or gewonnen hat",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "Männer, inklusive FIFA Ballon d’Or 2010–2015",
+  "stichtag": "2026-12-16",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "Ballon d'Or#Wins by player",
+    "revision": 1390089604
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Ballon d’Or",
+    "revision": 272254292
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "varianten": [
+     "Cristiano Ronaldo dos Santos Aveiro",
+     "Ronaldo",
+     "El Bicho",
+     "CR7"
+    ],
+    "sprachversionen": 186,
+    "bekanntheit": 0.939,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1835",
+    "name": "Zinédine Zidane",
+    "varianten": [
+     "Zinedine Zidane",
+     "Zinedine Yazid Zidane"
+    ],
+    "sprachversionen": 124,
+    "bekanntheit": 0.626,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q17163",
+    "name": "Johan Cruyff",
+    "varianten": [
+     "Johan Cruijff",
+     "Hendrik Johannes Cruijff"
+    ],
+    "sprachversionen": 107,
+    "bekanntheit": 0.54,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q39444",
+    "name": "Ronaldinho",
+    "varianten": [
+     "Ronaldo de Assis Moreira",
+     "Ronaldinho Gaucho",
+     "Ronaldinho Gaúcho",
+     "ronaldinho:Touch of Gold"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q483837",
+    "name": "Luka Modrić",
+    "varianten": [
+     "Luka Modric"
+    ],
+    "sprachversionen": 103,
+    "bekanntheit": 0.52,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q529207",
+    "name": "Ronaldo",
+    "varianten": [
+     "O Fenômeno",
+     "Ronaldo Fenômeno",
+     "Il Fenomeno",
+     "Ronaldo Luís Nazário de Lima",
+     "Ronaldo Luis Nazário de Lima",
+     "Ronaldo Nazário",
+     "Ronaldinho"
+    ],
+    "sprachversionen": 107,
+    "bekanntheit": 0.54,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q162043",
+    "name": "Eusébio",
+    "varianten": [
+     "Eusébio da Silva Ferreira",
+     "Eusebio",
+     "Eusebio da Silva Ferreira",
+     "Euséddbio da Silva Ferreira",
+     "Eusebueno"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q173139",
+    "name": "George Weah",
+    "varianten": [
+     "Weah",
+     "George Manneh Oppong Ousman Weah",
+     "Oppong",
+     "George Tawlon Manneh Oppong Ousman Weah",
+     "George Manneh Oppong Weah"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1912",
+    "name": "Karim Benzema",
+    "varianten": [
+     "Karim Mostafa Benzema"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q4261",
+    "name": "Michel Platini",
+    "varianten": [
+     "Michel François Platini",
+     "Michel Francois Platini"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.465,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q4457",
+    "name": "Franz Beckenbauer",
+    "varianten": [
+     "Kaiser Franz",
+     "der Kaiser",
+     "Fußballkaiser",
+     "Franz Anton Beckenbauer",
+     "Franz A. Beckenbauer",
+     "F. A. Beckenbauer",
+     "F. Beckenbauer",
+     "Franz Anton Albert Beckenbauer",
+     "Beckenbauer, Franz Anton Albert",
+     "Der Kaiser"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q531814",
+    "name": "Kaká",
+    "varianten": [
+     "Ricardo Kaká",
+     "Ricardo Izecson dos Santos Leite"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q969725",
+    "name": "Harry Kane",
+    "varianten": [
+     "Harry Edward Kane"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q167828",
+    "name": "Lew Jaschin",
+    "varianten": [
+     "Lev Yashin",
+     "Lev Ivanovich Yashin",
+     "Lev Ivanovič Jašin",
+     "Lew Iwanowitsch Jaschin"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q20851003",
+    "name": "Ousmane Dembélé",
+    "varianten": [
+     "Masour Ousmane Dembélé",
+     "Dembélé",
+     "Ousmane Dembele",
+     "Masour Ousmane Dembele"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q41244",
+    "name": "Andrij Schewtschenko",
+    "varianten": [
+     "Andriy Shevchenko",
+     "Andrej Schewtschenko",
+     "Andrij Mykolajowytsch Schewtschenko",
+     "Andriy Mykolayovych Shevchenko"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.409,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q43744",
+    "name": "Gerd Müller",
+    "varianten": [
+     "Bomber der Nation",
+     "Kleines dickes Müller",
+     "Gerd Muller",
+     "Gerd Mueller",
+     "Gerhard Müller",
+     "Gerhard Muller",
+     "Gerhard Mueller"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q483629",
+    "name": "Marco van Basten",
+    "varianten": [
+     "Van Basten",
+     "Marcel van Basten"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q67964",
+    "name": "Roberto Baggio",
+    "varianten": [],
+    "sprachversionen": 83,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q102027",
+    "name": "Fabio Cannavaro",
+    "varianten": [
+     "Il muro de Berlino"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.394,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q128829",
+    "name": "Michael Owen",
+    "varianten": [
+     "Michael James Owen"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.384,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q164546",
+    "name": "Alfredo Di Stéfano",
+    "varianten": [
+     "Alfredo Di Stefano",
+     "Alfredo Di Stéfano Laulhe",
+     "Stéfano",
+     "Alfredo Stéfano Di Stéfano Laulhé",
+     "Alfredo Stefano di Stefano Laulhe"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.399,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q171583",
+    "name": "Bobby Charlton",
+    "varianten": [
+     "Robert Charlton",
+     "Sir Robert Charlton",
+     "Sir Bobby Charlton"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.394,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q20994118",
+    "name": "Rodri",
+    "varianten": [
+     "Rodrigo Hernández Cascante",
+     "Rodrigo"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q36386",
+    "name": "Lothar Matthäus",
+    "varianten": [
+     "Lothar Matthaus",
+     "Lothar Matthaeus",
+     "Lothar Herbert Matthäus",
+     "Lothar Herbert Matthaus",
+     "Lothar Herbert Matthaeus",
+     "Lothar H. Matthäus",
+     "Lothar H. Matthaus",
+     "Lothar H. Matthaeus",
+     "L. H. Matthäus",
+     "L. H. Matthaus",
+     "L. H. Matthaeus",
+     "L. Matthäus",
+     "L. Matthaus",
+     "L. Matthaeus",
+     "Matthäus, Lothar Herbert",
+     "Matthaus, Lothar Herbert",
+     "Matthaeus, Lothar Herbert"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.394,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q483145",
+    "name": "Luís Figo",
+    "varianten": [
+     "Luís Filipe Madeira Caeiro Figo",
+     "Luis Figo",
+     "Luis Filipe Madeira Caeiro Figo",
+     "Luís Filipe Madeira Caeiro",
+     "Luis Filipe Madeira Caeiro",
+     "Figo"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q483577",
+    "name": "Rivaldo",
+    "varianten": [
+     "Rivaldo Ferreira",
+     "Rivaldo Vítor Borba Ferreira"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q173972",
+    "name": "Ruud Gullit",
+    "varianten": [
+     "Ruud Dil Gullit",
+     "Gullit"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.354,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q178628",
+    "name": "Paolo Rossi",
+    "varianten": [],
+    "sprachversionen": 67,
+    "bekanntheit": 0.338,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q152832",
+    "name": "Kevin Keegan",
+    "varianten": [
+     "Joseph Kevin Keegan"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q164521",
+    "name": "George Best",
+    "varianten": [
+     "Georgie Best"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q186691",
+    "name": "Oleg Blochin",
+    "varianten": [
+     "Oleh Blokhin",
+     "Oleg Blokhin",
+     "Oleh Wolodymyrowytsch Blochin",
+     "Oleg Wladimirowitsch Blochin",
+     "Oleg Vladimirovich Blokhin",
+     "Oleh Blochin"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q187125",
+    "name": "Christo Stoitschkow",
+    "varianten": [
+     "Hristo Stoichkov",
+     "Hristo Stoitchkov",
+     "Stoichkov",
+     "Christo Stoitschkow Stoitschkow",
+     "Христо Стоичков",
+     "Christo Stoičkov",
+     "Xristo Stoiçkov",
+     "Hristo Stoichkov Stoichkov"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.328,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q152871",
+    "name": "Karl-Heinz Rummenigge",
+    "varianten": [
+     "Kalle Rummenigge"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.298,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q171295",
+    "name": "Pavel Nedvěd",
+    "varianten": [
+     "Pavel Nedved"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q123118",
+    "name": "Raymond Kopa",
+    "varianten": [
+     "Raymond Kopaszewski"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.278,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q13494",
+    "name": "Jean-Pierre Papin",
+    "varianten": [
+     "Jean-Pierre Roger Guillaume Papin"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q216140",
+    "name": "Stanley Matthews",
+    "varianten": [
+     "Stan Matthews",
+     "Sir Stanley Matthews"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q220700",
+    "name": "Omar Sívori",
+    "varianten": [
+     "Enrique Sívori",
+     "Sívori",
+     "Enrique Sivori",
+     "Omar Sivori",
+     "Enrique Omar Sívori",
+     "Enrique Omar Sivori"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q233565",
+    "name": "Denis Law",
+    "varianten": [],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q201534",
+    "name": "Flórián Albert",
+    "varianten": [
+     "Florian Albert",
+     "Császár Albert"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q230046",
+    "name": "Gianni Rivera",
+    "varianten": [
+     "Giovanni Rivera"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q57183",
+    "name": "Matthias Sammer",
+    "varianten": [
+     "M. Sammer",
+     "Sammer",
+     "Sammer, Matthias"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q153463",
+    "name": "Allan Simonsen",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q223158",
+    "name": "Josef Masopust",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q270367",
+    "name": "Luis Suárez",
+    "varianten": [
+     "Luis Suárez Miramontes",
+     "Luisito"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.232,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q311410",
+    "name": "Ihor Bjelanow",
+    "varianten": [
+     "Igor Belanov",
+     "Igor Belanow",
+     "Ihor Iwanowytsch Bjelanow",
+     "Igor Iwanowitsch Belanow",
+     "Ihor Byelanov"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.222,
+    "etwa_1_von": 17
+   }
+  ]
+ },
+ {
+  "id": "wm2022-teilnehmer",
+  "text": "Nenn ein Land, das bei der WM 2022 in Katar dabei war",
+  "stufe": "stammtisch",
+  "art": "land",
+  "hinweis": "",
+  "stichtag": "2026-12-16",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2022 FIFA World Cup",
+    "revision": 1391352176
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2022",
+    "revision": 270848654
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q117",
+    "name": "Ghana",
+    "varianten": [
+     "Republik Ghana",
+     "GHA",
+     "Republic of Ghana"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.748,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q142",
+    "name": "Frankreich",
+    "varianten": [
+     "France",
+     "Französische Republik",
+     "FRA",
+     "République française",
+     "Francia",
+     "French Republic"
+    ],
+    "sprachversionen": 102,
+    "bekanntheit": 0.953,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q155",
+    "name": "Brasilien",
+    "varianten": [
+     "Brazil",
+     "Föderative Republik Brasilien",
+     "BRA",
+     "Brasil",
+     "Federative Republic of Brazil"
+    ],
+    "sprachversionen": 104,
+    "bekanntheit": 0.972,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q17",
+    "name": "Japan",
+    "varianten": [
+     "Land der aufgehenden Sonne",
+     "JPN",
+     "JAP",
+     "Jap",
+     "日本国",
+     "日本國",
+     "Nippon",
+     "Nihon",
+     "State of Japan",
+     "Land of the Rising Sun",
+     "Nippon-koku",
+     "Nihon-koku",
+     "Iapan",
+     "Iapon",
+     "Land of Rising Sun"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.822,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q183",
+    "name": "Deutschland",
+    "varianten": [
+     "Germany",
+     "Bundesrepublik Deutschland",
+     "BR Deutschland",
+     "DEU",
+     "BRD",
+     "GER",
+     "FRG",
+     "Federal Republic of Germany"
+    ],
+    "sprachversionen": 107,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q21",
+    "name": "England",
+    "varianten": [
+     "ENG",
+     "England, United Kingdom",
+     "England, UK"
+    ],
+    "sprachversionen": 102,
+    "bekanntheit": 0.953,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q224",
+    "name": "Kroatien",
+    "varianten": [
+     "Croatia",
+     "Republik Kroatien",
+     "HRV",
+     "CRO",
+     "Republic of Croatia"
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.804,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q29",
+    "name": "Spanien",
+    "varianten": [
+     "Spain",
+     "Königreich Spanien",
+     "ESP",
+     "Kingdom of Spain"
+    ],
+    "sprachversionen": 102,
+    "bekanntheit": 0.953,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q30",
+    "name": "Vereinigte Staaten",
+    "varianten": [
+     "United States",
+     "Vereinigte Staaten von Amerika",
+     "US-Amerika",
+     "U.S.-Amerika",
+     "Staaten von Amerika",
+     "VSA",
+     "V.S.A.",
+     "V. S. A.",
+     "Staaten",
+     "die Staaten",
+     "V.S.",
+     "V. S.",
+     "U. S. A.",
+     "U. S.",
+     "Amerika",
+     "USA",
+     "EUA",
+     "U.S.",
+     "U.S.A.",
+     "the States",
+     "the United States of America",
+     "US of America",
+     "the US",
+     "the U.S.",
+     "the US of A",
+     "U.S. of America",
+     "the US of America",
+     "the USA",
+     "the U.S.A.",
+     "the U.S. of A",
+     "US of A",
+     "the U.S. of America",
+     "the United States",
+     "Merica",
+     "Murica",
+     "United States of America",
+     "'Murica"
+    ],
+    "sprachversionen": 84,
+    "bekanntheit": 0.785,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q31",
+    "name": "Belgien",
+    "varianten": [
+     "Belgium",
+     "Königreich Belgien",
+     "BEL",
+     "Kingdom of Belgium"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.813,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q35",
+    "name": "Dänemark",
+    "varianten": [
+     "Denmark",
+     "DNK",
+     "DEK",
+     "DEN",
+     "TAN",
+     "Denmark proper",
+     "metropolitan Denmark",
+     "Dania",
+     "Danmark",
+     "Danemark"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.738,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q36",
+    "name": "Polen",
+    "varianten": [
+     "Poland",
+     "Republik Polen",
+     "POL",
+     "Polonia",
+     "Republic of Poland"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.794,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q39",
+    "name": "Schweiz",
+    "varianten": [
+     "Switzerland",
+     "Eidgenossenschaft",
+     "Confoederatio Helvetica",
+     "Confœderatio Helvetica",
+     "CHE",
+     "SUI",
+     "Schweizerische Eidgenossenschaft",
+     "Swiss Confederation",
+     "Swiss"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.832,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q408",
+    "name": "Australien",
+    "varianten": [
+     "Australia",
+     "Commonwealth von Australien",
+     "AUS",
+     "Commonwealth of Australia",
+     "Straya",
+     "Aussieland",
+     "Stralia",
+     "New Holland",
+     "New Hollandia",
+     "Nova Hollandia",
+     "Down Under",
+     "Stria",
+     "The Commonwealth of Australia",
+     "'Straya"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.729,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q414",
+    "name": "Argentinien",
+    "varianten": [
+     "Argentina",
+     "ARG",
+     "Argentine Republic",
+     "Republic of Argentina",
+     "Republica Argentina"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.935,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q45",
+    "name": "Portugal",
+    "varianten": [
+     "Portugiesische Republik",
+     "PRT",
+     "República Portuguesa",
+     "Portuguese Republic",
+     "POR"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.86,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q55",
+    "name": "Niederlande",
+    "varianten": [
+     "Netherlands",
+     "die Niederlande",
+     "NED",
+     "NLD",
+     "Olanda",
+     "Nederland",
+     "Holland",
+     "the Netherlands",
+     "Nederlanden",
+     "de Nederlanden"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.822,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q77",
+    "name": "Uruguay",
+    "varianten": [
+     "República Oriental del Uruguay",
+     "Republik Östlich des Uruguay",
+     "URY",
+     "URU",
+     "Oriental Republic of Uruguay",
+     "Eastern Republic of Uruguay"
+    ],
+    "sprachversionen": 90,
+    "bekanntheit": 0.841,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q884",
+    "name": "Südkorea",
+    "varianten": [
+     "South Korea",
+     "Republik Korea",
+     "Süd-Korea",
+     "Hanguk",
+     "Suedkorea",
+     "Daehan Minguk",
+     "Korea",
+     "KOR",
+     "ROK",
+     "Republic of Korea",
+     "Rep. Korea",
+     "S. Korea",
+     "Korea Republic",
+     "Daehanminguk",
+     "Korea (South)",
+     "Choson",
+     "Silla"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.766,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q948",
+    "name": "Tunesien",
+    "varianten": [
+     "Tunisia",
+     "Tunesische Republik",
+     "TUN",
+     "Republic of Tunisia",
+     "Tunisian Republic"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.729,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q96",
+    "name": "Mexiko",
+    "varianten": [
+     "Mexico",
+     "Vereinigte Mexikanische Staaten",
+     "Mexihco",
+     "México",
+     "MEX",
+     "Mexican United States",
+     "Mexican Republic",
+     "US of M",
+     "United States of Mexico",
+     "United Mexican States",
+     "MXN"
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.804,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1009",
+    "name": "Kamerun",
+    "varianten": [
+     "Cameroon",
+     "CAM",
+     "CMR",
+     "Republic of Cameroon"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1028",
+    "name": "Marokko",
+    "varianten": [
+     "Morocco",
+     "Königreich Marokko",
+     "MAR",
+     "Kingdom of Morocco",
+     "Marocco",
+     "al-Maġrib",
+     "Lmaġrib",
+     "Maroc"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.71,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1041",
+    "name": "Senegal",
+    "varianten": [
+     "Republik Senegal",
+     "Sénégal",
+     "SEN",
+     "Republic of Senegal"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.71,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q16",
+    "name": "Kanada",
+    "varianten": [
+     "Canada",
+     "CAN"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.626,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q25",
+    "name": "Wales",
+    "varianten": [
+     "WAL",
+     "WLS",
+     "CYM"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.673,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q403",
+    "name": "Serbien",
+    "varianten": [
+     "Serbia",
+     "Republik Serbien",
+     "Republika Srbija",
+     "Republic of Serbia"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q736",
+    "name": "Ecuador",
+    "varianten": [
+     "Republik Ecuador",
+     "Ekuador",
+     "ECU",
+     "República del Ecuador",
+     "Republic of Ecuador",
+     "Republic of the Equator",
+     "Republic of Equator",
+     "The Ecuadorian State"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.636,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q794",
+    "name": "Iran",
+    "varianten": [
+     "Islamische Republik Iran",
+     "Persien",
+     "IRN",
+     "Islamic Republic of Iran",
+     "Islamic Rep. Iran",
+     "IRI"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.72,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q800",
+    "name": "Costa Rica",
+    "varianten": [
+     "Kostarika",
+     "Kosta Rika",
+     "Republik Costa Rica",
+     "CRI",
+     "CRC",
+     "Republic of Costa Rica"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q846",
+    "name": "Katar",
+    "varianten": [
+     "Qatar",
+     "Staat Katar",
+     "QAT",
+     "State of Qatar"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.654,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q851",
+    "name": "Saudi-Arabien",
+    "varianten": [
+     "Saudi Arabia",
+     "Königreich Saudi-Arabien",
+     "SAU",
+     "KSA",
+     "Kingdom of Saudi Arabia",
+     "Saudi"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.673,
+    "etwa_1_von": 3
+   }
+  ]
+ }
+]

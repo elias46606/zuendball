@@ -1,12 +1,59 @@
 <!doctype html>
 <html lang="de">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zündball</title></head>
-<body style="font:18px system-ui;padding:24px;background:#2f5a24;color:#fff">
-<h1>Zündball · Etappe 1</h1>
-<p>Standbilder der drei Looks:</p>
-<ul>
-<li><a style="color:#e4ff1a" href="/stills.html?look=a">A · Kreisliga-Sonntag</a> (<a style="color:#e4ff1a" href="/stills.html?look=a&kb=1">mit Tastatur</a>)</li>
-<li><a style="color:#e4ff1a" href="/stills.html?look=b">B · Stickeralbum</a> (<a style="color:#e4ff1a" href="/stills.html?look=b&kb=1">mit Tastatur</a>)</li>
-<li><a style="color:#e4ff1a" href="/stills.html?look=c">C · Blechspielzeug am Kicker</a> (<a style="color:#e4ff1a" href="/stills.html?look=c&kb=1">mit Tastatur</a>)</li>
-</ul>
-</body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#2f5a24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Zündball</title>
+</head>
+<body>
+<div id="app" class="look-a spiel">
+  <div id="buehne"></div>
+  <div id="hud">
+    <section class="frage">
+      <div class="frage-kopf"><span class="runde">Übungsrunde</span><span class="rechts"><span class="stufe">Stammtisch</span><button class="ton" type="button">Ton an</button></span></div>
+      <p class="frage-text">Gleich geht’s los.</p>
+      <div class="genannt"></div>
+    </section>
+    <section class="dock">
+      <div class="meldung" aria-live="polite"></div>
+      <div class="dran-tab">Du bist dran</div>
+      <div class="lunte" aria-hidden="true"><div class="seil"></div><div class="asche"></div><span class="glut"></span></div>
+      <div class="vorschlaege"></div>
+      <form class="eingabe" autocomplete="off">
+        <input id="antwort" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="words" enterkeyhint="send" aria-label="Deine Antwort" placeholder="Antwort tippen …">
+        <button class="schuss" type="submit">Schuss!</button>
+      </form>
+    </section>
+  </div>
+  <div class="signal-rahmen"></div>
+  <div class="knall-text" aria-live="assertive"></div>
+  <div class="noch-moeglich"></div>
+  <div class="zurueck" hidden>Tipp hier, um weiterzuschreiben</div>
+  <section class="start">
+    <div class="tafel">
+      <h1>Zündball</h1>
+      <p class="unter">Übungsrunde gegen Linus, Jule und Kofi. Fünf Fragen.</p>
+      <ol class="regeln">
+        <li>Ball kommt zu dir: Antwort tippen, <b>Schuss!</b></li>
+        <li>Jede Antwort nur einmal. Falsch kostet nur Zeit.</li>
+        <li>Seltene Antwort = Steilpass, der Nächste wird übersprungen.</li>
+        <li>Wer den Ball beim Knall hat, verliert ein Herz.</li>
+      </ol>
+      <label class="name">Dein Spitzname <input id="spitzname" maxlength="14" autocomplete="nickname" autocapitalize="words" placeholder="z. B. Elias"></label>
+      <button class="bereit" type="button">Bereit</button>
+    </div>
+  </section>
+  <section class="ende" hidden>
+    <div class="tafel">
+      <h2>Abpfiff</h2>
+      <p class="ende-spruch"></p>
+      <ul class="tabelle"></ul>
+      <button class="nochmal" type="button">Nochmal</button>
+    </div>
+  </section>
+</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

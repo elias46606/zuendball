@@ -1,0 +1,53 @@
+[
+ {
+  "frage": "wm2014-kader",
+  "quelle_a": "2014 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2014/Deutschland",
+  "nur_b": [
+   "Andreas Köpke",
+   "Hansi Flick",
+   "Joachim Löw",
+   "Oliver Bierhoff"
+  ]
+ },
+ {
+  "frage": "deutsche-meister",
+  "quelle_a": "List of German football champions",
+  "nur_a": [],
+  "quelle_b": "Liste der deutschen Fußballmeister",
+  "nur_b": [
+   "Erster Weltkrieg",
+   "Zweiter Weltkrieg"
+  ]
+ },
+ {
+  "frage": "bl-torschuetzenkoenige",
+  "quelle_a": "Liste der Torschützenkönige der Fußball-Bundesliga",
+  "nur_a": [
+   "Fußballer des Jahres (Deutschland)",
+   "Goldener Schuh (UEFA)"
+  ],
+  "quelle_b": "List of German football champions#Bundesliga",
+  "nur_b": [
+   "Friedhelm Konietzka"
+  ]
+ },
+ {
+  "frage": "ballon-dor",
+  "quelle_a": "Ballon d'Or#Wins by player",
+  "nur_a": [],
+  "quelle_b": "Ballon d’Or",
+  "nur_b": [
+   "Ballon d’Or Dream Team",
+   "FIFA Ballon d’Or"
+  ]
+ },
+ {
+  "frage": "wm2022-teilnehmer",
+  "quelle_a": "2022 FIFA World Cup",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022",
+  "nur_b": []
+ }
+]
