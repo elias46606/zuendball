@@ -38,7 +38,7 @@
 @keyframes wackeln { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 
 /* Knall-Spruch groß in der Mitte */
-.knall-text { position: absolute; left: 14px; right: 14px; top: 38%; z-index: 4; pointer-events: none; text-align: center;
+.knall-text { position: absolute; left: 14px; right: 14px; top: 38%; z-index: 4; pointer-events: none; text-align: center; padding: 10px 8px 12px; border-radius: 6px; background: rgba(18,36,20,.62);
   font-family: 'Alfa Slab One', serif; font-size: 30px; line-height: 1.12; color: #fff;
   -webkit-text-stroke: 1.5px var(--ol); text-shadow: 0 4px 0 var(--ol), 0 8px 18px rgba(0,0,0,.35); opacity: 0; transform: scale(.7); transition: opacity .2s, transform .25s cubic-bezier(.3,1.6,.5,1); }
 .knall-text.an { opacity: 1; transform: none; }

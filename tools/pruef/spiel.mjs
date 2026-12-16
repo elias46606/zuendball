@@ -11,7 +11,7 @@ const p = await b.newPage({ viewport: { width: 390, height: H }, deviceScaleFact
 const fehler = [];
 p.on('pageerror', (e) => fehler.push('PAGEERR ' + e.message));
 p.on('console', (m) => { if (m.type() === 'error') fehler.push(m.type() + ' ' + m.text()); });
-await p.goto('http://127.0.0.1:5173/');
+await p.goto(process.env.URL || 'http://127.0.0.1:5173/');
 await p.waitForTimeout(2500);
 let n = 0;
 const shot = async (t) => p.screenshot({ path: `${out}/${typ}-${H}-${String(n++).padStart(2, '0')}-${t}.png` });

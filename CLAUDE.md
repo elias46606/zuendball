@@ -9,7 +9,7 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - Nichts veröffentlichen (Deploy), bevor der Auftraggeber es ausdrücklich sagt.
 
 ## Feste Regeln
-**Look „Sonntagmorgen, Kreisliga“ (Look-Wahl in Etappe 1 steht noch aus, siehe Entscheidungen).**
+**Look A „Sonntagmorgen, Kreisliga“ (gewählt 2026-12-16).**
 - Gezeichnete Figuren aus Teilen (Kopf, Frisur, Bart, Brille, Trikot, Nummer, Stutzen, Größe), kräftige Umrisse, große Köpfe. Kein Pixel-Look.
 - Der Ball ist der Star: alter Lederball mit Lunte, eigener Charakter, wird nervöser, glüht, zittert, qualmt. Anders als der TopBinz-Ball.
 - Eine einzige Signalfarbe heißt „du bist dran“ und kommt sonst nirgends vor: `--signal: #e4ff1a` (Leibchen-Gelb). Nicht für Trikots, Knöpfe oder Deko verwenden.
@@ -52,8 +52,16 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
 - `npm test` – Vitest
 - `npx tsc --noEmit` – Typprüfung
+- `npm run einzeldatei` – ganzes Spiel als eine Datei nach `dist-einzel/index.html` (läuft per Doppelklick, ohne Server)
+- `node tools/pruef/spiel.mjs <chromium|webkit> <höhe> <sekunden> <ordner>` – spielt automatisch und macht Bilder (Dev-Server muss laufen; `NUR_KNALL=1`, `URL=` für andere Adresse)
+- `/?test=leer` (nur Dev) – Frage 1 auf 3 Antworten gekürzt, um „leer gespielt“ zu sehen
+- `python3 tools/daten/baue_fragen.py` / `baue_namen.py` – Fragen und Namensdatenbank neu aus Wikipedia/Wikidata bauen
 
 ## Aufbau
+- `shared/logik/` – reine Spiellogik mit Tests (`text`, `erkennen`, `lunte`, `runde`, `bots`, `simulation`); `shared/protokoll.ts` Nachrichten Server↔Handy; `shared/sprueche.ts` Sprüche
+- `data/fragen.json` (Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/`
+- `src/main.ts` – HTML-Oberfläche und Ablauf; `src/scene/Spiel.ts` – Phaser-Spielszene
+- `src/spiel/lokal.ts` – lokaler Spielleiter mit Bots (spielt dieselbe Rolle wie später das Durable Object); `src/spiel/ton.ts` WebAudio-Töne; `src/spiel/kader.ts` Bots
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
 - `src/art/ball.ts` – Lederball mit Lunte, Nervosität 0–3
 - `src/scene/Platz.ts` – Phaser-Szene: Hintergrund, Figurenkreis, Ball
@@ -71,3 +79,10 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-16: SVG-Texturen als base64-data-URL laden (Phaser-Loader erwartet base64).
 - Vorversion geprüft: `norm` macht ae/oe/ue → a/o/u auf beiden Seiten (passt), `finde` wählt bei mehrdeutigem Nachnamen still den ersten → muss nachfragen. Listen wirken aus dem Gedächtnis → jede gegen zwei Quellen prüfen.
 - Repo ist öffentlich: TopBinz-Screenshots bleiben lokal (`referenz-topbinz/` ist in .gitignore).
+- 2026-12-16: Look A „Kreisliga“ gewählt.
+- 2026-12-16: Etappe 2 läuft lokal: `LokalerRaum` simuliert den Server samt 40–100 ms Latenz; Etappe 3 ersetzt ihn durch das Durable Object mit gleichem Protokoll.
+- 2026-12-16: Lunten-Anzeige absichtlich ungenau (Nervosität nach geschätzter Grundzeit, Seil nie leer, Ticken mit Zufall), damit sie den Knall nicht verrät.
+- 2026-12-16: Seltenheit = Sprachversionen des Wikipedia-Artikels relativ zur bekanntesten Antwort; „etwa 1 von N“ = round(1,5 / b^1,6); Steilpass ab N ≥ 5.
+- 2026-12-16: Quellen: de- und en-Wikipedia-Liste mit fester Revision, Abgleich per Wikidata-QID; Widersprüche in `data/abweichungen.json`, strittige Einträge raus.
+- 2026-12-16: Töne werden mit WebAudio erzeugt, keine Audiodateien.
+- 2026-12-16: WebKit-Tests brauchen die Umgebung „zuendball“ (erlaubt cdn.playwright.dev) und `npx playwright install-deps webkit`.

@@ -30,6 +30,8 @@ const dpr = Math.min(3, window.devicePixelRatio || 1);
 // Reihenfolge der Fragen: von Stammtisch zu Kenner
 const FOLGE = ['wm2014-kader', 'wm2022-teilnehmer', 'deutsche-meister', 'bl-torschuetzenkoenige', 'ballon-dor'];
 const fragen = FOLGE.map((id) => FRAGEN.find((f) => f.id === id)!);
+// Nur beim Entwickeln: ?test=leer spielt mit einer Mini-Frage, um "leer gespielt" zu sehen
+if (import.meta.env.DEV && new URLSearchParams(location.search).get('test') === 'leer') fragen[0] = { ...fragen[0], antworten: fragen[0].antworten.slice(0, 3) };
 const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
@@ -277,11 +279,13 @@ async function ereignis(e: AnHandy) {
       lunte.style.setProperty('--rest', '0');
       setzeIchDran(false);
       vorschlagBox.innerHTML = '';
+      meldung.innerHTML = '';
       const v = e.spieler.find((s) => s.id === e.verlierer)!;
       setTimeout(() => { TON.knall(); setTimeout(() => TON.herz(), 250); }, 420);
       const kt = $('.knall-text');
       setTimeout(() => {
-        kt.innerHTML = `${esc(e.spruch)}${e.raus && e.rausSpruch ? `<small>${esc(e.rausSpruch)}</small>` : ''}`;
+        const herzZeile = e.verlierer === ICH ? `Du verlierst ein Herz · noch ${v.herzen}` : `${name(e.verlierer)} verliert ein Herz · noch ${v.herzen}`;
+        kt.innerHTML = `${esc(e.spruch)}<small>${esc(e.raus && e.rausSpruch ? e.rausSpruch : herzZeile)}</small>`;
         kt.classList.add('an');
       }, 900);
       setTimeout(() => {
@@ -300,7 +304,12 @@ async function ereignis(e: AnHandy) {
       lunte.classList.add('aus');
       setzeIchDran(false);
       TON.jubel();
-      szene.blase(e.von, e.name, 'richtig', undefined, 2000);
+      meldung.innerHTML = '';
+      const letzter = document.createElement('span');
+      letzter.textContent = e.name; letzter.className = 'neu';
+      $('.genannt').querySelectorAll('.neu').forEach((x) => x.classList.remove('neu'));
+      $('.genannt').prepend(letzter);
+      if (e.von === ICH) { input.value = ''; vorschlagBox.innerHTML = ''; }
       szene.jubel();
       const kt = $('.knall-text');
       kt.innerHTML = `Leer gespielt!<small>${esc(e.spruch)}</small>`;

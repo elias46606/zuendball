@@ -70,6 +70,14 @@ export const SPRUECHE = {
     'Heute heißt der Sieger {name}.', '{name} lacht zuletzt.', 'Unkaputtbar: {name}.', '{name} darf nächste Woche die Nummer aussuchen.',
     '{name} gewinnt. Die anderen schieben die Tore weg.', 'Glückwunsch, {name}. Kreisliga in Reinform.',
   ],
+  // Mehrere mit gleich vielen Herzen: {namen} = "Elias, Jule und Kofi"
+  siegerMehrere: [
+    '{namen} teilen sich den Sonntag.', 'Unentschieden. {namen} gewinnen gemeinsam.', '{namen} stehen alle noch. Sieg für alle.',
+    'Geteilter Pott für {namen}.', '{namen} gewinnen. Elfmeterschießen fällt aus.', 'Keiner gibt nach: {namen} gewinnen.',
+    '{namen} feiern zusammen am Grill.', 'Punktgleich: {namen}.', '{namen} gewinnen. Der Schiri hat keine Lust auf Verlängerung.',
+    'Doppelspitze, mindestens: {namen}.', '{namen} teilen sich die Kapitänsbinde.', 'Gemeinsamer Sieg für {namen}. Kreisliga halt.',
+    '{namen} gewinnen und streiten, wer die Netze abbaut.', 'Gleichstand. {namen} jubeln im Chor.', '{namen} gewinnen. Die Bratwurst wird geteilt.',
+  ],
 } as const;
 
 export type Situation = keyof typeof SPRUECHE;

@@ -107,8 +107,11 @@ export class LokalerRaum {
   private ende() {
     const max = Math.max(...this.z.spieler.map((s) => s.herzen));
     const sieger = this.z.spieler.filter((s) => s.herzen === max && max > 0).map((s) => s.id);
-    const namen = sieger.map((id) => this.name(id)).join(' und ');
-    this.senden({ t: 'ende', sieger, spruch: this.spr('sieger', { name: namen }), spieler: this.info() });
+    const n = sieger.map((id) => this.name(id));
+    const spruch = n.length > 1
+      ? this.spr('siegerMehrere', { namen: n.slice(0, -1).join(', ') + ' und ' + n[n.length - 1] })
+      : this.spr('sieger', { name: n[0] ?? '' });
+    this.senden({ t: 'ende', sieger, spruch, spieler: this.info() });
   }
 
   /** Nachricht vom Handy des echten Spielers. */

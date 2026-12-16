@@ -2,6 +2,7 @@
 import Phaser from 'phaser';
 import { figurSVG, ANKER, type Aussehen, type Pose } from '../art/figure';
 import { ballSVG, funkeSVG } from '../art/ball';
+import platzBild from '../assets/platz-a.jpg';
 
 export interface Figur { id: string; name: string; aussehen: Aussehen; herzen: number; herzenMax: number; ich?: boolean }
 export interface Flaeche { x: number; y: number; w: number; h: number }
@@ -63,7 +64,7 @@ export class Spiel extends Phaser.Scene {
 
   preload() {
     const figuren = this.registry.get('figuren') as Figur[];
-    this.load.image('bg', `${import.meta.env.BASE_URL}bg/a.jpg`);
+    this.load.image('bg', platzBild);
     const k = this.dpr * 1.25;
     for (const s of figuren) {
       for (const pose of POSEN) {
@@ -440,6 +441,9 @@ export class Spiel extends Phaser.Scene {
         const bx = this.ball.x, by = this.ball.y - 24 * this.bs;
         // 2) Explosion
         this.ball.setVisible(false); this.ballSchatten.setVisible(false);
+        this.blasenWeg();
+        this.dran = '';
+        for (const f of this.figs.values()) this.zeichneSchild(f);
         if (!this.reduziert) { cam.flash(220, 255, 247, 220); cam.shake(420, 0.014); }
         const ring = this.add.circle(bx, by, 10, 0xfff3c0, 0.9).setDepth(990).setBlendMode(Phaser.BlendModes.ADD);
         this.tweens.add({ targets: ring, radius: 140, alpha: 0, duration: 520, ease: 'Cubic.easeOut', onComplete: () => ring.destroy() });
@@ -519,15 +523,23 @@ export class Spiel extends Phaser.Scene {
   /** Neue Runde: Ball ist wieder ganz, Lunte frisch. */
   neuerBall(dran: string, ichDran: boolean) {
     this.nerv = 0;
+    this.blasenWeg();
     this.ball.setVisible(true).setAlpha(1);
     this.setzeDran(dran, ichDran, true);
     this.legeBall(dran, true);
     if (!this.reduziert) { this.ball.setScale(0.2); this.tweens.add({ targets: this.ball, scale: 1, duration: 360, ease: 'Back.easeOut' }); }
   }
 
+  /** Alle Sprechblasen weg (Knall, neue Runde). */
+  blasenWeg() {
+    for (const o of this.figs.values()) if (o.blase) { o.blase.c.destroy(); o.blase = undefined; }
+  }
+
   /** Frage leer gespielt: alle jubeln. */
   jubel() {
     this.ball.setVisible(false); this.ballSchatten.setVisible(false);
+    this.dran = '';
+    for (const f of this.figs.values()) this.zeichneSchild(f);
     for (const o of this.figs.values()) if (!o.raus) {
       this.setzePose(o.d.id, 'jubeln', 3000);
       if (!this.reduziert) this.tweens.add({ targets: o.c, y: '-=14', duration: 220, yoyo: true, repeat: 5, delay: Math.random() * 200, ease: 'Quad.easeOut' });
