@@ -1,0 +1,73 @@
+# Zündball
+
+Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht reihum, jeder nennt schnell eine passende Antwort, die noch keiner hatte; wer ihn beim Knall hat, verliert ein Herz. Vorbild und Konkurrenz: Modus „Rondo“ auf topbinz.io. Der vollständige Auftrag liegt in `docs/AUFTRAG.md`.
+
+## Wer entscheidet was
+- Der Auftraggeber entscheidet Aussehen und Spielgefühl. Technik entscheidet Claude und sagt sie in einem Satz.
+- An jedem STOPP (Etappen unten) Ergebnis zeigen und auf Okay warten.
+- Nie behaupten, etwas sei getestet, wenn es nicht getestet ist. Dazuschreiben, was nur ein echtes Handy zeigen kann.
+- Nichts veröffentlichen (Deploy), bevor der Auftraggeber es ausdrücklich sagt.
+
+## Feste Regeln
+**Look „Sonntagmorgen, Kreisliga“ (Look-Wahl in Etappe 1 steht noch aus, siehe Entscheidungen).**
+- Gezeichnete Figuren aus Teilen (Kopf, Frisur, Bart, Brille, Trikot, Nummer, Stutzen, Größe), kräftige Umrisse, große Köpfe. Kein Pixel-Look.
+- Der Ball ist der Star: alter Lederball mit Lunte, eigener Charakter, wird nervöser, glüht, zittert, qualmt. Anders als der TopBinz-Ball.
+- Eine einzige Signalfarbe heißt „du bist dran“ und kommt sonst nirgends vor: `--signal: #e4ff1a` (Leibchen-Gelb). Nicht für Trikots, Knöpfe oder Deko verwenden.
+- Schrift: Frage mindestens 24 px, nichts unter 15 px. Text: Atkinson Hyperlegible Next. Titel/Knall je Look: Alfa Slab One (A), Bowlby One (B), Ultra (C).
+- Verboten: dunkles Neon, Lila-Verläufe, graue Karten mit runden Ecken als Hauptlayout, Emojis als Grafik, Standard-Icons statt Zeichnungen, Platzhalter-Kreise als Figuren.
+- Keine Grafiken, Texte, Namen oder Sounds von TopBinz. Keine echten Vereinswappen, keine Fotos/Karikaturen echter Spieler. Echte Namen nur als Text in Fragen und Antworten.
+- Jede Grafik am gerenderten Bild prüfen, nicht am Code.
+
+**Spiel**
+- 2–10 Spieler. 3 Herzen, ab 8 Spielern 2.
+- Lunte: Grundwert `12 + 4 × lebende Spieler` s, zufällig ±35 %, jede Runde 4 % kürzer; nach jedem Pass mindestens 4 s. Nur der Server kennt den Zeitpunkt; Ball und Ticken verraten ihn nicht genau.
+- Falsche oder doppelte Antwort kostet nur Zeit; Grund sofort sichtbar („war schon“, „passt nicht“, „meinst du …?“).
+- Seltene Antwort = Steilpass: Nächster wird übersprungen; bei zwei Spielern halbiert sich die Mindestzeit des Gegners.
+- VAR: unbekannte Antwort, andere tippen „Gilt!“; bis 4 Spieler reicht 1 Stimme, sonst 2. Solche Antworten speichern.
+- Frage leer gespielt: alle jubeln, niemand verliert ein Herz.
+- Verbindung weg: wird übersprungen, 60 s Zeit, um mit demselben Platz zurückzukommen.
+- Antworten: Nachname, Spitzname, fehlende Akzente, kleine Tippfehler zählen. Ab 3 Buchstaben bis zu 3 Vorschläge aus der **gesamten** Namensdatenbank (verrät nichts). Mehrdeutiger Name → Auswahl per Tipp.
+- Ton: trocken, Kreisliga, nie beleidigend. Mindestens 15 Varianten je Situation.
+
+**Technik**
+- TypeScript, Vite, Phaser 4.3.0 für Platz und Figuren. Texte, Knöpfe, Eingabefeld sind HTML über der Szene. Phaser-Regeln: `node_modules/phaser/skills/` (zuerst `phaser4-core`).
+- Server: Cloudflare Worker, ein Durable Object (SQLite) je Raum, WebSockets mit Hibernation, Lunte über Alarm. Seite und Server unter derselben Adresse. Lokal ohne Konto mit `wrangler dev`.
+- Der Server entscheidet alles (Reihenfolge, Zeit, richtig/falsch). Handys bekommen weder Knallzeitpunkt noch Antwortliste.
+- Spiellogik als reine Funktionen in eigenem Ordner, ohne Netz und Grafik, mit Tests.
+- Keine direkte Verbindung zwischen Handys.
+- iPhone zuerst: Spielansicht muss bei 390×400 sichtbarer Fläche komplett funktionieren (`visualViewport`). Fokus beim Tipp auf „Bereit“ setzen und Feld das ganze Spiel aktiv lassen. Ton erst nach Tipp, alles Wichtige auch sichtbar. Kein Vibrieren einplanen. Nach Sperre/App-Wechsel automatisch wieder drin.
+- Fragen: Wikidata oder Listen mit zweiter Quelle abgeglichen, nichts aus dem Gedächtnis. Je Frage: Text, Stufe (Stammtisch/Kenner/Nerd), Antworten mit Schreibweisen, Stichtag, Quelle. Lieber weniger, dafür belegt. Rund 60 % Deutschland-Bezug.
+- Daten: nur Spitzname, Figur, Spielergebnisse. Keine Konten, kein Tracking, keine Werbung. Gruppen löschen sich nach 12 Monaten ohne Spiel.
+- Nicht bauen: Shop, Münzen, Kartenpakete, Glücksrad, Rangliste/Chat mit Fremden, App-Store-Version.
+
+## Etappen
+1. Look: drei Standbilder A/B/C, 390×844 und mit Tastatur. **STOPP: Auftraggeber wählt.**
+2. Ein perfekter Moment: eine Runde gegen Bots, alle Animationen und Ton, fünf Fragen. **STOPP: er spielt.**
+3. Online: Räume, Link, Kabine, Wiederverbinden, 2–10 Spieler. **STOPP: Test mit Freund auf zwei Handys.**
+4. Alles drumherum: Figur bauen, Bank, VAR, Ende, Spielbericht, alle Fragen, eigene Fragen.
+5. Dranbleiben: feste Gruppe, ewige Tabelle, Titel. **STOPP vor dem Veröffentlichen.**
+
+## Befehle
+- `npm run dev` – Vite auf http://127.0.0.1:5173 (`/stills.html?look=a|b|c&kb=0|1`, `/lab.html` Figuren, `/lab-ball.html` Ball)
+- `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
+- `npm test` – Vitest
+- `npx tsc --noEmit` – Typprüfung
+
+## Aufbau
+- `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
+- `src/art/ball.ts` – Lederball mit Lunte, Nervosität 0–3
+- `src/scene/Platz.ts` – Phaser-Szene: Hintergrund, Figurenkreis, Ball
+- `src/styles/` – HTML-Oberfläche je Look; `src/ui/tastatur.ts` nur Attrappe für Standbilder
+- `public/bg/` – Hintergründe (Higgsfield, nano_banana_3); Originale lokal in `art-quellen/` (nicht im Repo)
+- `alt/index.html` – Vorversion: nur `KATEGORIEN` und `norm`/`dist`/`finde` sind brauchbar, Aussehen nicht übernehmen
+
+## Entscheidungen
+- 2026-12-16: Gruppe 4–5 Leute, sehr fußballfest → Fragen starten standardmäßig auf Kenner und Nerd.
+- 2026-12-16: Higgsfield für Hintergründe, Budget bis 100 Credits. Figuren und Ball in SVG (müssen aus Teilen gebaut und animiert werden). Verbraucht bis Etappe 1: 4,5 Credits.
+- 2026-12-16: Signalfarbe Leibchen-Gelb `#e4ff1a`.
+- 2026-12-16: Jeder Spieler trägt sein eigenes Trikot (Erkennbarkeit bei 10 Spielern).
+- 2026-12-16: Ich stehe vorne unten in Rückenansicht (Nummer auf dem Rücken), die anderen schauen zum Ball.
+- 2026-12-16: Hohe Pixeldichte: Phaser im Scale-Modus NONE mit Spielgröße × devicePixelRatio und zoom 1/dpr; Kamera-Zoom = dpr, Welt in CSS-Pixeln.
+- 2026-12-16: SVG-Texturen als base64-data-URL laden (Phaser-Loader erwartet base64).
+- Vorversion geprüft: `norm` macht ae/oe/ue → a/o/u auf beiden Seiten (passt), `finde` wählt bei mehrdeutigem Nachnamen still den ersten → muss nachfragen. Listen wirken aus dem Gedächtnis → jede gegen zwei Quellen prüfen.
+- Repo ist öffentlich: TopBinz-Screenshots bleiben lokal (`referenz-topbinz/` ist in .gitignore).

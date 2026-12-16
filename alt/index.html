@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Zündball</title>
+<meta name="claude:search" content="Fußball-Partyspiel für Freunde auf Deutsch: Ein Ball mit brennender Lunte zeigt reihum auf die Spieler, jeder nennt schnell eine passende Antwort zur Frage, und wer beim Knall dran ist, verliert ein Herz. Bolzplatz-Optik mit rotem Tartan und weißen Linien. Spielbar mit einem Handy reihum, gegen Bots oder mit Raumcode. Andere Namen: Bomben-Quiz, Hot Potato, Rondo-Quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a93522">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira+Semi+Condensed:wght@500;600;800&display=swap">
+<style>
+:root{color-scheme:light;--tartan:#a93522;--tartan2:#8f2a1a;--blau:#164480;--blau2:#0f3364;--gelb:#ffd02e;--weiss:#fff8ee;--ink:#1d1210;
+--korn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 -.12'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--tartan) var(--korn);color:var(--weiss);font:600 17px/1.4 "Saira Semi Condensed","Arial Narrow",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.st{font-family:"Saira Stencil One",Impact,sans-serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0}button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:6px;min-height:48px;padding:10px 18px;background:var(--weiss);color:var(--ink);font-weight:800;touch-action:manipulation}
+button:active{transform:translateY(2px)}button:disabled{opacity:.45}
+button.go{background:var(--gelb);font-size:20px;min-height:58px}
+button.leise{background:transparent;color:var(--weiss);box-shadow:inset 0 0 0 2px #fff8ee99}
+input,textarea{width:100%;min-height:50px;border:0;border-radius:6px;padding:10px 14px;background:var(--weiss);color:var(--ink);font-size:18px}
+input::placeholder,textarea::placeholder{color:#6d5a54}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
+button.go:focus-visible,input:focus-visible{outline-color:#fff}
+[hidden]{display:none!important}
+.seite{display:none}body[data-s=home] #home,body[data-s=lobby] #lobby,body[data-s=over] #over,body[data-s=edit] #edit{display:block}body[data-s=game] #game{display:flex}
+.in{width:min(560px,100%);margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-s="home">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="herz" viewBox="0 0 20 18"><path d="M10 17 2 9C-1 5 1 1 5 1c2 0 4 1 5 3 1-2 3-3 5-3 4 0 6 4 3 8z"/></symbol>
+<radialGradient id="licht" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f1e7da"/><stop offset="1" stop-color="#a8968a"/></radialGradient>
+<clipPath id="rund"><circle cx="100" cy="118" r="70"/></clipPath>
+<symbol id="ball" viewBox="0 0 200 200">
+<path d="M122 46c6-22 24-30 40-20" fill="none" stroke="#3a241d" stroke-width="9" stroke-linecap="round"/><path d="M122 46c6-22 24-30 40-20" fill="none" stroke="#d9b98c" stroke-width="5" stroke-dasharray="5 4"/>
+<rect x="103" y="38" width="32" height="20" rx="4" transform="rotate(16 119 48)" fill="#1d1210"/>
+<circle cx="100" cy="118" r="70" fill="url(#licht)"/>
+<g clip-path="url(#rund)" fill="#1d1210" stroke="#1d1210" stroke-width="4" stroke-linejoin="round"><path d="m100 93 25 18-10 29H85l-10-29z"/><path d="m86 42 28 0 8 16-22 14-22-14zM176 92l-18 8-6 26 18 18 20-12zM24 92l18 8 6 26-18 18-20-12zM132 190l-8-22 18-16 24 8zM68 190l8-22-18-16-24 8z"/><path d="M100 93V72M125 111l27-11M115 140l12 22M85 140l-12 22M75 111l-27-11M122 58l36 42M78 58l-36 42M152 126l-10 26M48 126l10 26M124 168H76" fill="none" stroke-width="3"/></g>
+<circle cx="100" cy="118" r="70" fill="none" stroke="#1d1210" stroke-width="4"/>
+</symbol></defs></svg>
+
+<!-- ============ START ============ -->
+<style>
+.kopf{position:relative;height:min(46vh,400px);min-height:290px;overflow:hidden;border-bottom:6px solid var(--weiss)}
+.kopf .kreis{position:absolute;left:50%;bottom:-190px;width:380px;height:380px;margin-left:-190px;border:6px solid var(--weiss);border-radius:50%}
+.kopf h1{position:absolute;left:0;right:0;top:26px;text-align:center;font-size:clamp(52px,16.5vw,100px);white-space:nowrap;color:var(--weiss)}
+.kopf .b{position:absolute;left:50%;bottom:-14px;width:212px;height:212px;margin-left:-106px;transform:rotate(-8deg);filter:drop-shadow(0 12px 0 #0003)}
+.funke{position:absolute;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle,#fff 18%,var(--gelb) 42%,#ff8a1f 62%,#ff8a1f00 72%);animation:f .28s infinite alternate}
+@keyframes f{to{transform:scale(1.45)}}
+.feld{background:var(--blau) var(--korn);min-height:54vh;padding:22px 0 40px}
+.feld .in>*+*{margin-top:12px}.feld label{display:block;margin-bottom:5px}
+.zeile{display:flex;gap:10px}.zeile>input{flex:1}.zeile>button{flex:none}.zeile.h>button{flex:1}
+#code,#homecode{text-transform:uppercase}
+.regeln{margin:22px 0 0;padding:16px 0 0;border-top:3px solid #fff8ee66;list-style:none;font-weight:500}.regeln li{padding-left:28px;position:relative}.regeln li+li{margin-top:8px}.regeln svg{position:absolute;left:0;top:5px;width:17px;height:16px;fill:var(--gelb)}
+.meld{color:var(--gelb);min-height:24px}.klein{font-size:15px;font-weight:500}
+</style>
+<section id="home" class="seite">
+ <div class="kopf"><div class="kreis"></div><h1>Zündball</h1><svg class="b" aria-hidden="true"><use href="#ball"/></svg><i class="funke" id="hf"></i></div>
+ <div class="feld"><div class="in">
+  <div><label for="name">Dein Name</label><input id="name" maxlength="14" autocomplete="nickname" placeholder="Wie nennen dich die anderen?"></div>
+  <div id="online">
+   <button class="go" id="bRaum" style="width:100%">Raum eröffnen</button>
+   <form class="zeile" id="fCode" style="margin-top:12px"><input id="homecode" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Raumcode" aria-label="Raumcode"><button>Beitreten</button></form>
+  </div>
+  <p id="offline" class="klein" hidden>Das hier ist die Testversion ohne Online-Räume. Die Räume mit Code laufen, sobald die Datei auf deiner eigenen Webseite liegt.</p>
+  <div class="zeile h"><button id="bLokal">Ein Handy reihum</button><button id="bBots">Gegen Bots</button></div>
+  <button class="leise" id="bEdit" style="width:100%">Eigene Fragen</button>
+  <p class="meld" id="meld" role="status"></p>
+  <ul class="regeln"><li><svg><use href="#herz"/></svg>Der Ball zeigt auf dich? Nenn eine Antwort, die noch keiner hatte, dann wandert er weiter.</li><li><svg><use href="#herz"/></svg>Wer beim Knall dran ist, verliert ein Herz. Wer zuletzt noch eins hat, gewinnt.</li><li><svg><use href="#herz"/></svg>Seltene Antworten sind ein Steilpass: Der Nächste wird übersprungen.</li><li><svg><use href="#herz"/></svg>Kennt das Spiel eine Antwort nicht, können die anderen sie durchwinken.</li></ul>
+ </div></div>
+</section>
+
+<!-- ============ KABINE (Lobby) ============ -->
+<style>
+#lobby{min-height:100%;background:var(--blau) var(--korn);padding:16px 0 40px}
+#lobby .in>*+*{margin-top:16px}
+.oben{display:flex;justify-content:space-between;align-items:center}.oben button{min-height:44px;padding:8px 14px}
+.codebox{text-align:center;background:var(--tartan);border:5px solid var(--weiss);padding:14px 12px 16px;border-radius:8px}.codebox .st{font-size:72px;letter-spacing:.1em;margin:0 -.1em 10px 0}
+.liste{list-style:none;margin:0;padding:0}.liste li{display:flex;align-items:center;gap:10px;min-height:50px;border-bottom:2px solid #fff8ee40;font-size:20px}.liste li span:first-child{flex:1;overflow-wrap:anywhere}.liste small{color:var(--gelb);font-size:15px}.liste button{min-height:44px;width:44px;padding:0;background:none;color:var(--weiss);font-size:24px}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;margin-bottom:6px}.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{flex:1 1 auto;min-height:46px;padding:8px 10px;background:var(--blau2);color:var(--weiss)}.seg button[aria-pressed=true]{background:var(--weiss);color:var(--ink)}
+</style>
+<section id="lobby" class="seite"><div class="in">
+ <div class="oben"><h2 id="lT" style="font-size:34px">Kabine</h2><button class="leise" data-raus>Verlassen</button></div>
+ <div class="codebox" id="lCode"><p>Raumcode</p><div class="st" id="code">----</div><button id="bLink">Link verschicken</button></div>
+ <form class="zeile" id="fDazu"><input id="dazu" maxlength="14" autocomplete="off" placeholder="Nächster Name" aria-label="Nächster Name"><button>Dazu</button></form>
+ <ul class="liste" id="lListe"></ul>
+ <div id="lOpt" style="display:grid;gap:14px">
+  <fieldset><legend>Herzen</legend><div class="seg" data-opt="hearts"></div></fieldset>
+  <fieldset><legend>Lunte</legend><div class="seg" data-opt="tempo"></div></fieldset>
+  <fieldset><legend>Fragen</legend><div class="seg" data-opt="packs"></div></fieldset>
+ </div>
+ <button class="go" id="bStart" style="width:100%">Anpfiff</button>
+ <p class="meld" id="lMeld" role="status"></p>
+</div></section>
+
+<!-- ============ SPIELFELD ============ -->
+<style>
+#game{position:fixed;left:0;right:0;top:0;height:100dvh;flex-direction:column;background:var(--tartan) var(--korn);overflow:hidden}
+.frage{flex:none;background:var(--weiss);color:var(--ink);padding:8px 6px 9px 14px;display:flex;align-items:center;gap:4px}
+.frage div{flex:1}.frage p{font-size:14px;font-weight:600;color:#6d4a40}.frage h2{text-wrap:wrap;font:800 clamp(18px,5vw,30px)/1.12 "Saira Semi Condensed","Arial Narrow",sans-serif}
+.frage button{min-height:44px;width:44px;padding:0;background:none;flex:none}.frage button svg{width:24px;height:24px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.platz{flex:1;min-height:0;position:relative;width:100%;max-width:980px;margin:0 auto}
+.platz::before{content:"";position:absolute;inset:14% 13%;border:5px solid #fff8eed9;border-radius:50%}
+.platz::after{content:"";position:absolute;left:0;right:0;top:50%;height:5px;margin-top:-2.5px;background:#fff8eed9}
+.mitte{position:absolute;left:50%;top:50%;width:0;height:0;z-index:2}
+.zeiger{position:absolute;left:0;top:-30px;height:60px;width:calc(var(--bz)*.92);transform-origin:0 50%;transition:transform .28s cubic-bezier(.3,1.5,.5,1);background:var(--gelb);clip-path:polygon(0 18%,66% 18%,66% 0,100% 50%,66% 100%,66% 82%,0 82%)}
+.bb{position:absolute;width:var(--bz);height:var(--bz);left:calc(var(--bz)/-2);top:calc(var(--bz)*-.59);transform-origin:50% 59%;transform:scale(calc(.72 + var(--heat)*.42));transition:transform .3s}
+.bb svg{width:100%;height:100%;display:block;overflow:visible}.bb .glut{position:absolute;left:15%;top:24%;width:70%;height:70%;border-radius:50%;background:#ff3b12;mix-blend-mode:multiply;opacity:calc(var(--heat)*.85)}
+.bb .funke{left:73%;top:3%}
+body[data-p=play] .bb>div{animation:w calc(.5s - var(--heat)*.36s) infinite alternate ease-in-out}@keyframes w{from{transform:rotate(calc(-1deg - var(--heat)*5deg))}to{transform:rotate(calc(1deg + var(--heat)*5deg))}}
+.bb>div{position:relative;width:100%;height:100%;transform-origin:50% 59%}
+body[data-p=boom] .bb,body[data-p=boom] .zeiger{display:none}
+.sp{position:absolute;z-index:3;transform:translate(-50%,-50%);width:92px;padding:3px 5px 5px;border-radius:6px;background:var(--blau);text-align:center;transition:background .15s,opacity .2s}
+.sp b{display:block;font-size:15px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sp i{display:flex;justify-content:center;gap:2px;height:12px;font:600 13px/12px inherit;font-style:normal}.sp svg{width:12px;height:11px;fill:#ff8f78}.sp svg.weg{fill:#ffffff38}
+.sp.dran{background:var(--gelb);color:var(--ink);box-shadow:0 0 0 3px var(--weiss)}.sp.dran svg{fill:#c22a14}.sp.dran svg.weg{fill:#1d121030}.sp.raus,.sp.off{opacity:.5}
+.ansage{flex:none;min-height:40px;padding:5px 14px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:18px;overflow:hidden}.ansage span{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.ansage button{flex:none;min-height:40px;padding:4px 14px}
+.ansage[data-k=gut] span,.ansage[data-k=steil] span{color:var(--gelb)}
+#fAnt{flex:none;display:flex;gap:8px;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:var(--blau2)}#fAnt.ich{background:var(--gelb)}#fAnt input{flex:1;font-size:20px;min-height:54px}#fAnt button{background:var(--ink);color:var(--weiss);min-height:54px}#fAnt:not(.ich) button{opacity:.5}
+.tafel{position:absolute;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;text-align:center;padding:10px 18px;gap:8px}.tafel h2{font-size:clamp(34px,11vw,68px)}.tafel p{max-width:34em}
+#tReady{background:var(--tartan)}#tReady .st{font-size:clamp(64px,22vw,130px);color:var(--gelb)}
+#tBoom{background:radial-gradient(circle at 50% 50%,#fff3b8,#ffd02e 55%,#f7b417);color:var(--ink);animation:knall .35s cubic-bezier(.2,1.6,.4,1)}@keyframes knall{from{transform:scale(.2);opacity:0}}
+#tBoom .klein{font-size:16px;font-weight:600}
+#frage2{position:absolute;inset:0;z-index:9;background:#1d1210d9;display:grid;place-content:center;gap:12px;text-align:center;padding:20px}
+@media(max-height:470px){.frage p{display:none}.sp{width:84px}.sp b{font-size:14px}.ansage{min-height:34px;font-size:16px}.tafel h2{font-size:32px}#tReady .st{font-size:60px}}
+</style>
+<section id="game" class="seite">
+ <div class="frage"><div><p id="gR"></p><h2 id="gT"></h2></div><button id="bTon" aria-label="Ton an oder aus"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="ton1" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></button><button id="bWeg" aria-label="Spiel verlassen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="platz" id="platz">
+  <div class="mitte"><div class="zeiger" id="zeiger"></div><div class="bb"><div><svg aria-hidden="true"><use href="#ball"/></svg><div class="glut"></div><i class="funke"></i></div></div></div>
+  <div id="kreis"></div>
+  <div class="tafel" id="tReady" hidden><p id="rWer"></p><div class="st" id="rZahl">3</div></div>
+  <div class="tafel" id="tBoom" hidden><h2 id="bWer"></h2><p id="bWas"></p><p class="klein" id="bFehlt"></p></div>
+ </div>
+ <div class="ansage" id="ansage" aria-live="polite"><span></span><button id="bGilt" hidden>Zählt doch</button></div>
+ <form id="fAnt" autocomplete="off"><input id="ant" maxlength="40" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="send" aria-label="Deine Antwort"><button id="bAnt">Schuss</button></form>
+ <div id="frage2" hidden><h2 style="font-size:32px">Spiel verlassen?</h2><button id="bBleib" class="go">Weiterspielen</button><button class="leise" data-raus>Verlassen</button></div>
+</section>
+
+<!-- ============ ENDE ============ -->
+<style>
+#over{min-height:100%;background:var(--blau) var(--korn)}#over .kopf{background:var(--tartan) var(--korn);height:auto;min-height:0;padding:34px 18px 30px;text-align:center}
+#oWer{font-size:clamp(44px,15vw,96px);color:var(--gelb);overflow-wrap:anywhere}#over .herzen{display:flex;justify-content:center;gap:8px;margin-top:12px}#over .herzen svg{width:36px;height:33px;fill:var(--weiss)}
+.liste .pl{flex:none!important;width:1.4em;color:var(--gelb)}
+</style>
+<section id="over" class="seite">
+ <div class="kopf"><p>Als Letzter übrig</p><h2 id="oWer"></h2><div class="herzen" id="oH"></div></div>
+ <div class="feld"><div class="in"><ul class="liste" id="oListe"></ul><button class="go" id="bNoch" style="width:100%">Nochmal</button><button class="leise" id="bKab" style="width:100%">Zurück in die Kabine</button><button class="leise" data-raus style="width:100%">Verlassen</button><p class="meld" id="oMeld"></p></div></div>
+</section>
+
+<!-- ============ EIGENE FRAGEN ============ -->
+<section id="edit" class="seite"><div class="feld" style="min-height:100vh"><div class="in">
+ <div class="oben"><h2 style="font-size:34px">Eigene Fragen</h2><button class="leise" id="eZu">Fertig</button></div>
+ <p class="klein">Geht mit allem: Lehrer an eurer Schule, Clubs im Sauerland, Biersorten. Die Fragen liegen auf deinem Handy und kommen dran, wenn du das Spiel startest.</p>
+ <form id="fEdit"><label for="eT">Frage</label><input id="eT" maxlength="80" placeholder="z. B. Orte im Hochsauerlandkreis">
+ <label for="eA" style="margin-top:12px">Antworten, mit Komma oder neuer Zeile getrennt</label><textarea id="eA" rows="6" placeholder="Winterberg, Medebach, Olsberg, *Hallenberg"></textarea>
+ <p class="klein" style="margin-top:6px">Ein * davor macht die Antwort zum Steilpass. Andere Schreibweisen trennst du mit |, zum Beispiel: Bayern München|FCB</p>
+ <button class="go" style="width:100%;margin-top:12px">Speichern</button><p class="meld" id="eMeld" role="status"></p></form>
+ <ul class="liste" id="eListe"></ul>
+</div></div></section>
+
+<script>
+{
+/* =====================================================================
+   1) FRAGEN  —  hier kannst du alles ändern und ergänzen.
+   [Paket, Art, Frage, Antworten]   Paket: V Vereine, L Länder, S Spieler
+   Art: p = Person (Nachname reicht), c = Verein, n = Land/sonstiges
+   *  davor = selten (Steilpass)     |  = andere Schreibweise
+   Stand der Saison-Fragen: 2026/27
+   ===================================================================== */
+const BL='Bayern München|Bayern|FCB;Borussia Dortmund|Dortmund|BVB;Bayer Leverkusen|Leverkusen|Bayer 04;RB Leipzig|Leipzig|Rasenballsport;VfB Stuttgart|Stuttgart;Eintracht Frankfurt|Frankfurt|SGE;Borussia Mönchengladbach|Gladbach|Mönchengladbach|BMG;Werder Bremen|Bremen|Werder;SC Freiburg|Freiburg;FC Augsburg|Augsburg|FCA;Mainz 05|Mainz;TSG Hoffenheim|Hoffenheim;1. FC Köln|Köln|Effzeh;Hamburger SV|HSV|Hamburg;Union Berlin|Union;Schalke 04|Schalke|S04;';
+const KATEGORIEN=[
+['V','c','Vereine, die schon mal in der Bundesliga gespielt haben',BL+'1. FC Kaiserslautern|Kaiserslautern|Lautern|FCK;Hertha BSC|Hertha|Hertha Berlin|BSC;VfL Bochum|Bochum;1. FC Nürnberg|Nürnberg|Club|FCN;Hannover 96|Hannover;MSV Duisburg|Duisburg|Meidericher SV|MSV;VfL Wolfsburg|Wolfsburg;Fortuna Düsseldorf|Düsseldorf;Karlsruher SC|Karlsruhe|KSC;Eintracht Braunschweig|Braunschweig;1860 München|1860|Sechzig|TSV 1860;Arminia Bielefeld|Bielefeld|Arminia;*KFC Uerdingen|Bayer Uerdingen|Uerdingen;Hansa Rostock|Rostock|Hansa;*Waldhof Mannheim|Mannheim|Waldhof;*Kickers Offenbach|Offenbach|OFC;*Rot-Weiss Essen|Essen|RWE;FC St. Pauli|St Pauli|Sankt Pauli|Pauli;Energie Cottbus|Cottbus;Alemannia Aachen|Aachen;*Wattenscheid 09|Wattenscheid;*1. FC Saarbrücken|Saarbrücken;Dynamo Dresden|Dresden;*Rot-Weiß Oberhausen|Oberhausen|RWO;*Wuppertaler SV|Wuppertal;*Borussia Neunkirchen|Neunkirchen;*FC Homburg|Homburg;SpVgg Unterhaching|Unterhaching|Haching;*Stuttgarter Kickers;Darmstadt 98|Darmstadt;*Tennis Borussia Berlin|Tennis Borussia|TeBe;*SSV Ulm|Ulm;*Fortuna Köln;*Preußen Münster|Münster;Greuther Fürth|Fürth;*Blau-Weiß 90 Berlin|Blau Weiß Berlin|Blau Weiß;*VfB Leipzig|Lok Leipzig;*Tasmania Berlin|Tasmania|Tasmania 1900;SC Paderborn|Paderborn;FC Ingolstadt|Ingolstadt;1. FC Heidenheim|Heidenheim;Holstein Kiel|Kiel;SV Elversberg|Elversberg'],
+['V','c','Vereine aus der 1. und 2. Bundesliga 2026/27',BL+'SC Paderborn|Paderborn;*SV Elversberg|Elversberg;Hertha BSC|Hertha|Hertha Berlin|BSC;Arminia Bielefeld|Bielefeld|Arminia;VfL Bochum|Bochum;Eintracht Braunschweig|Braunschweig;*Energie Cottbus|Cottbus;Darmstadt 98|Darmstadt;Dynamo Dresden|Dresden;Greuther Fürth|Fürth;Hannover 96|Hannover;*1. FC Heidenheim|Heidenheim;1. FC Kaiserslautern|Kaiserslautern|Lautern|FCK;Karlsruher SC|Karlsruhe|KSC;Holstein Kiel|Kiel;*1. FC Magdeburg|Magdeburg;1. FC Nürnberg|Nürnberg|FCN;*VfL Osnabrück|Osnabrück;FC St. Pauli|St Pauli|Sankt Pauli|Pauli;VfL Wolfsburg|Wolfsburg'],
+['V','c','Vereine, die schon mal in der Premier League gespielt haben','Arsenal;Aston Villa|Villa;*Barnsley;Birmingham City|Birmingham;Blackburn Rovers|Blackburn;*Blackpool;Bolton Wanderers|Bolton;Bournemouth;*Bradford City|Bradford;Brentford;Brighton & Hove Albion|Brighton;Burnley;Cardiff City|Cardiff;*Charlton Athletic|Charlton;Chelsea;Coventry City|Coventry;Crystal Palace|Palace;Derby County|Derby;Everton;Fulham;Huddersfield Town|Huddersfield;Hull City|Hull;Ipswich Town|Ipswich;Leeds United|Leeds;Leicester City|Leicester;Liverpool;Luton Town|Luton;Manchester City|Man City|City;Manchester United|Man United|ManU|Man U|United;Middlesbrough;Newcastle United|Newcastle;Norwich City|Norwich;Nottingham Forest|Nottingham|Forest;*Oldham Athletic|Oldham;Portsmouth;*Queens Park Rangers|QPR;Reading;Sheffield United|Sheffield;Sheffield Wednesday;Southampton;Stoke City|Stoke;Sunderland;Swansea City|Swansea;*Swindon Town|Swindon;Tottenham Hotspur|Tottenham|Spurs;Watford;West Bromwich Albion|West Brom|West Bromwich;West Ham United|West Ham;Wigan Athletic|Wigan;*Wimbledon;Wolverhampton Wanderers|Wolves|Wolverhampton'],
+['V','c','Vereine aus der Premier League 2026/27','Arsenal;Aston Villa|Villa;Bournemouth;Brentford;Brighton & Hove Albion|Brighton;Chelsea;*Coventry City|Coventry;Crystal Palace|Palace;Everton;Fulham;*Hull City|Hull;*Ipswich Town|Ipswich;Leeds United|Leeds;Liverpool;Manchester City|Man City|City;Manchester United|Man United|ManU|Man U|United;Newcastle United|Newcastle;Nottingham Forest|Nottingham|Forest;Sunderland;Tottenham Hotspur|Tottenham|Spurs'],
+['V','c','Vereine aus La Liga 2026/27','*Deportivo Alavés|Alaves;Athletic Bilbao|Bilbao|Athletic Club;Atlético Madrid|Atletico;FC Barcelona|Barcelona|Barca;Celta Vigo|Celta|Vigo;*Deportivo La Coruña|La Coruna|Deportivo|Coruna;*FC Elche|Elche;Espanyol Barcelona|Espanyol;FC Getafe|Getafe;*UD Levante|Levante;FC Málaga|Malaga;CA Osasuna|Osasuna|Pamplona;*Racing Santander|Santander|Racing;Rayo Vallecano|Rayo|Vallecano;Betis Sevilla|Real Betis|Betis;Real Madrid|Real;Real Sociedad|Sociedad|San Sebastian;FC Sevilla|Sevilla;FC Valencia|Valencia;FC Villarreal|Villarreal'],
+['V','c','Vereine aus der Serie A 2026/27','Atalanta Bergamo|Atalanta|Bergamo;FC Bologna|Bologna;Cagliari Calcio|Cagliari;Como 1907|Como;AC Florenz|Florenz|Fiorentina;*Frosinone Calcio|Frosinone;CFC Genua|Genua|Genoa;Inter Mailand|Inter;Juventus Turin|Juventus|Juve;Lazio Rom|Lazio;*US Lecce|Lecce;AC Mailand|Milan|Mailand|AC Milan;*AC Monza|Monza;SSC Neapel|Neapel|Napoli;Parma Calcio|Parma;AS Rom|Rom|Roma|AS Roma;*US Sassuolo|Sassuolo;FC Turin|Turin|Torino;Udinese Calcio|Udinese|Udine;*FC Venedig|Venedig|Venezia'],
+['V','c','Vereine, die die Champions League oder den Landesmeisterpokal gewonnen haben','Real Madrid|Real;AC Mailand|Milan|Mailand|AC Milan;Bayern München|Bayern|FCB;Liverpool;FC Barcelona|Barcelona|Barca;Ajax Amsterdam|Ajax|Amsterdam;Inter Mailand|Inter;Manchester United|Man United|ManU|Man U|United;Juventus Turin|Juventus|Juve;*Benfica Lissabon|Benfica;*Nottingham Forest|Nottingham|Forest;Chelsea;FC Porto|Porto;*Celtic Glasgow|Celtic;Hamburger SV|HSV|Hamburg;*Steaua Bukarest|Steaua|Bukarest;Olympique Marseille|Marseille;Borussia Dortmund|Dortmund|BVB;*Feyenoord Rotterdam|Feyenoord;*Aston Villa|Villa;*PSV Eindhoven|PSV|Eindhoven;*Roter Stern Belgrad|Roter Stern|Belgrad;Manchester City|Man City|City;Paris Saint-Germain|PSG|Paris'],
+['V','c','Vereine, die den UEFA-Cup oder die Europa League gewonnen haben','Tottenham Hotspur|Tottenham|Spurs;Liverpool;Feyenoord Rotterdam|Feyenoord;Borussia Mönchengladbach|Gladbach|Mönchengladbach;Juventus Turin|Juventus|Juve;*PSV Eindhoven|PSV|Eindhoven;Eintracht Frankfurt|Frankfurt|SGE;*Ipswich Town|Ipswich;*IFK Göteborg|Göteborg;*RSC Anderlecht|Anderlecht;Real Madrid|Real;Bayer Leverkusen|Leverkusen;SSC Neapel|Neapel|Napoli;Inter Mailand|Inter;Ajax Amsterdam|Ajax;*AC Parma|Parma;Bayern München|Bayern|FCB;Schalke 04|Schalke|S04;Galatasaray Istanbul|Galatasaray|Gala;FC Valencia|Valencia;FC Porto|Porto;*ZSKA Moskau|CSKA Moskau|ZSKA;FC Sevilla|Sevilla;*Zenit St. Petersburg|Zenit;*Schachtar Donezk|Schachtar|Donezk;Atlético Madrid|Atletico;Chelsea;Manchester United|Man United|ManU|Man U|United;FC Villarreal|Villarreal;Atalanta Bergamo|Atalanta|Bergamo;Aston Villa|Villa'],
+['V','c','Vereine, die den DFB-Pokal oder den Tschammerpokal gewonnen haben','Bayern München|Bayern|FCB;Werder Bremen|Bremen|Werder;Schalke 04|Schalke|S04;Borussia Dortmund|Dortmund|BVB;Eintracht Frankfurt|Frankfurt;1. FC Köln|Köln;1. FC Nürnberg|Nürnberg|FCN;VfB Stuttgart|Stuttgart;Hamburger SV|HSV|Hamburg;Borussia Mönchengladbach|Gladbach|Mönchengladbach;Bayer Leverkusen|Leverkusen;RB Leipzig|Leipzig;Karlsruher SC|Karlsruhe|KSC;1. FC Kaiserslautern|Kaiserslautern|Lautern|FCK;Fortuna Düsseldorf|Düsseldorf;*1860 München|1860|Sechzig;*Dresdner SC|Dresden;Hannover 96|Hannover;VfL Wolfsburg|Wolfsburg;*Rot-Weiss Essen|Essen|RWE;*Schwarz-Weiß Essen;*Kickers Offenbach|Offenbach;*KFC Uerdingen|Bayer Uerdingen|Uerdingen;*Rapid Wien|Rapid;*First Vienna|Vienna Wien|Vienna;*VfB Leipzig|Lok Leipzig'],
+['V','c','Vereine, die schon mal Deutscher Meister waren','Bayern München|Bayern|FCB;1. FC Nürnberg|Nürnberg|FCN;Borussia Dortmund|Dortmund|BVB;Schalke 04|Schalke|S04;Hamburger SV|HSV|Hamburg;VfB Stuttgart|Stuttgart;Borussia Mönchengladbach|Gladbach|Mönchengladbach;Werder Bremen|Bremen|Werder;1. FC Kaiserslautern|Kaiserslautern|Lautern|FCK;1. FC Köln|Köln;*VfB Leipzig|Lok Leipzig|Leipzig;*SpVgg Fürth|Fürth|Greuther Fürth;Hertha BSC|Hertha;*Viktoria Berlin|Viktoria 89;*Dresdner SC|Dresden;Hannover 96|Hannover;Bayer Leverkusen|Leverkusen;Eintracht Frankfurt|Frankfurt;VfL Wolfsburg|Wolfsburg;Eintracht Braunschweig|Braunschweig;1860 München|1860|Sechzig;Fortuna Düsseldorf|Düsseldorf;*Rot-Weiss Essen|Essen|RWE;*Holstein Kiel|Kiel;*Karlsruher FV|KFV;*Phönix Karlsruhe|Karlsruher SC|Phönix|KSC;*Freiburger FC;*Union 92 Berlin|Union 92;*Rapid Wien|Rapid;*VfR Mannheim|Mannheim'],
+
+['L','n','Länder, die schon mal bei einer WM dabei waren','Brasilien;Deutschland;Italien;Argentinien;Mexiko;Frankreich;England;Spanien;Belgien;Uruguay;Serbien|Jugoslawien;Schweiz;Schweden;Niederlande|Holland;Russland|Sowjetunion|UdSSR;Südkorea|Korea;USA|Vereinigte Staaten|Amerika;Chile;Polen;Ungarn;Kamerun;Portugal;Tschechien|Tschechoslowakei;Österreich;Schottland;Paraguay;Bulgarien;Rumänien;Dänemark;Japan;Iran;Australien;Saudi-Arabien|Saudi Arabien;Nigeria;Marokko;Tunesien;Kolumbien;Kroatien;Costa Rica;Ecuador;Algerien;Ghana;Peru;Nordirland;Irland;Elfenbeinküste|Cote d Ivoire;Südafrika;Norwegen;Türkei;Senegal;*Bolivien;Ägypten;*Honduras;Griechenland;*Neuseeland;Slowenien;Wales;Slowakei;Bosnien-Herzegowina|Bosnien|Bosnien und Herzegowina;Ukraine;Kanada;Katar;*Nordkorea;*Israel;*Kuba;*Indonesien|Niederländisch Indien;*Haiti;*DR Kongo|Kongo|Zaire|Demokratische Republik Kongo;*El Salvador;*Kuwait;*Irak;*Vereinigte Arabische Emirate|VAE|Emirate;*Jamaika;*Trinidad und Tobago|Trinidad;*Angola;*Togo;*China;*Panama;Island;*DDR;*Kap Verde|Cabo Verde|Kapverden;*Curaçao;*Jordanien;*Usbekistan'],
+['L','n','Länder, die bei der WM 2026 dabei waren','Kanada;Mexiko;USA|Vereinigte Staaten|Amerika;Australien;Iran;Japan;*Jordanien;Katar;Saudi-Arabien|Saudi Arabien;Südkorea|Korea;*Usbekistan;*Irak;Algerien;*Kap Verde|Cabo Verde|Kapverden;*DR Kongo|Kongo|Demokratische Republik Kongo;Ägypten;Ghana;Elfenbeinküste|Cote d Ivoire;Marokko;Senegal;Südafrika;Tunesien;*Curaçao;*Haiti;*Panama;Argentinien;Brasilien;Kolumbien;Ecuador;Paraguay;Uruguay;*Neuseeland;Österreich;Belgien;*Bosnien-Herzegowina|Bosnien|Bosnien und Herzegowina;Kroatien;Tschechien;England;Frankreich;Deutschland;Niederlande|Holland;Norwegen;Portugal;Schottland;Spanien;Schweden;Schweiz;Türkei'],
+['L','n','Länder, die schon mal bei einer EM dabei waren','*Albanien;Österreich;Belgien;Bulgarien;Kroatien;Tschechien|Tschechoslowakei;Dänemark;England;*Finnland;Frankreich;*Georgien;Deutschland;Griechenland;Ungarn;Island;Irland;Italien;*Lettland;Niederlande|Holland;*Nordmazedonien|Mazedonien;Nordirland;*Norwegen;Polen;Portugal;Rumänien;Russland|Sowjetunion|UdSSR;Schottland;Serbien|Jugoslawien;Slowakei;Slowenien;Spanien;Schweden;Schweiz;Türkei;Ukraine;Wales'],
+['L','n','Länder, die schon mal eine WM ausgerichtet haben','Uruguay;Italien;Frankreich;Brasilien;*Schweiz;*Schweden;*Chile;England;Mexiko;Deutschland;Argentinien;Spanien;USA|Vereinigte Staaten|Amerika;Südkorea|Korea;Japan;Südafrika;Russland;Katar;Kanada'],
+['L','n','Nationalteams, die zur UEFA gehören','Albanien;*Andorra;*Armenien;*Aserbaidschan;*Belarus|Weißrussland;Belgien;Bosnien-Herzegowina|Bosnien|Bosnien und Herzegowina;Bulgarien;Dänemark;Deutschland;England;Estland;*Färöer|Färöer Inseln;Finnland;Frankreich;Georgien;*Gibraltar;Griechenland;Irland;Island;*Israel;Italien;*Kasachstan;*Kosovo;Kroatien;Lettland;*Liechtenstein;Litauen;Luxemburg;*Malta;*Moldau|Moldawien|Republik Moldau;*Montenegro;Niederlande|Holland;Nordirland;Nordmazedonien|Mazedonien;Norwegen;Österreich;Polen;Portugal;Rumänien;Russland;*San Marino;Schottland;Schweden;Schweiz;Serbien;Slowakei;Slowenien;Spanien;Tschechien;Türkei;Ukraine;Ungarn;Wales;Zypern'],
+['L','n','Nationalteams aus Afrika','Ägypten;Algerien;Angola;*Äquatorialguinea;Äthiopien;*Benin;*Botswana;Burkina Faso;*Burundi;*Dschibuti;Elfenbeinküste|Cote d Ivoire;*Eritrea;*Eswatini|Swasiland;Gabun;Gambia;Ghana;Guinea;*Guinea-Bissau|Guinea Bissau;Kamerun;Kap Verde|Cabo Verde|Kapverden;Kenia;*Komoren;Kongo|Republik Kongo;DR Kongo|Demokratische Republik Kongo;*Lesotho;*Liberia;Libyen;Madagaskar;*Malawi;Mali;Marokko;*Mauretanien;*Mauritius;*Mosambik;Namibia;Niger;Nigeria;*Ruanda;Sambia;*São Tomé und Príncipe|Sao Tome;Senegal;*Seychellen;*Sierra Leone;Simbabwe;*Somalia;Südafrika;Sudan;*Südsudan;Tansania;Togo;*Tschad;Tunesien;Uganda;*Zentralafrikanische Republik|Zentralafrika'],
+
+['S','p','Spieler aus dem deutschen WM-Kader 2014','Manuel Neuer;*Roman Weidenfeller;*Ron-Robert Zieler;*Kevin Großkreutz;*Matthias Ginter;Benedikt Höwedes;Mats Hummels;*Erik Durm;Per Mertesacker;Jérôme Boateng;Philipp Lahm;*Shkodran Mustafi;Sami Khedira;Bastian Schweinsteiger|Schweini;Mesut Özil;*Julian Draxler;Toni Kroos;Mario Götze;*Christoph Kramer;Lukas Podolski|Poldi;Thomas Müller;André Schürrle;Miroslav Klose'],
+['S','p','Spieler aus dem deutschen WM-Kader 2026','Manuel Neuer;*Oliver Baumann;*Alexander Nübel;Joshua Kimmich;Jonathan Tah;Nico Schlotterbeck;*Waldemar Anton;Antonio Rüdiger;David Raum;*Nathaniel Brown;*Malick Thiaw;*Felix Nmecha;Aleksandar Pavlović;Leon Goretzka;*Angelo Stiller;Nadiem Amiri;*Pascal Groß;*Jamie Leweling;Jamal Musiala;Leroy Sané;Lennart Karl;Florian Wirtz;Kai Havertz;Nick Woltemade;Deniz Undav;*Maximilian Beier'],
+['S','p','Spieler aus dem deutschen EM-Kader 2024','Manuel Neuer;*Oliver Baumann;Marc-André ter Stegen|ter Stegen;Antonio Rüdiger;Jonathan Tah;Nico Schlotterbeck;*Waldemar Anton;*Robin Koch;Joshua Kimmich;*Benjamin Henrichs;Maximilian Mittelstädt;David Raum;Robert Andrich;Toni Kroos;Ilkay Gündogan;*Pascal Groß;*Emre Can;Florian Wirtz;Jamal Musiala;Leroy Sané;*Chris Führich;Kai Havertz;Niclas Füllkrug;*Maximilian Beier;Deniz Undav;Thomas Müller'],
+['S','p','Spieler aus dem deutschen Sommermärchen-Kader 2006','Jens Lehmann;Oliver Kahn;*Timo Hildebrand;*Marcell Jansen;Arne Friedrich;*Robert Huth;*Jens Nowotny;Philipp Lahm;Per Mertesacker;Christoph Metzelder;Bastian Schweinsteiger|Schweini;Torsten Frings;Tim Borowski;Bernd Schneider;Michael Ballack;*Sebastian Kehl;*Thomas Hitzlsperger;David Odonkor;Miroslav Klose;Lukas Podolski|Poldi;Oliver Neuville;Gerald Asamoah;*Mike Hanke'],
+['S','p','Deutsche Weltmeister von 1990','Bodo Illgner;*Raimond Aumann;Andreas Köpke;*Stefan Reuter;Andreas Brehme;Jürgen Kohler;Klaus Augenthaler;Guido Buchwald;*Thomas Berthold;*Hans Pflügler;*Paul Steiner;Pierre Littbarski;Thomas Häßler;Lothar Matthäus;*Olaf Thon;*Uwe Bein;Andreas Möller;*Günter Hermann;Rudi Völler;Jürgen Klinsmann;Karl-Heinz Riedle;*Frank Mill'],
+['S','p','Argentinische Weltmeister von 2022','Emiliano Martínez|Dibu Martinez|Dibu;*Gerónimo Rulli;*Franco Armani;*Juan Foyth;Nicolás Tagliafico;Gonzalo Montiel;*Germán Pezzella;Cristian Romero;Nicolás Otamendi;*Marcos Acuña;Nahuel Molina;Lisandro Martínez;Leandro Paredes;Rodrigo De Paul|de Paul;*Exequiel Palacios;Enzo Fernández|Enzo;Alexis Mac Allister|Mac Allister;*Guido Rodríguez;*Papu Gómez|Alejandro Gomez;*Thiago Almada;Lionel Messi|Leo Messi;Ángel Di María|di Maria;Lautaro Martínez|Lautaro;Julián Álvarez;Paulo Dybala;*Ángel Correa'],
+['S','p','Spanische Weltmeister von 2010','Iker Casillas;*Víctor Valdés;*Pepe Reina;*Raúl Albiol;Gerard Piqué;*Carlos Marchena;Carles Puyol;*Joan Capdevila;Sergio Ramos;*Álvaro Arbeloa;Andrés Iniesta;Xavi|Xavi Hernandez;Cesc Fàbregas|Cesc;Xabi Alonso;Sergio Busquets;*Javi Martínez;David Silva;Juan Mata;Jesús Navas;Fernando Torres;David Villa;Pedro|Pedro Rodriguez;*Fernando Llorente'],
+['S','p','Französische Weltmeister von 2018','Hugo Lloris;*Steve Mandanda;*Alphonse Areola;Benjamin Pavard;Presnel Kimpembe;Samuel Umtiti;Raphaël Varane;*Adil Rami;*Djibril Sidibé;Lucas Hernández;Benjamin Mendy;Paul Pogba;*Thomas Lemar;Corentin Tolisso;N’Golo Kanté;Blaise Matuidi;*Steven Nzonzi;Antoine Griezmann;Olivier Giroud;Kylian Mbappé;Ousmane Dembélé;*Florian Thauvin;*Nabil Fekir'],
+['S','p','Spieler, die den Ballon d’Or gewonnen haben','*Stanley Matthews;Alfredo Di Stéfano|di Stefano;*Raymond Kopa;*Luis Suárez;*Omar Sívori;*Josef Masopust;Lew Jaschin|Yashin|Jaschin;*Denis Law;Eusébio;Bobby Charlton;*Flórián Albert;George Best;*Gianni Rivera;Gerd Müller;Johan Cruyff|Cruijff;Franz Beckenbauer;*Oleg Blochin|Blokhin;*Allan Simonsen;*Kevin Keegan;Karl-Heinz Rummenigge;Paolo Rossi;Michel Platini;*Igor Belanow|Belanov;Ruud Gullit;Marco van Basten|van Basten;Lothar Matthäus;*Jean-Pierre Papin;Roberto Baggio;*Hristo Stoitschkow|Stoichkov;George Weah;Matthias Sammer;Ronaldo|Ronaldo Nazario|R9;Zinédine Zidane;Rivaldo;Luís Figo;Michael Owen;Pavel Nedvěd;Andrij Schewtschenko|Shevchenko|Schevchenko;Ronaldinho;Fabio Cannavaro;Kaká;Cristiano Ronaldo|CR7;Lionel Messi|Leo Messi;Luka Modrić;Karim Benzema;Rodri;Ousmane Dembélé;Harry Kane'],
+['S','p','Torschützenkönige der Bundesliga','Uwe Seeler;*Rudi Brunnenmeier;*Lothar Emmerich;Gerd Müller;*Hannes Löhr;*Lothar Kobluhn;Jupp Heynckes;Klaus Fischer;*Dieter Müller;Klaus Allofs;Karl-Heinz Rummenigge;Horst Hrubesch;Rudi Völler;Stefan Kuntz;*Uwe Rahn;Jürgen Klinsmann;*Thomas Allofs;*Roland Wohlfarth;*Jörn Andersen;*Fritz Walter;Ulf Kirsten;Anthony Yeboah|Tony Yeboah;Mario Basler;*Heiko Herrlich;Fredi Bobic;*Michael Preetz;*Martin Max;*Sergej Barbarez;*Ebbe Sand;Márcio Amoroso;*Thomas Christiansen;Giovane Élber;Ailton;*Marek Mintál;Miroslav Klose;*Theofanis Gekas;Luca Toni;Grafite;Edin Džeko;Mario Gomez;Klaas-Jan Huntelaar;Stefan Kießling;Robert Lewandowski|Lewy;Alexander Meier|Alex Meier;Pierre-Emerick Aubameyang|Auba;Niclas Füllkrug;Christopher Nkunku;Harry Kane'],
+['S','p','Trainer des FC Bayern seit 1990, auch Interimstrainer','Jupp Heynckes;*Søren Lerby;*Erich Ribbeck;Franz Beckenbauer;Giovanni Trapattoni;Otto Rehhagel;*Klaus Augenthaler;Ottmar Hitzfeld;Felix Magath;Jürgen Klinsmann;Louis van Gaal|van Gaal;*Andries Jonker;Pep Guardiola|Pep;Carlo Ancelotti;*Willy Sagnol;Niko Kovač;Hansi Flick;Julian Nagelsmann;Thomas Tuchel;Vincent Kompany'],
+['S','p','Spieler aus Bayerns Triple-Saison 2012/13','Manuel Neuer;*Tom Starke;*Lukas Raeder;Philipp Lahm;David Alaba;Dante;Jérôme Boateng;*Daniel Van Buyten|van Buyten;Holger Badstuber;*Diego Contento;Rafinha;Javi Martínez;Bastian Schweinsteiger|Schweini;Toni Kroos;*Luiz Gustavo;*Anatolij Tymoschtschuk|Tymoshchuk|Timoschtschuk;Xherdan Shaqiri;Arjen Robben;Franck Ribéry;Thomas Müller;*Emre Can;*Pierre-Emile Højbjerg;Mario Mandžukić;Mario Gomez;Claudio Pizarro;*Mitchell Weiser'],
+['S','p','Spieler aus Dortmunds Double-Saison 2011/12','Roman Weidenfeller;*Mitchell Langerak;Łukasz Piszczek;Neven Subotić;Mats Hummels;Marcel Schmelzer;*Felipe Santana|Santana;*Patrick Owomoyela;*Chris Löwe;Sven Bender;Sebastian Kehl;Ilkay Gündogan;*Moritz Leitner;Shinji Kagawa;Mario Götze;Kevin Großkreutz;Jakub Błaszczykowski|Kuba;Ivan Perišić;Robert Lewandowski|Lewy;Lucas Barrios;*Antônio da Silva|da Silva;*Mohamed Zidan'],
+['S','p','Spieler aus Leverkusens Meister-Saison 2023/24','Lukáš Hrádecký;*Matěj Kovář;Jonathan Tah;Edmond Tapsoba;Piero Hincapié;Odilon Kossounou;Josip Stanišić;Alejandro Grimaldo;Jeremie Frimpong;*Arthur;Granit Xhaka;Exequiel Palacios;Robert Andrich;Florian Wirtz;Jonas Hofmann;Amine Adli;*Nathan Tella;Victor Boniface;Patrik Schick;*Borja Iglesias|Borja;*Adam Hložek;*Gustavo Puerta;*Noah Mbamba;*Niklas Lomb;*Nadiem Amiri'],
+['S','p','Spieler von Real Madrid in den drei CL-Siegen 2016 bis 2018','Keylor Navas;*Kiko Casilla;Dani Carvajal;Sergio Ramos;Raphaël Varane;Marcelo;Nacho|Nacho Fernandez;Pepe;Danilo;*Fábio Coentrão;Casemiro;Toni Kroos;Luka Modrić;Isco;Mateo Kovačić;James Rodríguez|James;Lucas Vázquez;Marco Asensio;Gareth Bale;Karim Benzema;Cristiano Ronaldo|CR7;Álvaro Morata;*Mariano|Mariano Diaz;*Jesé|Jese Rodriguez;*Álvaro Arbeloa;Achraf Hakimi|Achraf;Theo Hernández|Theo;*Jesús Vallejo;Dani Ceballos;*Marcos Llorente;*Borja Mayoral;*Denis Tscheryschew|Cheryshev']
+];
+const PAKETE={V:'Vereine',L:'Länder',S:'Spieler',E:'Eigene'};
+const TEMPO={lang:['Lang',20,44],normal:['Normal',13,32],kurz:['Kurz',7,18]};   // Sekunden von–bis, Zufall dazwischen
+
+/* ===== 2) ANTWORTEN ERKENNEN (Tippfehler, Umlaute, nur Nachname …) ===== */
+const norm=s=>String(s).toLowerCase().replace(/ß/g,'ss').replace(/ø/g,'o').replace(/ł/g,'l').replace(/đ/g,'d').replace(/ı/g,'i').replace(/æ/g,'a').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/([aou])e/g,'$1').replace(/[’'`.]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const FUELL=new Set('fc sc sv vfb vfl vfr tsg tsv ssv spvgg msv kfc bsc sg afc cf ac as us ud ca ssc rcd 1 04 05 08 09 96 98 90 46'.split(' '));
+const kern=s=>s.split(' ').filter(w=>!FUELL.has(w)).join('');
+const eng=s=>s.replace(/ /g,'');
+function parse(liste,art){return liste.split(/[;\n]/).map(x=>x.trim()).filter(Boolean).map(x=>{
+  const r=x[0]==='*';const t=(r?x.slice(1):x).split('|').map(y=>y.trim()).filter(Boolean);if(!t.length)return null;
+  const k=new Set(t.map(y=>eng(norm(y))));
+  if(art==='p'){const w=norm(t[0]).split(' ');if(w.length>1)k.add(w[w.length-1])}
+  k.delete('');return{n:t[0],r,k:[...k],c:art==='c'?kern(norm(t[0])):''}}).filter(e=>e&&e.k.length)}
+function dist(a,b,max){if(Math.abs(a.length-b.length)>max)return 99;let v=[...Array(b.length+1).keys()],p=null;
+  for(let i=1;i<=a.length;i++){const u=[i];for(let j=1;j<=b.length;j++){u[j]=Math.min(v[j]+1,u[j-1]+1,v[j-1]+(a[i-1]!==b[j-1]));if(p&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])u[j]=Math.min(u[j],p[j-2]+1)}p=v;v=u}return v[b.length]}
+function finde(list,text,weg){               // -> {i} gefunden | {dup:i} schon weg | null
+  const q=eng(norm(text));if(!q)return null;
+  const nimm=h=>{const f=h.find(i=>!weg.has(i));return f!==undefined?{i:f}:h.length?{dup:h[0]}:null};
+  const alle=t=>list.map((e,i)=>t(e)?i:-1).filter(i=>i>=0);
+  let r=nimm(alle(e=>e.k.includes(q)));if(r)return r;
+  const kq=kern(norm(text));if(kq.length>3){r=nimm(alle(e=>e.c&&e.c===kq));if(r)return r}
+  const max=q.length>7?2:q.length>4?1:0;if(!max)return null;
+  const d=list.map(e=>Math.min(...e.k.map(k=>k.length>4?dist(q,k,max):99)));const m=Math.min(...d);
+  return m>max?null:nimm(alle(e=>d[list.indexOf(e)]===m))}
+
+/* ===== 3) KLEINKRAM ===== */
+const $=id=>document.getElementById(id),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const herz=weg=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg'),u=document.createElementNS('http://www.w3.org/2000/svg','use');u.setAttribute('href','#herz');s.append(u);if(weg)s.setAttribute('class','weg');return s};
+const lade=(k,d)=>{try{return JSON.parse(localStorage.getItem('zb_'+k))??d}catch{return d}},merke=(k,v)=>{try{localStorage.setItem('zb_'+k,JSON.stringify(v))}catch{}};
+const rnd=(a,b)=>a+Math.random()*(b-a),misch=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const sauber=(s,n)=>String(s??'').replace(/\s+/g,' ').trim().slice(0,n);
+const screen=s=>{if(document.body.dataset.s!==s){document.body.dataset.s=s;scrollTo(0,0)}};
+const SANDKASTEN=/claude|anthropic/.test(location.hostname)||location.origin==='null';
+
+/* Ton */
+let ac=null,ton=lade('ton',true);
+const weck=()=>{try{ac??=new(window.AudioContext||window.webkitAudioContext)();if(ac.state!=='running')ac.resume()}catch{}};
+addEventListener('pointerdown',weck);addEventListener('keydown',weck);
+function piep(f,d,typ='square',v=.06,f2=f){if(!ton||!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=typ;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(ac.destination);o.start();o.stop(t+d)}
+function knall(){if(!ton||!ac)return;const n=ac.sampleRate*.9|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**3;const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='lowpass';f.frequency.value=900;g.gain.value=.7;s.connect(f).connect(g).connect(ac.destination);s.start();piep(140,.6,'sine',.4,35)}
+
+/* ===== 4) SPIELLEITUNG — läuft nur auf dem Gerät, das das Spiel eröffnet ===== */
+let S=null,G=null,ich=null,chef=false;          // S = sichtbarer Spielstand, G = Geheimes (Lunte, Antworten)
+const spieler=id=>S.players.find(p=>p.id===id);
+const lebt=()=>S.players.filter(p=>p.h>0),aktiv=()=>S.players.filter(p=>p.h>0&&!p.off);
+const eigene=()=>lade('eigene',[]);
+function neu(mode){
+  chef=true;ich='p1';const o=lade('opt',{});
+  S={mode,code:'',phase:'lobby',players:[],turn:null,frage:'',n:0,used:0,round:0,msg:null,claim:null,typ:'',el:0,mx:1,opt:{hearts:[1,3,5].includes(o.hearts)?o.hearts:3,tempo:TEMPO[o.tempo]?o.tempo:'normal',packs:(o.packs||[]).filter(p=>PAKETE[p])}};
+  if(!S.opt.packs.length)S.opt.packs=['V','L','S','E'];
+  G={nr:0,seq:0,deck:[],t0:0,ende:0,weg:new Set(),list:[],seit:0,botAt:0,conns:new Map(),keys:new Map(),last:Date.now()};
+}
+function dazu(name,x={}){
+  let n=sauber(name,14)||'Spieler';const b=n;for(let i=2;S.players.some(p=>p.name===n);i++)n=b.slice(0,11)+' '+i;
+  const p={id:'p'+ ++G.nr,name:n,h:S.phase==='lobby'?S.opt.hearts:0,ok:0,st:0,off:false,...x};S.players.push(p);return p}
+const sag=(k,text,by)=>{S.msg={k,text,by,n:++G.seq}};
+function ziehen(){
+  const ids=[...KATEGORIEN.map((k,i)=>({id:'k'+i,p:k[0]})),...eigene().map((k,i)=>({id:'e:'+k.t,p:'E',e:k}))].filter(k=>S.opt.packs.includes(k.p));
+  const pool=ids.length?ids:KATEGORIEN.map((k,i)=>({id:'k'+i,p:k[0]}));
+  let sah=lade('gesehen',[]);let frei=pool.filter(k=>!sah.includes(k.id));
+  if(!frei.length){const weg=new Set(pool.map(k=>k.id));const letzte=sah[sah.length-1];sah=sah.filter(x=>!weg.has(x));frei=pool.filter(k=>k.id!==letzte);if(!frei.length)frei=pool}
+  const k=frei[Math.random()*frei.length|0];merke('gesehen',[...sah,k.id]);
+  return k.e?{t:k.e.t,list:parse(k.e.a,'p')}:{t:KATEGORIEN[+k.id.slice(1)][2],list:parse(KATEGORIEN[+k.id.slice(1)][3],KATEGORIEN[+k.id.slice(1)][1])}}
+function anpfiff(){
+  S.players=S.players.filter(p=>!p.off);if(S.players.length<2)return;
+  S.players.forEach(p=>{p.h=S.opt.hearts;p.ok=p.st=0;p.platz=0});S.round=0;S.turn=S.players[Math.random()*S.players.length|0].id;runde()}
+function runde(){
+  const k=ziehen();G.list=k.list;G.weg=new Set();G.seit=Date.now();
+  Object.assign(S,{phase:'ready',round:S.round+1,frage:k.t,n:k.list.length,used:0,msg:null,claim:null,typ:''});
+  const p=spieler(S.turn);if(!p||p.h<=0||p.off)S.turn=weiter(S.turn);senden()}
+function weiter(id,n=1){const a=S.players;let i=a.findIndex(p=>p.id===id);for(let s=0;s<a.length*2+2;s++){i=(i+1)%a.length;if(a[i].h>0&&!a[i].off&&--n===0)return a[i].id}return(aktiv()[0]||a[0]).id}
+function los(){const[,a,b]=TEMPO[S.opt.tempo],f=S.mode==='lokal'?1.35:1,n=Date.now();S.phase='play';G.t0=n;G.ende=n+rnd(a,b)*1000*f;S.mx=b*1000*f;bot();senden()}
+function bot(){G.botAt=Date.now()+rnd(1700,5600)}
+function passen(rare){
+  const n=Date.now();let steil=rare&&aktiv().length>2;const alt=spieler(S.turn),raus=steil?spieler(weiter(S.turn)):null;
+  S.turn=weiter(S.turn,steil?2:1);S.claim=null;S.typ='';G.ende=Math.max(G.ende,n+3500);bot();return raus}
+function richtig(p,name,rare){
+  p.ok++;S.used++;if(rare)p.st++;const raus=passen(rare);
+  if(raus)sag('steil','Steilpass mit „'+name+'“! '+raus.name+' wird übersprungen.',p.id);else sag(rare?'steil':'gut',p.name+': „'+name+'“'+(rare?', stark!':''),p.id);
+  if(G.weg.size>=G.list.length){S.phase='boom';S.loser=null;S.missed=[];G.seit=Date.now()}
+  senden()}
+function antwort(pid,text){
+  if(S.phase!=='play'||S.turn!==pid)return;const p=spieler(pid);text=sauber(text,40);if(!text)return;
+  const f=finde(G.list,text,G.weg);
+  if(f&&f.i!==undefined){const e=G.list[f.i];G.weg.add(f.i);return richtig(p,e.n,e.r)}
+  if(f){S.claim=null;sag('dup','„'+G.list[f.dup].n+'“ war schon dran.',pid)}
+  else if(G.extra?.r===S.round&&G.extra.s.has(eng(norm(text)))){S.claim=null;sag('dup','„'+text+'“ war schon dran.',pid)}
+  else{S.claim=S.mode==='bots'?null:{text,by:pid};sag('falsch','„'+text+'“ steht nicht auf der Liste.',pid)}
+  S.typ='';senden()}
+function gilt(pid){
+  const c=S.claim;if(S.phase!=='play'||!c||c.by!==S.turn||(S.mode==='online'&&pid===c.by))return;
+  if(G.extra?.r!==S.round)G.extra={r:S.round,s:new Set()};G.extra.s.add(eng(norm(c.text)));richtig(spieler(c.by),c.text,false)}
+function bumm(){
+  const p=spieler(S.turn);p.h--;S.phase='boom';S.loser=p.id;S.claim=null;S.typ='';G.seit=Date.now();
+  S.missed=misch(G.list.filter((e,i)=>!G.weg.has(i)).map(e=>e.n)).slice(0,6);
+  if(p.h<=0)p.platz=lebt().length+1;senden()}
+function schluss(){S.phase='over';const w=lebt()[0];if(w)w.platz=1;S.winner=w?w.id:null;senden()}
+setInterval(()=>{                                  // der Taktgeber
+  if(!chef||!S)return;const n=Date.now(),dt=n-G.last;G.last=n;
+  for(const[id,c]of G.conns){const p=spieler(id);if(p&&!p.off&&n-c.z>9000)abgang(id)}
+  if(S.phase==='lobby'||S.phase==='over')return;
+  for(const p of S.players)if(p.off&&p.h>0&&n-p.offSeit>15000){p.h=0;p.platz=lebt().length+1;senden()}
+  if(lebt().length<2&&S.phase!=='boom')return schluss();
+  if(S.phase==='ready'&&n-G.seit>3600)return los();
+  if(S.phase==='boom'&&n-G.seit>(S.loser?5200:3200))return lebt().length<2?schluss():runde();
+  if(S.phase==='play'){
+    if(aktiv().length<2){G.ende+=dt;return}
+    if(spieler(S.turn).off){passen();return senden()}
+    if(n>=G.ende)return bumm();
+    if(spieler(S.turn).bot&&n>=G.botAt){
+      const frei=G.list.map((e,i)=>i).filter(i=>!G.weg.has(i)),leicht=frei.filter(i=>!G.list[i].r),w=leicht.length&&Math.random()<.85?leicht:frei;
+      if(Math.random()<.8&&w.length)antwort(S.turn,G.list[w[Math.random()*w.length|0]].n);else{bot();sag('warte',spieler(S.turn).name+' grübelt …',S.turn);senden()}}
+  }},150);
+/* alles, was Spieler tun können, landet hier */
+function tun(pid,m){
+  if(!S||!m||typeof m!=='object')return;
+  if(m.t==='ans')antwort(pid,m.v);
+  else if(m.t==='ok')gilt(pid);
+  else if(m.t==='typ'&&S.phase==='play'&&S.turn===pid){S.typ=sauber(m.v,40);for(const[,c]of G.conns)schick(c,{t:'typ',v:S.typ});tippen()}
+}
+function senden(){S.el=S.phase==='play'?Date.now()-G.t0:Date.now()-G.seit;for(const[id,c]of G.conns)schick(c,{t:'s',s:S,du:id});zeig()}
+const schick=(c,m)=>{try{if(c.open)c.send(m)}catch{}};
+
+/* ===== 5) ONLINE — Handys verbinden sich direkt (PeerJS/WebRTC, kein eigener Server) ===== */
+let peer=null,draht=null,neuTimer=0,letzte=0,ziel=null;
+const VOR='zuendball-v1-',SCHL=(()=>{let k;try{k=sessionStorage.getItem('zb_key');if(!k)sessionStorage.setItem('zb_key',k=Math.random().toString(36).slice(2)+Date.now())}catch{}return k||Math.random().toString(36).slice(2)})();
+const skript=u=>new Promise((j,n)=>{const s=el('script');s.src=u;s.onload=j;s.onerror=n;document.head.append(s)});
+async function peerjs(){if(window.Peer)return;try{await skript('https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js')}catch{await skript('https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js')}}
+async function raumAuf(name){
+  meld('Raum wird aufgemacht …');try{await peerjs()}catch{return meld('Keine Verbindung. Bist du online?')}
+  const buch='ABCDEFGHJKLMNPRSTUVWXYZ';let vers=0;
+  const auf=()=>{const code=[0,0,0,0].map(()=>buch[Math.random()*buch.length|0]).join('');const p=peer=new window.Peer(VOR+code.toLowerCase());
+    p.on('open',()=>{if(S)return;neu('online');S.code=code;dazu(name);meld('');senden();wach()});
+    p.on('error',e=>{if(e.type==='unavailable-id'&&!S&&vers++<5){p.destroy();auf()}else if(!S){p.destroy();meld('Der Raum ging nicht auf. Versuch es gleich nochmal.')}});
+    p.on('disconnected',()=>{if(S&&peer===p)setTimeout(()=>{try{if(!p.destroyed)p.reconnect()}catch{}},1500)});
+    p.on('connection',c=>{let id=null;
+      c.on('data',m=>{if(!S||!chef||!m)return;
+        if(m.t==='hi'){const key=String(m.key).slice(0,60);let sp=G.keys.has(key)?spieler(G.keys.get(key)):null;
+          if(!sp){if(S.players.length>=10)return schick(c,{t:'voll'});sp=dazu(m.name);G.keys.set(key,sp.id)}
+          id=sp.id;sp.off=false;c.z=Date.now();const alt=G.conns.get(id);G.conns.set(id,c);if(alt&&alt!==c)try{alt.close()}catch{}senden()}
+        else if(id&&G.conns.get(id)===c){c.z=Date.now();if(m.t==='tschuess'){abgang(id,true)}else if(m.t==='ping')schick(c,{t:'pong'});else tun(id,m)}});
+      c.on('close',()=>{if(id&&S&&G.conns.get(id)===c)abgang(id)})})};auf()}
+function abgang(id,ganz){const p=spieler(id);G.conns.delete(id);if(!p)return;
+  if(S.phase==='lobby'||S.phase==='over'&&ganz){S.players=S.players.filter(x=>x!==p);for(const[k,v]of G.keys)if(v===id)G.keys.delete(k)}
+  else{p.off=true;p.offSeit=Date.now()-(ganz?20000:0)}senden()}
+async function rein(code,name){
+  meld('Verbinde …');ziel={code,name};try{await peerjs()}catch{return meld('Keine Verbindung. Bist du online?')}verbinde()}
+function verbinde(){
+  clearTimeout(neuTimer);if(!ziel)return;try{peer?.destroy()}catch{}
+  const p=peer=new window.Peer(),z=ziel;
+  const nochmal=()=>{if(peer!==p||!ziel)return;if(!S){ziel=null;p.destroy();return meld('Raum '+z.code+' gibt es nicht (mehr). Stimmt der Code?')}verloren()};
+  p.on('error',nochmal);
+  p.on('open',()=>{const c=draht=p.connect(VOR+z.code.toLowerCase(),{reliable:true});
+    const zu=setTimeout(()=>{if(!c.open)nochmal()},12000);
+    c.on('open',()=>{clearTimeout(zu);letzte=Date.now();c.send({t:'hi',key:SCHL,name:z.name});wach()});
+    c.on('data',m=>{if(peer!==p||!m)return;letzte=Date.now();
+      if(m.t==='s'){S=m.s;ich=m.du;chef=false;meld('');zeig()}
+      else if(m.t==='typ'){if(S){S.typ=m.v;tippen()}}
+      else if(m.t==='voll'){ziel=null;p.destroy();meld('Der Raum ist voll (10 Spieler).')}
+      else if(m.t==='ende'){raus('Der Raum wurde geschlossen.')}});
+    c.on('close',()=>{if(peer===p&&ziel)verloren()})})}
+let wegSeit=0;
+function verloren(){wegSeit||=Date.now();if(Date.now()-wegSeit>40000)return raus('Die Verbindung zum Raum ist weg.');
+  $('ansage').dataset.k='falsch';$('ansage').firstChild.textContent='Verbindung weg, versuche es nochmal …';$('lMeld').textContent=$('oMeld').textContent='Verbindung weg, versuche es nochmal …';
+  clearTimeout(neuTimer);neuTimer=setTimeout(verbinde,2000)}
+setInterval(()=>{if(draht?.open&&ziel){draht.send({t:'ping'});if(Date.now()-letzte>10000){letzte=Date.now();verloren()}else wegSeit=0}},3000);
+addEventListener('pagehide',()=>{if(draht?.open)schick(draht,{t:'weg'})});
+let lock=null;async function wach(){try{lock=await navigator.wakeLock.request('screen')}catch{}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S)wach()});
+function raus(text){if(chef&&G)for(const[,c]of G.conns)schick(c,{t:'ende'});else if(draht?.open)schick(draht,{t:'tschuess'});
+  ziel=null;wegSeit=0;clearTimeout(neuTimer);const p=peer;peer=draht=null;setTimeout(()=>{try{p?.destroy()}catch{}},400);
+  S=null;chef=false;try{lock?.release()}catch{}$('frage2').hidden=true;$('ant').value='';screen('home');meld(typeof text==='string'?text:'')}
+const mach=m=>{if(chef){const pid=S.mode==='lokal'?(m.t==='ok'?null:S.turn):ich;tun(pid,m)}else if(draht)schick(draht,m)};
+
+/* ===== 6) ANZEIGE ===== */
+const meld=t=>{$('meld').textContent=t};
+const dran=()=>S&&S.phase==='play'&&(S.mode==='lokal'||S.turn===ich);
+let startLokal=0,winkel=90,msgN=-1,phaseAlt='',tickAt=0;
+function zeig(){
+  if(!S)return;startLokal=Date.now()-S.el;const ph=S.phase;
+  if(ph==='lobby')return kabine(),screen('lobby'),phaseAlt=ph;
+  if(ph==='over'){if(phaseAlt!=='over'){piep(523,.15);setTimeout(()=>piep(784,.35),160);$('ant').blur()}ende();screen('over');return phaseAlt=ph}
+  screen('game');document.body.dataset.p=ph;passt();
+  $('gR').textContent='Runde '+S.round+(ph==='play'?', '+S.used+' von '+S.n+' genannt':', '+S.n+' Antworten möglich');$('gT').textContent=S.frage;
+  feld();
+  $('tReady').hidden=ph!=='ready';$('tBoom').hidden=ph!=='boom';
+  const t=spieler(S.turn);
+  if(ph==='ready')$('rWer').textContent=(S.mode!=='lokal'&&S.turn===ich?'Du fängst an':t.name+' fängt an');
+  if(ph==='boom'){const l=S.loser&&spieler(S.loser);
+    $('bWer').textContent=l?'Bumm!':'Alle gefunden!';
+    $('bWas').textContent=l?(l.h>0?l.name+' verliert ein Herz. Noch '+l.h+'.':l.name+' ist raus!'):'Keiner verliert ein Herz.';
+    $('bFehlt').textContent=S.missed?.length?'Ging auch: '+S.missed.join(', '):'';
+    if(phaseAlt!=='boom'){if(l){knall();try{navigator.vibrate?.(l.id===ich?[300,80,300]:200)}catch{}}$('ant').value=''}}
+  const a=$('ansage'),m=S.msg;a.dataset.k=m?.k||'';
+  if(m&&m.n!==msgN){msgN=m.n;if(m.k==='gut')piep(520,.1,'triangle',.12,780);if(m.k==='steil')piep(520,.22,'triangle',.14,1300);if(m.k==='falsch'||m.k==='dup')piep(170,.18,'sawtooth',.06,110)}
+  tippen();
+  $('bGilt').hidden=!(ph==='play'&&S.claim&&(S.mode==='lokal'||S.claim.by!==ich));
+  const d=dran(),f=$('fAnt'),inp=$('ant');f.classList.toggle('ich',!!d);
+  const ok=ich&&spieler(ich);
+  inp.placeholder=S.mode==='lokal'?(ph==='play'?t.name+' ist dran':'Gleich geht’s los'):d?'Du bist dran!':ok&&ok.h<=0?'Du schaust zu':'Tipp schon mal vor …';
+  phaseAlt=ph}
+function tippen(){if(!S||S.phase==='lobby')return;const s=$('ansage').firstChild,t=spieler(S.turn);
+  if(S.phase==='play'&&S.typ&&S.turn!==ich&&S.mode==='online'){s.textContent=t.name+' tippt: '+S.typ;return}
+  s.textContent=S.phase==='play'?(S.msg?.text||(S.mode!=='lokal'&&S.turn===ich?'Du bist dran!':t.name+' ist dran')):''}
+function feld(){
+  const k=$('kreis'),a=S.players,n=a.length,m=Math.max(0,S.mode==='lokal'?0:a.findIndex(p=>p.id===ich));k.textContent='';
+  a.forEach((p,i)=>{const w=90+(i-m)*360/n,x=50+39*Math.cos(w*Math.PI/180),y=50+40*Math.sin(w*Math.PI/180);
+    const s=el('div','sp'+(p.id===S.turn&&S.phase!=='boom'&&p.h>0?' dran':'')+(p.h<=0?' raus':p.off?' off':''));s.style.left='clamp(52px,'+x+'%,calc(100% - 52px))';s.style.top=y+'%';
+    const h=el('i');if(p.h<=0)h.textContent='raus';else if(p.off)h.textContent='weg';else for(let j=0;j<Math.max(S.opt.hearts,p.h);j++)h.append(herz(j>=p.h));
+    s.append(el('b','',p.name),h);k.append(s);
+    if(p.id===S.turn){const r=$('platz').getBoundingClientRect();let z=Math.atan2((y-50)*r.height,(x-50)*r.width)*180/Math.PI;while(z-winkel>180)z-=360;while(z-winkel<-180)z+=360;winkel=z;$('zeiger').style.transform='rotate('+z+'deg)'}})}
+function passt(){                                  // Tastatur auf dem Handy: Spielfeld passt sich an
+  const v=window.visualViewport,g=$('game');if(v){g.style.height=v.height+'px';g.style.top=v.offsetTop+'px'}
+  const r=$('platz').getBoundingClientRect();g.style.setProperty('--bz',Math.max(74,Math.min(r.height*.46,r.width*.42,250))+'px')}
+for(const[o,e]of[[window,'resize'],[window.visualViewport,'resize'],[window.visualViewport,'scroll']])o?.addEventListener(e,()=>{if(document.body.dataset.s==='game'){passt();if(S)feld()}});
+setInterval(()=>{                                  // Ball wird heißer, Ticken schneller
+  if(!S||document.body.dataset.s!=='game')return;const n=Date.now(),e=n-startLokal;
+  if(S.phase==='ready'){const z=Math.max(1,3-Math.floor(e/1200));if($('rZahl').textContent!==String(z)||e<150){$('rZahl').textContent=z;piep(330,.09)}}
+  const heat=S.phase==='play'?Math.min(1,e/S.mx):0;$('game').style.setProperty('--heat',heat.toFixed(2));
+  if(S.phase==='play'&&n>=tickAt){tickAt=n+(950-heat*760);piep(dran()?1150:820,.035,'square',dran()?.07:.035)}},50);
+function reihe(p,extra){const l=el('li');l.append(el('span','',p.name));if(extra)l.append(el('small','',extra));return l}
+function kabine(){
+  const on=S.mode==='online',lo=S.mode==='lokal';$('lCode').hidden=!on;$('code').textContent=S.code;$('fDazu').hidden=!lo;$('lOpt').hidden=!chef;$('lOpt').style.display=chef?'grid':'none';$('bStart').hidden=!chef;
+  $('lT').textContent=lo?'Wer spielt mit?':S.mode==='bots'?'Gegen Bots':'Kabine';
+  const u=$('lListe');u.textContent='';S.players.forEach((p,i)=>{const l=reihe(p,on&&i===0?'hat den Ball dabei':p.bot?'Bot':'');
+    if(chef&&!p.bot&&(lo||i>0)){const b=el('button','','×');b.setAttribute('aria-label',p.name+' entfernen');b.onclick=()=>{const c=G.conns.get(p.id);if(c){schick(c,{t:'ende'});abgang(p.id)}else{S.players=S.players.filter(x=>x!==p);senden()}};l.append(b)}u.append(l)});
+  $('bStart').disabled=S.players.length<2;
+  $('lMeld').textContent=!chef?'Gleich geht’s los. '+(S.players[0]?.name||'')+' pfeift an.':S.players.length<2?(lo?'Trag mindestens zwei Namen ein.':'Schick den Link rum, ab zwei Spielern geht’s los.'):on?'Lass dein Handy an und die Seite offen, sie ist der Schiri.':'';
+  if(!chef)return;
+  const seg=(k,arr,an,tu)=>{const d=document.querySelector('[data-opt='+k+']');d.textContent='';for(const[v,t]of arr){const b=el('button','',t);b.setAttribute('aria-pressed',an(v));b.onclick=()=>{tu(v);merke('opt',S.opt);S.players.forEach(p=>p.h=S.opt.hearts);senden()};d.append(b)}};
+  seg('hearts',[[1,'1'],[3,'3'],[5,'5']],v=>S.opt.hearts===v,v=>S.opt.hearts=v);
+  seg('tempo',Object.entries(TEMPO).map(([k,v])=>[k,v[0]]),v=>S.opt.tempo===v,v=>S.opt.tempo=v);
+  seg('packs',Object.entries(PAKETE).filter(([k])=>k!=='E'||eigene().length),v=>S.opt.packs.includes(v),v=>{const p=S.opt.packs,sicht=x=>x!=='E'||eigene().length;const q=p.includes(v)?p.filter(x=>x!==v):[...p,v];if(q.some(sicht))S.opt.packs=q})}
+function ende(){const w=spieler(S.winner);$('oWer').textContent=w?w.name:'Keiner';const h=$('oH');h.textContent='';for(let i=0;i<(w?.h||0);i++)h.append(herz());
+  const u=$('oListe');u.textContent='';[...S.players].sort((a,b)=>(a.platz||99)-(b.platz||99)).forEach(p=>{const l=reihe(p,p.platz?p.ok+(p.ok===1?' Antwort':' Antworten')+(p.st?', davon '+p.st+' selten':''):'schaut zu');l.prepend(el('span','pl',p.platz?p.platz+'.':''));u.append(l)});
+  $('bNoch').hidden=$('bKab').hidden=!chef;$('oMeld').textContent=chef?'':S.players[0].name+' kann die nächste Partie starten.'}
+
+/* ===== 7) KNÖPFE ===== */
+$('name').value=lade('name','');const name=()=>{const n=sauber($('name').value,14);merke('name',n);return n};
+const brauch=()=>{if(name())return true;meld('Schreib erst deinen Namen rein.');$('name').focus();return false};
+$('bRaum').onclick=()=>{if(brauch())raumAuf(name())};
+$('fCode').onsubmit=e=>{e.preventDefault();const c=$('homecode').value.toUpperCase().replace(/[^A-Z]/g,'');if(c.length!==4)return meld('Der Raumcode hat vier Buchstaben.');if(brauch())rein(c,name())};
+$('bLokal').onclick=()=>{neu('lokal');if(name())dazu(name());for(const n of lade('crew',[]))if(!S.players.some(p=>p.name===n)&&S.players.length<10)dazu(n);senden()};
+$('fDazu').onsubmit=e=>{e.preventDefault();const n=sauber($('dazu').value,14);if(!n)return;if(S.players.length>=10)return $('lMeld').textContent='Mehr als zehn passen nicht auf den Platz.';dazu(n);$('dazu').value='';senden()};
+$('bBots').onclick=()=>{neu('bots');dazu(name()||'Du');['Kalle','Günni','Schorsch'].forEach(n=>dazu(n,{bot:true}));senden()};
+$('bStart').onclick=()=>{if(S.mode==='lokal')merke('crew',S.players.map(p=>p.name));anpfiff();if(S.mode!=='lokal'||S.players.length)$('ant').focus({preventScroll:true})};
+$('bNoch').onclick=()=>{anpfiff();if(S.phase==='over')zurueck()};const zurueck=()=>{S.phase='lobby';S.players=S.players.filter(p=>!p.off);S.players.forEach(p=>p.h=S.opt.hearts);senden()};$('bKab').onclick=zurueck;
+$('bLink').onclick=async()=>{const url=location.origin+location.pathname+'?raum='+S.code,b=$('bLink');
+  try{if(navigator.share){await navigator.share({title:'Zündball',text:'Komm in meinen Raum '+S.code,url});return}}catch(e){if(e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url);b.textContent='Link kopiert'}catch{b.textContent=url}setTimeout(()=>b.textContent='Link verschicken',2500)};
+document.querySelectorAll('[data-raus]').forEach(b=>b.onclick=()=>raus());
+$('bWeg').onclick=()=>{$('frage2').hidden=false};$('bBleib').onclick=()=>{$('frage2').hidden=true};
+const tonBild=()=>{$('ton1').style.display=ton?'':'none';$('bTon').setAttribute('aria-pressed',ton)};$('bTon').onclick=()=>{ton=!ton;merke('ton',ton);tonBild()};tonBild();
+$('fAnt').onsubmit=e=>{e.preventDefault();const v=$('ant').value.trim();if(!v||!dran())return;$('ant').value='';mach({t:'ans',v})};
+for(const id of['bAnt','bGilt'])$(id).addEventListener('pointerdown',e=>e.preventDefault());   // Tastatur bleibt offen
+$('bGilt').onclick=()=>mach({t:'ok'});
+let tz=0;$('ant').oninput=()=>{if(S?.mode!=='online'||!dran())return;clearTimeout(tz);tz=setTimeout(()=>{if(dran())mach({t:'typ',v:$('ant').value})},120)};
+
+/* Eigene Fragen */
+const eListe=()=>{const u=$('eListe');u.textContent='';eigene().forEach((k,i)=>{const l=el('li');l.append(el('span','',k.t),el('small','',parse(k.a,'p').length+' Antworten'));const b=el('button','','×');b.setAttribute('aria-label',k.t+' löschen');b.onclick=()=>{const a=eigene();$('eT').value=a[i].t;$('eA').value=a[i].a;a.splice(i,1);merke('eigene',a);eListe();$('eMeld').textContent='Gelöscht. Oben steht sie noch, falls du sie ändern willst.'};l.append(b);u.append(l)})};
+$('bEdit').onclick=()=>{eListe();$('eMeld').textContent='';screen('edit')};$('eZu').onclick=()=>screen('home');
+$('fEdit').onsubmit=e=>{e.preventDefault();const t=sauber($('eT').value,80),a=$('eA').value.replace(/,/g,'\n').split('\n').map(x=>x.trim()).filter(Boolean).join('\n');
+  if(!t)return $('eMeld').textContent='Die Frage fehlt noch.';if(parse(a,'p').length<8)return $('eMeld').textContent='Schreib mindestens 8 Antworten rein, sonst ist die Runde zu schnell leer.';
+  merke('eigene',[...eigene().filter(k=>k.t!==t),{t,a}]);if(!eigene().some(k=>k.t===t))return $('eMeld').textContent='Speichern ging hier nicht. Dein Browser blockiert das.';
+  const o=lade('opt',null);if(o&&!o.packs.includes('E')){o.packs.push('E');merke('opt',o)}
+  $('eT').value=$('eA').value='';eListe();$('eMeld').textContent='Gespeichert.'};
+
+/* Start */
+{const c=new URLSearchParams(location.search).get('raum');if(c){$('homecode').value=c.toUpperCase().slice(0,4);meld('Name eintragen und auf Beitreten tippen.')}}
+if(SANDKASTEN){$('online').hidden=true;$('offline').hidden=false}
+{const f=$('hf'),b=document.querySelector('#home .b'),setz=()=>{const k=b.parentElement.getBoundingClientRect();f.style.left=k.width/2+33+'px';f.style.top=k.height-201+'px'};setz();addEventListener('resize',setz)}
+window.__zb={KATEGORIEN,parse,finde,get S(){return S},get G(){return G}};   // nur zum Testen in der Konsole
+}
+</script>
+</body>
+</html>

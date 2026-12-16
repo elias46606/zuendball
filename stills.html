@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Zündball – Standbild</title>
+</head>
+<body>
+<div id="app">
+  <div id="buehne"></div>
+  <div id="hud">
+    <section class="frage">
+      <div class="frage-kopf"><span class="runde">Runde 3</span><span class="stufe">Kenner</span></div>
+      <p class="frage-text">Nenn einen Spieler aus dem deutschen WM-Kader 2014</p>
+      <div class="genannt"><span>Neuer</span><span>Hummels</span><span>Lahm</span><span class="neu">Kroos</span></div>
+    </section>
+    <section class="dock">
+      <div class="dran-tab">Du bist dran</div>
+      <div class="lunte" aria-hidden="true"><div class="seil"></div><div class="asche"></div><span class="glut"></span></div>
+      <div class="vorschlaege"><button>Christoph Kramer</button><button>Andrej Kramarić</button></div>
+      <form class="eingabe" onsubmit="return false"><input id="antwort" value="Kram" autocomplete="off" autocapitalize="words" enterkeyhint="send" aria-label="Deine Antwort"><button class="schuss">Schuss!</button></form>
+    </section>
+  </div>
+  <div class="signal-rahmen"></div>
+  <div class="tastatur" aria-hidden="true"></div>
+</div>
+<script type="module" src="/src/stills.ts"></script>
+</body>
+</html>

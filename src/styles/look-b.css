@@ -1,0 +1,15 @@
+/* Look B: Stickeralbum. Gedruckte Etiketten, Rasterpunkte, Sticker mit weißem Rand. */
+.look-b .frage { background: #fffaf0; color: #1f2a44; border: 3px solid #1f2a44; border-radius: 4px; padding: 10px 14px 12px;
+  box-shadow: 4px 5px 0 rgba(31,42,68,.85); transform: rotate(-0.6deg);
+  background-image: radial-gradient(rgba(31,42,68,.09) 1px, transparent 1.3px); background-size: 6px 6px; }
+.look-b .frage-kopf { font-family: 'Bowlby One', sans-serif; font-size: 16px; text-transform: uppercase; color: #d22f34; letter-spacing: .02em; }
+.look-b .stufe { color: #fff; background: #2659a8; padding: 1px 10px; border-radius: 3px; font-size: 15px; }
+.look-b .frage-text { color: #1f2a44; }
+.look-b .genannt span { background: #fff; color: #1f2a44; border: 2px solid #1f2a44; box-shadow: 1.5px 2px 0 rgba(31,42,68,.4); }
+.look-b .genannt span:nth-child(odd) { transform: rotate(-2deg); } .look-b .genannt span:nth-child(even) { transform: rotate(1.5deg); }
+.look-b .genannt span.neu { background: #ffd84a; }
+.look-b .dran-tab { font-family: 'Bowlby One', sans-serif; font-weight: 400; transform: rotate(-1.5deg); }
+.look-b .vorschlaege button { background: #fff; color: #1f2a44; border: 2.5px solid #1f2a44; box-shadow: 2px 3px 0 #1f2a44; }
+.look-b .eingabe input { background: #fff; color: #1f2a44; border: 3px solid #1f2a44; box-shadow: 3px 4px 0 #1f2a44; border-radius: 6px; }
+.look-b .eingabe .schuss { font-family: 'Bowlby One', sans-serif; color: #fff; background: #d22f34; border: 3px solid #1f2a44; box-shadow: 3px 4px 0 #1f2a44; border-radius: 6px; }
+.look-b .lunte .seil { border-color: #1f2a44; }
