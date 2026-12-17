@@ -102,3 +102,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-16: Leerer Raum (niemand verbunden) wird nach 6 h gelöscht.
 - 2026-12-16: Online auf Wunsch des Auftraggebers: https://zuendball.elihesse2008.workers.dev (Cloudflare Free, Worker „zuendball“).
 - 2026-12-16: Die Seite steckt als Einzeldatei im Worker (Text-Modul), nicht als Workers Assets: der Asset-Upload braucht einen eigenen Upload-Schlüssel, den der Proxy dieser Umgebung durch den API-Token ersetzt (401). Seite mit ETag + no-cache, damit Updates sofort ankommen.
+- 2026-12-17: Etappe 2 und 3 abgenommen: Test mit einem Freund auf zwei Handys über die echte Adresse, alles hat funktioniert. Stand in `main` übernommen.
