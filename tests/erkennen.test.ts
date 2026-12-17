@@ -14,11 +14,11 @@ function richtig(id: string, text: string) {
 
 describe('Daten', () => {
   it('jede Frage hat zwei Quellen, Stichtag und Antworten', () => {
-    expect(FRAGEN).toHaveLength(5);
+    expect(FRAGEN.length).toBeGreaterThanOrEqual(50);
     for (const f of FRAGEN) {
       expect(f.quellen).toHaveLength(2);
       expect(f.stichtag).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(f.antworten.length).toBeGreaterThan(10);
+      expect(f.antworten.length).toBeGreaterThanOrEqual(4);
       for (const a of f.antworten) expect(a.name).toBeTruthy();
     }
   });

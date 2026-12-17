@@ -7,3 +7,4 @@ referenz-topbinz/
 __pycache__/
 dist-einzel
 .wrangler/
+tools/daten/.cache/

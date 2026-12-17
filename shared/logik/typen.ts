@@ -1,4 +1,4 @@
-export type Art = 'person' | 'verein' | 'land';
+export type Art = 'person' | 'verein' | 'land' | 'stadion';
 export type Stufe = 'stammtisch' | 'kenner' | 'nerd';
 
 export interface Antwort {

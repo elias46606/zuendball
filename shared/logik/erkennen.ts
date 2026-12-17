@@ -22,14 +22,18 @@ export interface Index {
   fremdNachname: Set<string>;
 }
 
+// Füllwörter in Stadionnamen: "Allianz Arena" → "allianz", "Stade de France" → "france"
+const STADIONWORT = new Set('stadion stadium arena estadio estadi stadio stade park de del da do of the'.split(' '));
+const kernArt = (s: string, art: Art) => art === 'stadion' ? norm(s).split(' ').filter((w) => !STADIONWORT.has(w)).join('') : kern(s);
+
 function schluesselFuer(name: string, art: Art): { k: string; voll: boolean }[] {
   const aus: { k: string; voll: boolean }[] = [{ k: kompakt(name), voll: true }];
   if (art === 'person') for (const n of nachnamen(name)) aus.push({ k: n, voll: false });
-  if (art === 'verein') {
-    const kk = kern(name);
+  if (art === 'verein' || art === 'stadion') {
+    const kk = kernArt(name, art);
     if (kk.length > 3) aus.push({ k: kk, voll: true });
     // Einzelne Wörter wie "Dortmund", "Schalke", "Borussia" – mehrdeutige landen bei der Auswahl.
-    for (const w of norm(name).split(' ')) if (w.length >= 4 && kern(w)) aus.push({ k: w, voll: false });
+    for (const w of norm(name).split(' ')) if (w.length >= 4 && kernArt(w, art)) aus.push({ k: w, voll: false });
   }
   return aus.filter((x) => x.k.length >= 2);
 }
@@ -54,7 +58,7 @@ export function baueIndex(frage: Frage, namen?: Namen): Index {
     if (exakt.has(k)) continue;
     fremd.add(k);
     if (frage.art === 'person') for (const nn of nachnamen(n)) fremdNachname.add(nn);
-    if (frage.art === 'verein') { const kk = kern(n); if (kk.length > 3) fremd.add(kk); }
+    if (frage.art === 'verein' || frage.art === 'stadion') { const kk = kernArt(n, frage.art); if (kk.length > 3) fremd.add(kk); }
   }
   return { frage, schluessel, exakt, fremd, fremdNachname };
 }

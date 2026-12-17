@@ -1,0 +1,163 @@
+"""Fragen-Katalog ab Etappe 4: jede Frage aus zwei unabhängigen Wikipedia-Listen (de + en), abgeglichen über Wikidata.
+Wird von baue_fragen.py eingebunden. Tabellen-Indizes mit tools/daten/erkunde.py gefunden."""
+import re
+from quelle import abschnitt_html, sektion_nach_name, tabellen, zeilen
+
+DE, EN = 'de.wikipedia.org', 'en.wikipedia.org'
+
+def zahl(r, kopf):
+    """Zahl am Anfang der ersten Spalte, deren Kopf mit kopf beginnt (fehlt/Strich = 0)."""
+    k = next((k for k in r if k.startswith(kopf)), None)
+    if not k: return 0
+    z = re.findall(r'\d+', re.sub(r'\[[^\]]*\]', '', r[k][0]).split(',')[0])  # "0 9" (Sortierschlüssel) = 9, "7 [n 1]" = 7
+    return int(z[-1]) if z else 0
+
+def L(site, seite, tabs, kopf, filt=None, alle=False, abschnitt=None, roh=False, slash=False):
+    """Quelle: Links aus Spalte kopf (Anfang des Spaltenkopfs; None = alle Spalten) der Tabellen tabs.
+    alle=True nimmt alle Links der Zelle statt nur des ersten. abschnitt: Abschnittsname (z. B. Kader eines Landes)."""
+    tabs = tabs if isinstance(tabs, (list, tuple, range)) else [tabs]
+    def f():
+        sec = sektion_nach_name(site, seite, abschnitt) if abschnitt else None
+        s, rev = abschnitt_html(site, seite, sec)
+        T = tabellen(s, roh)
+        out = []
+        for i in tabs:
+            for r in zeilen(T[i]):
+                if filt and not filt(r): continue
+                ks = list(r) if kopf is None else [next((k for k in r if k.startswith(kopf)), None)]
+                for k in ks:
+                    if not k or not r[k][1]: continue
+                    out += r[k][1] if (alle or kopf is None) else r[k][1][:1]
+        if slash: out = [x.split('/', 1)[1] if '/' in x else x for x in out]
+        return site, seite + (f'#{abschnitt}' if abschnitt else ''), rev, out
+    return f
+
+def U(*qs):
+    """Mehrere Quellen derselben Seite/Sprache zu einer Seite zusammenfassen."""
+    def f():
+        rs = [q() for q in qs]
+        return rs[0][0], ' + '.join(r[1] for r in rs), rs[0][2], [x for r in rs for x in r[3]]
+    return f
+
+def kader(de_seite, de_tab, de_kopf, en_seite, en_abschnitt, roh=True):
+    return (L(EN, en_seite, 0, 'Player', abschnitt=en_abschnitt), L(DE, de_seite, de_tab, de_kopf, roh=roh))
+
+def katalog(frage):
+    # ---------------- Deutschland: Vereine und Wettbewerbe ----------------
+    frage('dfb-pokal-sieger', 'Nenn einen Verein, der den DFB-Pokal gewonnen hat', 'kenner', 'verein',
+          L(EN, 'List of DFB-Pokal finals', 1, 'Club', lambda r: zahl(r, 'Winners') > 0),
+          L(DE, 'Liste der DFB-Pokal-Endspiele', [0, 1], 'Sieger'), hinweis='Männer, seit 1935, inklusive Tschammerpokal')
+    frage('bl-vereine', 'Nenn einen Verein, der schon mal in der Bundesliga gespielt hat', 'kenner', 'verein',
+          L(EN, 'All-time Bundesliga table', 1, 'Club'), L(DE, 'Ewige Tabelle der Fußball-Bundesliga', 0, 'Verein'), hinweis='Männer, seit 1963/64')
+    frage('bl-gruender', 'Nenn einen Gründungsverein der Bundesliga 1963/64', 'nerd', 'verein',
+          L(EN, '1963–64 Bundesliga', 1, 'Team'), L(DE, 'Fußball-Bundesliga 1963/64', 0, 'Verein'))
+    frage('zweitliga-meister', 'Nenn einen Verein, der Meister der 2. Bundesliga war', 'nerd', 'verein',
+          L(EN, '2. Bundesliga', [1, 2, 3, 6], 'Champions'), L(DE, '2. Fußball-Bundesliga', 1, 'Zweitliga-Meister', alle=True),
+          hinweis='inklusive Nord und Süd bis 1981')
+    frage('drittliga-meister', 'Nenn einen Verein, der Meister der 3. Liga war', 'nerd', 'verein',
+          L(EN, '3. Liga', 1, '3. Liga Champion'), L(DE, '3. Fußball-Liga', 0, 'Drittliga-Meister'), hinweis='seit 2008/09')
+    # Meister der Frauen-Bundesliga: en-Liste verlinkt die meisten Meister nicht -> weggelassen (Frauen-Vereine stecken im DFB-Pokal der Frauen).
+    frage('ddr-meister', 'Nenn einen Verein, der DDR-Meister war', 'nerd', 'verein',
+          L(EN, 'DDR-Oberliga', [0, 1, 2], 'Club'), U(L(DE, 'Liste der deutschen Fußballmeister', 9, 'Meister'), L(DE, 'Liste der deutschen Fußballmeister', 12, 'DDR-Meister')),
+          hinweis='inklusive Ostzonenmeister 1949')
+    frage('dfb-pokal-frauen', 'Nenn einen Verein, der den DFB-Pokal der Frauen gewonnen hat', 'nerd', 'verein',
+          L(EN, 'DFB-Pokal Frauen', 1, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'DFB-Pokal (Frauen)', 1, 'Verein', lambda r: zahl(r, 'Siege') > 0))
+    frage('dfb-pokal-finalorte', 'Nenn ein Stadion, in dem ein DFB-Pokal-Finale gespielt wurde', 'nerd', 'stadion',
+          L(EN, 'List of DFB-Pokal finals', 2, 'Venue'), L(DE, 'Liste der DFB-Pokal-Endspiele', 2, 'Austragungsort'))
+    frage('em2024-stadien', 'Nenn ein Stadion der EM 2024', 'stammtisch', 'stadion',
+          L(EN, 'UEFA Euro 2024', 1, None), L(DE, 'Fußball-Europameisterschaft 2024', 1, 'Stadion'))
+
+    # ---------------- Deutschland: Menschen ----------------
+    frage('bl-meistertrainer', 'Nenn einen Meistertrainer der Bundesliga', 'nerd', 'person',
+          L(EN, 'List of Bundesliga managers', 2, 'Manager'), L(DE, 'Liste der Meistertrainer der Fußball-Bundesliga', 0, 'Trainer'))
+    frage('fussballer-des-jahres', 'Nenn einen Fußballer des Jahres in Deutschland', 'kenner', 'person',
+          L(EN, 'Footballer of the Year (Germany)', 0, 'Player'), L(DE, 'Fußballer des Jahres (Deutschland)', 0, 'Spieler'), hinweis='seit 1960')
+    frage('fussballerin-des-jahres', 'Nenn eine Fußballerin des Jahres in Deutschland', 'nerd', 'person',
+          L(EN, "Women's Footballer of the Year (Germany)", 3, 'Player'), L(DE, 'Fußballerin des Jahres (Deutschland)', 0, 'Name'), hinweis='seit 1996')
+    frage('bundestrainer', 'Nenn einen Bundestrainer (oder Reichstrainer)', 'kenner', 'person',
+          L(EN, 'Germany national football team manager', 0, 'Name'), L(DE, 'Bundestrainer (DFB)', 0, 'Name'), hinweis='Männer, seit 1926')
+    frage('dfb-100-spiele', 'Nenn einen deutschen Nationalspieler mit 100+ Länderspielen', 'kenner', 'person',
+          L(EN, 'List of Germany international footballers', 1, 'Player', lambda r: zahl(r, 'Caps') >= 100),
+          L(DE, 'Liste der deutschen Fußballnationalspieler', 0, 'Name', lambda r: zahl(r, 'Einsätze') >= 100), hinweis='Männer')
+    for id, text, stufe, de, tab, kopf, en, abschn, roh in [
+        ('wm1954-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 1954', 'nerd', 'Fußball-Weltmeisterschaft 1954/Deutschland', 5, 'Nummer / Name', '1954 FIFA World Cup squads', 'West Germany', True),
+        ('wm1974-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 1974', 'kenner', 'Fußball-Weltmeisterschaft 1974/Deutschland', 0, 'Nummer / Name', '1974 FIFA World Cup squads', 'West Germany', True),
+        ('wm1990-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 1990', 'kenner', 'Fußball-Weltmeisterschaft 1990/Deutschland', 2, 'Name', '1990 FIFA World Cup squads', 'West Germany', True),
+        ('wm1986-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 1986', 'nerd', 'Fußball-Weltmeisterschaft 1986/Deutschland', 2, 'Name', '1986 FIFA World Cup squads', 'West Germany', True),
+        ('wm2002-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 2002', 'kenner', 'Fußball-Weltmeisterschaft 2002/Deutschland', 3, 'Nummer / Name', '2002 FIFA World Cup squads', 'Germany', True),
+        ('wm2006-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 2006', 'stammtisch', 'Fußball-Weltmeisterschaft 2006/Deutschland', 0, 'Spieler', '2006 FIFA World Cup squads', 'Germany', True),
+        ('wm2010-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 2010', 'stammtisch', 'Fußball-Weltmeisterschaft 2010/Deutschland', 2, 'Spieler', '2010 FIFA World Cup squads', 'Germany', False),
+        ('wm2018-kader', 'Nenn einen Spieler aus dem deutschen WM-Kader 2018', 'kenner', 'Fußball-Weltmeisterschaft 2018/Deutschland', 4, 'Name', '2018 FIFA World Cup squads', 'Germany', True),
+        ('em1972-kader', 'Nenn einen Spieler aus dem deutschen EM-Kader 1972', 'nerd', 'Fußball-Europameisterschaft 1972/Deutschland', 3, 'Spieler', 'UEFA Euro 1972 squads', 'West Germany', True),
+        ('em1980-kader', 'Nenn einen Spieler aus dem deutschen EM-Kader 1980', 'nerd', 'Fußball-Europameisterschaft 1980/Deutschland', 2, 'Name', 'UEFA Euro 1980 squads', 'West Germany', True),
+        ('em1996-kader', 'Nenn einen Spieler aus dem deutschen EM-Kader 1996', 'kenner', 'Fußball-Europameisterschaft 1996/Deutschland', 1, 'Nummer/Name', 'UEFA Euro 1996 squads', 'Germany', False),
+        ('em2008-kader', 'Nenn einen Spieler aus dem deutschen EM-Kader 2008', 'kenner', 'Fußball-Europameisterschaft 2008/Deutschland', 2, 'Nummer/Name', 'UEFA Euro 2008 squads', 'Germany', True),
+        ('em2024-kader', 'Nenn einen Spieler aus dem deutschen EM-Kader 2024', 'stammtisch', 'Fußball-Europameisterschaft 2024/Deutschland', 2, 'Name', 'UEFA Euro 2024 squads', 'Germany', False),
+    ]:
+        a, b = kader(de, tab, kopf, en, abschn, roh)
+        frage(id, text, stufe, 'person', a, b)
+    frage('frauen-weltmeisterinnen', 'Nenn eine deutsche Weltmeisterin von 2003 oder 2007', 'nerd', 'person',
+          U(L(EN, "2003 FIFA Women's World Cup squads", 0, 'Player', abschnitt='Germany'), L(EN, "2007 FIFA Women's World Cup squads", 0, 'Player', abschnitt='Germany')),
+          U(L(DE, 'Fußball-Weltmeisterschaft der Frauen 2003/Deutschland', 0, 'Name'), L(DE, 'Fußball-Weltmeisterschaft der Frauen 2007/Deutschland', 1, 'Name')))
+
+    # ---------------- Europapokal ----------------
+    frage('cl-sieger', 'Nenn einen Sieger von Landesmeister-Pokal oder Champions League', 'kenner', 'verein',
+          L(EN, 'List of European Cup and UEFA Champions League finals', 3, 'Club', lambda r: zahl(r, 'Title') > 0),
+          L(DE, 'Liste der UEFA-Champions-League-Endspiele', [0, 1], 'Sieger'), hinweis='Europapokal der Landesmeister bis 1992, seitdem Champions League')
+    frage('cl-finalstadien', 'Nenn ein Stadion mit Landesmeister- oder Champions-League-Finale', 'nerd', 'stadion',
+          L(EN, 'List of European Cup and UEFA Champions League finals', 1, 'Venue'), L(DE, 'Liste der UEFA-Champions-League-Endspiele', [0, 1], 'Stadion'))
+    frage('uefa-pokal-sieger', 'Nenn einen Sieger von UEFA-Pokal oder Europa League', 'nerd', 'verein',
+          L(EN, 'List of UEFA Cup and Europa League finals', 3, 'Club', lambda r: zahl(r, 'Winners') > 0),
+          L(DE, 'UEFA Europa League', 2, 'Klub', lambda r: zahl(r, 'Titel') > 0))
+    frage('frauen-cl-sieger', 'Nenn einen Sieger der Frauen-Champions-League', 'nerd', 'verein',
+          L(EN, "List of UEFA Women's Cup and Women's Champions League finals", 3, 'Club', lambda r: zahl(r, 'Titles') > 0),
+          L(DE, 'UEFA Women’s Champions League', 3, 'Klub', lambda r: zahl(r, 'Titel') > 0), hinweis='inklusive UEFA Women’s Cup bis 2009')
+    # Champions-League-Siegertrainer: keine zweite vollständige deutsche Liste gefunden (de-Liste nur „erfolgreichste“) -> weggelassen.
+
+    # ---------------- Ausländische Ligen ----------------
+    frage('englische-meister', 'Nenn einen Verein, der Englischer Meister war', 'kenner', 'verein',
+          L(EN, 'List of English football champions', 1, 'Club'), L(DE, 'Liste der englischen Fußballmeister', 3, 'Verein'))
+    frage('italienische-meister', 'Nenn einen Verein, der Italienischer Meister war', 'kenner', 'verein',
+          L(EN, 'List of Italian football champions', 6, 'Club', lambda r: zahl(r, 'Champions') > 0), L(DE, 'Liste der italienischen Fußballmeister', 0, 'Meister'))
+    frage('spanische-meister', 'Nenn einen Verein, der Spanischer Meister war', 'kenner', 'verein',
+          L(EN, 'List of Spanish football champions', 2, 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Primera División', 1, 'Spanischer Meister'))
+    frage('franzoesische-meister', 'Nenn einen Französischen Meister seit 1932', 'nerd', 'verein',
+          L(EN, 'List of French football champions', 2, 'Club', lambda r: zahl(r, 'Winners') > 0),
+          L(DE, 'Ligue 1', 5, 'Verein', lambda r: zahl(r, 'Titel') > 0), hinweis='Profiliga seit 1932/33')
+    frage('niederlaendische-meister', 'Nenn einen Verein, der Niederländischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Dutch football champions', 3, 'Club'), L(DE, 'Liste der niederländischen Fußballmeister', [0, 1], 'Verein'))
+    frage('fa-cup-sieger', 'Nenn einen Verein, der den FA Cup gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of FA Cup finals', 2, 'Club', lambda r: zahl(r, 'Wins') > 0), L(DE, 'FA Cup', 1, 'Klub', lambda r: zahl(r, 'Siege') > 0))
+    frage('pichichi', 'Nenn einen Torschützenkönig der spanischen Liga (Pichichi)', 'nerd', 'person',
+          L(EN, 'Pichichi Trophy', 0, 'Player', alle=True), L(DE, 'Pichichi-Trophäe', 0, 'Spieler', alle=True))
+    frage('capocannoniere', 'Nenn einen Torschützenkönig der Serie A', 'nerd', 'person',
+          L(EN, 'Capocannoniere', 0, 'Player', alle=True), L(DE, 'Liste der Torschützenkönige der Serie A', 0, 'Name', alle=True))
+
+    # ---------------- Nationalteams und Turniere ----------------
+    frage('weltmeister', 'Nenn ein Land, das Fußball-Weltmeister wurde', 'stammtisch', 'land',
+          L(EN, 'FIFA World Cup', 2, 'Team', lambda r: zahl(r, 'Titles') > 0), L(DE, 'Fußball-Weltmeisterschaft', 0, 'Fußball-Weltmeister'), hinweis='Männer')
+    frage('europameister', 'Nenn ein Land, das Fußball-Europameister wurde', 'stammtisch', 'land',
+          L(EN, 'UEFA European Championship', 2, 'Team', lambda r: zahl(r, 'Title') > 0), L(DE, 'Fußball-Europameisterschaft', 0, 'UEFA-Fußball-Europameister'), hinweis='Männer')
+    frage('wm-gastgeber', 'Nenn ein Gastgeberland einer Männer-WM (bis 2034)', 'stammtisch', 'land',
+          L(EN, 'List of FIFA World Cup hosts', 0, 'Host nation', alle=True), L(DE, 'Fußball-Weltmeisterschaft', 1, 'Ausrichter', alle=True), hinweis='inklusive der vergebenen Turniere 2026, 2030 und 2034')
+    frage('afrika-cup', 'Nenn ein Land, das den Afrika-Cup gewonnen hat', 'kenner', 'land',
+          L(EN, 'Africa Cup of Nations', 2, 'Team', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Afrika-Cup', 2, 'Land', lambda r: zahl(r, 'Titel') > 0, alle=True))
+    frage('copa-america', 'Nenn ein Land, das die Copa América gewonnen hat', 'kenner', 'land',
+          L(EN, 'Copa América', 5, 'Team', lambda r: zahl(r, 'Title') > 0), L(DE, 'Copa América', 2, 'Land', lambda r: zahl(r, 'Titel') > 0))
+    frage('frauen-weltmeister', 'Nenn ein Land, das Frauen-Weltmeister wurde', 'kenner', 'land',
+          L(EN, "FIFA Women's World Cup", 3, 'Team', lambda r: zahl(r, 'Title') > 0), L(DE, 'Fußball-Weltmeisterschaft der Frauen', 2, 'Land', lambda r: zahl(r, 'Titel') > 0))
+    frage('frauen-europameister', 'Nenn ein Land, das Frauen-Europameister wurde', 'kenner', 'land',
+          L(EN, "UEFA Women's Championship", 1, 'Nation', lambda r: zahl(r, 'Gold') > 0), L(DE, 'Fußball-Europameisterschaft der Frauen', 0, 'UEFA-Fußball-Europameister'))
+    frage('wm-torschuetzenkoenige', 'Nenn einen Torschützenkönig einer Männer-WM', 'nerd', 'person',
+          L(EN, 'FIFA World Cup top goalscorers', 6, 'Player', alle=True),
+          L(DE, 'Liste der Torschützenkönige der Fußball-Weltmeisterschaften der Männer', 0, 'Endrunde', alle=True), hinweis='Endrunden, auch geteilte Titel')
+    frage('em-torschuetzenkoenige', 'Nenn einen Torschützenkönig einer Männer-EM', 'nerd', 'person',
+          L(EN, 'UEFA European Championship top goalscorers', 6, 'Player', alle=True),
+          L(DE, 'Liste der Torschützenkönige der Fußball-Europameisterschaften der Männer', 0, 'Endrunde', alle=True), hinweis='Endrunden, auch geteilte Titel')
+    frage('wm-siegertrainer', 'Nenn einen Trainer, der eine Männer-WM gewonnen hat', 'kenner', 'person',
+          L(EN, 'List of FIFA World Cup winning managers', 0, 'Winning manager'), L(DE, 'Liste der Fußball-Weltmeistertrainer', 0, 'Name'))
+    frage('weltfussballer', 'Nenn einen FIFA-Weltfußballer des Jahres (1991–2009)', 'kenner', 'person',
+          L(EN, 'FIFA World Player of the Year', 0, 'Player', lambda r: r.get('Rank', ('',))[0].strip().lower().startswith(('1', 'w', 'f'))),
+          L(DE, 'FIFA-Weltfußballer des Jahres', 1, 'Spieler'))
+    frage('ballon-dor-feminin', 'Nenn eine Gewinnerin des Ballon d’Or Féminin', 'nerd', 'person',
+          L(EN, "Ballon d'Or Féminin", 1, 'Player', lambda r: zahl(r, 'Winner') > 0), L(DE, 'Ballon d’Or féminin', 1, 'Name'), hinweis='seit 2018')

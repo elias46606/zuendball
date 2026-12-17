@@ -1,7 +1,7 @@
 """Baut data/namen.json: die Namensdatenbank für Vorschläge beim Tippen.
 Vorschläge kommen aus der GESAMTEN Datenbank, damit sie nicht verraten, was richtig ist.
 Quellen: alle Kader der WM 2014 und 2022 (en.wikipedia), alle deutschen Nationalspieler, Ewige Tabellen 1. und 2. Bundesliga (de.wikipedia), Endrundenteilnehmer und Vizemeister
-der deutschen Meisterschaft (de.wikipedia), Liste der Staaten der Erde (de.wikipedia) plus Fußballverbände ohne eigenen Staat, dazu alle Antworten aus data/fragen.json.
+der deutschen Meisterschaft (de.wikipedia), größte Fußballstadien in Deutschland und Europa (de.wikipedia), Liste der Staaten der Erde (de.wikipedia) plus Fußballverbände ohne eigenen Staat, dazu alle Antworten aus data/fragen.json.
 Aufruf (aus dem Repo-Ordner): python3 -I tools/daten/baue_namen.py
 """
 import sys, os, json, re
@@ -20,7 +20,7 @@ def anzeigetexte(soup, kopf, idx=None):
                 if 2 < len(text) < 40: out.append(text)
     return out
 
-personen, vereine, laender = [], [], []
+personen, vereine, laender, stadien = [], [], [], []
 for seite in ('2014 FIFA World Cup squads', '2022 FIFA World Cup squads'):
     s, rev = abschnitt_html('en.wikipedia.org', seite)
     personen += anzeigetexte(s, 'Player'); print(seite, len(personen))
@@ -40,9 +40,13 @@ for r in zeilen(tabellen(s)[0]):
     if l: laender.append(re.sub(r'\s*\(.*?\)', '', t).strip())
 laender += ['England', 'Schottland', 'Wales', 'Nordirland', 'Färöer', 'Gibraltar', 'Kosovo', 'Hongkong', 'Tahiti', 'Neukaledonien']  # eigene FIFA-Verbände ohne eigenen Staat
 print('Länder', len(laender))
+for seite in ('Liste der größten Fußballstadien in Deutschland', 'Liste der größten Fußballstadien in Europa'):
+    s, rev = abschnitt_html('de.wikipedia.org', seite)
+    stadien += anzeigetexte(s, 'Name', idx={0})
+print('Stadien', len(set(stadien)))
 
 F = json.load(open('data/fragen.json'))
-art = {'person': personen, 'verein': vereine, 'land': laender}
+art = {'person': personen, 'verein': vereine, 'land': laender, 'stadion': stadien}
 for f in F:
     art[f['art']] += [a['name'] for a in f['antworten']]
 sauber = lambda x: re.sub(r'\s*\[\s*\d+\s*\]|\s*\d+\)$', '', x).strip()

@@ -24,10 +24,7 @@
  {
   "frage": "bl-torschuetzenkoenige",
   "quelle_a": "Liste der Torschützenkönige der Fußball-Bundesliga",
-  "nur_a": [
-   "Fußballer des Jahres (Deutschland)",
-   "Goldener Schuh (UEFA)"
-  ],
+  "nur_a": [],
   "quelle_b": "List of German football champions#Bundesliga",
   "nur_b": [
    "Friedhelm Konietzka"
@@ -38,16 +35,486 @@
   "quelle_a": "Ballon d'Or#Wins by player",
   "nur_a": [],
   "quelle_b": "Ballon d’Or",
-  "nur_b": [
-   "Ballon d’Or Dream Team",
-   "FIFA Ballon d’Or"
-  ]
+  "nur_b": []
  },
  {
   "frage": "wm2022-teilnehmer",
   "quelle_a": "2022 FIFA World Cup",
   "nur_a": [],
   "quelle_b": "Fußball-Weltmeisterschaft 2022",
+  "nur_b": []
+ },
+ {
+  "frage": "dfb-pokal-sieger",
+  "quelle_a": "List of DFB-Pokal finals",
+  "nur_a": [],
+  "quelle_b": "Liste der DFB-Pokal-Endspiele",
+  "nur_b": []
+ },
+ {
+  "frage": "bl-vereine",
+  "quelle_a": "All-time Bundesliga table",
+  "nur_a": [],
+  "quelle_b": "Ewige Tabelle der Fußball-Bundesliga",
+  "nur_b": [
+   "SV Elversberg"
+  ]
+ },
+ {
+  "frage": "bl-gruender",
+  "quelle_a": "1963–64 Bundesliga",
+  "nur_a": [],
+  "quelle_b": "Fußball-Bundesliga 1963/64",
+  "nur_b": []
+ },
+ {
+  "frage": "zweitliga-meister",
+  "quelle_a": "2. Bundesliga",
+  "nur_a": [],
+  "quelle_b": "2. Fußball-Bundesliga",
+  "nur_b": [
+   "KFC Uerdingen 05"
+  ]
+ },
+ {
+  "frage": "drittliga-meister",
+  "quelle_a": "3. Liga",
+  "nur_a": [],
+  "quelle_b": "3. Fußball-Liga",
+  "nur_b": []
+ },
+ {
+  "frage": "ddr-meister",
+  "quelle_a": "DDR-Oberliga",
+  "nur_a": [
+   "German reunification"
+  ],
+  "quelle_b": "Liste der deutschen Fußballmeister + Liste der deutschen Fußballmeister",
+  "nur_b": [
+   "SG Planitz"
+  ]
+ },
+ {
+  "frage": "dfb-pokal-frauen",
+  "quelle_a": "DFB-Pokal Frauen",
+  "nur_a": [],
+  "quelle_b": "DFB-Pokal (Frauen)",
+  "nur_b": [
+   "VfR Eintracht Wolfsburg"
+  ]
+ },
+ {
+  "frage": "dfb-pokal-finalorte",
+  "quelle_a": "List of DFB-Pokal finals",
+  "nur_a": [],
+  "quelle_b": "Liste der DFB-Pokal-Endspiele",
+  "nur_b": []
+ },
+ {
+  "frage": "em2024-stadien",
+  "quelle_a": "UEFA Euro 2024",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024",
+  "nur_b": []
+ },
+ {
+  "frage": "bl-meistertrainer",
+  "quelle_a": "List of Bundesliga managers",
+  "nur_a": [],
+  "quelle_b": "Liste der Meistertrainer der Fußball-Bundesliga",
+  "nur_b": []
+ },
+ {
+  "frage": "fussballer-des-jahres",
+  "quelle_a": "Footballer of the Year (Germany)",
+  "nur_a": [],
+  "quelle_b": "Fußballer des Jahres (Deutschland)",
+  "nur_b": []
+ },
+ {
+  "frage": "fussballerin-des-jahres",
+  "quelle_a": "Women's Footballer of the Year (Germany)",
+  "nur_a": [],
+  "quelle_b": "Fußballerin des Jahres (Deutschland)",
+  "nur_b": []
+ },
+ {
+  "frage": "bundestrainer",
+  "quelle_a": "Germany national football team manager",
+  "nur_a": [],
+  "quelle_b": "Bundestrainer (DFB)",
+  "nur_b": []
+ },
+ {
+  "frage": "dfb-100-spiele",
+  "quelle_a": "List of Germany international footballers",
+  "nur_a": [],
+  "quelle_b": "Liste der deutschen Fußballnationalspieler",
+  "nur_b": []
+ },
+ {
+  "frage": "wm1954-kader",
+  "quelle_a": "1954 FIFA World Cup squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1954/Deutschland",
+  "nur_b": [
+   "Albert Sing",
+   "Sepp Herberger"
+  ]
+ },
+ {
+  "frage": "wm1974-kader",
+  "quelle_a": "1974 FIFA World Cup squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1974/Deutschland",
+  "nur_b": [
+   "Helmut Schön",
+   "Jupp Derwall"
+  ]
+ },
+ {
+  "frage": "wm1990-kader",
+  "quelle_a": "1990 FIFA World Cup squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1990/Deutschland",
+  "nur_b": [
+   "Berti Vogts",
+   "Franz Beckenbauer",
+   "Holger Osieck",
+   "Sepp Maier"
+  ]
+ },
+ {
+  "frage": "wm1986-kader",
+  "quelle_a": "1986 FIFA World Cup squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1986/Deutschland",
+  "nur_b": [
+   "Franz Beckenbauer",
+   "Horst Köppel"
+  ]
+ },
+ {
+  "frage": "wm2002-kader",
+  "quelle_a": "2002 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2002/Deutschland",
+  "nur_b": [
+   "Michael Skibbe",
+   "Rudi Völler"
+  ]
+ },
+ {
+  "frage": "wm2006-kader",
+  "quelle_a": "2006 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2006/Deutschland",
+  "nur_b": [
+   "Andreas Köpke",
+   "Joachim Löw",
+   "Jürgen Klinsmann"
+  ]
+ },
+ {
+  "frage": "wm2010-kader",
+  "quelle_a": "2010 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2010/Deutschland",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2018-kader",
+  "quelle_a": "2018 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2018/Deutschland",
+  "nur_b": [
+   "Andreas Köpke",
+   "Joachim Löw",
+   "Marcus Sorg",
+   "Miroslav Klose",
+   "Thomas Schneider (Fußballspieler, 1972)"
+  ]
+ },
+ {
+  "frage": "em1972-kader",
+  "quelle_a": "UEFA Euro 1972 squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1972/Deutschland",
+  "nur_b": [
+   "Helmut Schön"
+  ]
+ },
+ {
+  "frage": "em1980-kader",
+  "quelle_a": "UEFA Euro 1980 squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1980/Deutschland",
+  "nur_b": [
+   "Erich Ribbeck",
+   "Jupp Derwall"
+  ]
+ },
+ {
+  "frage": "em1996-kader",
+  "quelle_a": "UEFA Euro 1996 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1996/Deutschland",
+  "nur_b": [
+   "Berti Vogts"
+  ]
+ },
+ {
+  "frage": "em2008-kader",
+  "quelle_a": "UEFA Euro 2008 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2008/Deutschland",
+  "nur_b": [
+   "Andreas Köpke",
+   "Hansi Flick",
+   "Joachim Löw"
+  ]
+ },
+ {
+  "frage": "em2024-kader",
+  "quelle_a": "UEFA Euro 2024 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024/Deutschland",
+  "nur_b": []
+ },
+ {
+  "frage": "frauen-weltmeisterinnen",
+  "quelle_a": "2003 FIFA Women's World Cup squads#Germany + 2007 FIFA Women's World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft der Frauen 2003/Deutschland + Fußball-Weltmeisterschaft der Frauen 2007/Deutschland",
+  "nur_b": [
+   "Silvia Neid",
+   "Tina Theune-Meyer"
+  ]
+ },
+ {
+  "frage": "cl-sieger",
+  "quelle_a": "List of European Cup and UEFA Champions League finals",
+  "nur_a": [],
+  "quelle_b": "Liste der UEFA-Champions-League-Endspiele",
+  "nur_b": []
+ },
+ {
+  "frage": "cl-finalstadien",
+  "quelle_a": "List of European Cup and UEFA Champions League finals",
+  "nur_a": [],
+  "quelle_b": "Liste der UEFA-Champions-League-Endspiele",
+  "nur_b": []
+ },
+ {
+  "frage": "uefa-pokal-sieger",
+  "quelle_a": "List of UEFA Cup and Europa League finals",
+  "nur_a": [],
+  "quelle_b": "UEFA Europa League",
+  "nur_b": []
+ },
+ {
+  "frage": "frauen-cl-sieger",
+  "quelle_a": "List of UEFA Women's Cup and Women's Champions League finals",
+  "nur_a": [],
+  "quelle_b": "UEFA Women’s Champions League",
+  "nur_b": []
+ },
+ {
+  "frage": "englische-meister",
+  "quelle_a": "List of English football champions",
+  "nur_a": [],
+  "quelle_b": "Liste der englischen Fußballmeister",
+  "nur_b": []
+ },
+ {
+  "frage": "italienische-meister",
+  "quelle_a": "List of Italian football champions",
+  "nur_a": [
+   "USD Novese"
+  ],
+  "quelle_b": "Liste der italienischen Fußballmeister",
+  "nur_b": [
+   "Erster Weltkrieg",
+   "Zweiter Weltkrieg"
+  ]
+ },
+ {
+  "frage": "spanische-meister",
+  "quelle_a": "List of Spanish football champions",
+  "nur_a": [],
+  "quelle_b": "Primera División",
+  "nur_b": []
+ },
+ {
+  "frage": "franzoesische-meister",
+  "quelle_a": "List of French football champions",
+  "nur_a": [
+   "CA Paris-Charenton",
+   "Club Français Paris",
+   "FC Rouen",
+   "Gallia Club Paris",
+   "Le Havre AC",
+   "RC Roubaix",
+   "Stade Français (association football)",
+   "Stade Helvétique de Marseille",
+   "Standard Athletic Club",
+   "US Tourcoing",
+   "Étoile Fréjus Saint-Raphaël"
+  ],
+  "quelle_b": "Ligue 1",
+  "nur_b": []
+ },
+ {
+  "frage": "niederlaendische-meister",
+  "quelle_a": "List of Dutch football champions",
+  "nur_a": [
+   "Be Quick 1887",
+   "Racing Club Heemstede",
+   "SV Limburgia",
+   "VV DOS"
+  ],
+  "quelle_b": "Liste der niederländischen Fußballmeister",
+  "nur_b": [
+   "COVID-19-Pandemie",
+   "FC Utrecht",
+   "Hongerwinter"
+  ]
+ },
+ {
+  "frage": "fa-cup-sieger",
+  "quelle_a": "List of FA Cup finals",
+  "nur_a": [],
+  "quelle_b": "FA Cup",
+  "nur_b": []
+ },
+ {
+  "frage": "pichichi",
+  "quelle_a": "Pichichi Trophy",
+  "nur_a": [],
+  "quelle_b": "Pichichi-Trophäe",
+  "nur_b": []
+ },
+ {
+  "frage": "capocannoniere",
+  "quelle_a": "Capocannoniere",
+  "nur_a": [
+   "Albert Weber (Swiss footballer)",
+   "Amilcare Pizzi",
+   "Anton Powolny",
+   "Carlo Rampini",
+   "Edoardo Bosio",
+   "Ernest Peterly",
+   "Ferenc Hirzer",
+   "Fulvio Bernardini",
+   "Gino Rossetti",
+   "Guido Pedroni",
+   "Hans Kämpfer",
+   "Heinrich Schönfeld",
+   "Julio Libonatti",
+   "Luigi Cevenini",
+   "Mario Cagliani",
+   "Mario Magnozzi",
+   "Norman Victor Leaver",
+   "Umberto Malvano"
+  ],
+  "quelle_b": "Liste der Torschützenkönige der Serie A",
+  "nur_b": []
+ },
+ {
+  "frage": "weltmeister",
+  "quelle_a": "FIFA World Cup",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft",
+  "nur_b": []
+ },
+ {
+  "frage": "europameister",
+  "quelle_a": "UEFA European Championship",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft",
+  "nur_b": []
+ },
+ {
+  "frage": "wm-gastgeber",
+  "quelle_a": "List of FIFA World Cup hosts",
+  "nur_a": [
+   "Paraguay",
+   "World War II"
+  ],
+  "quelle_b": "Fußball-Weltmeisterschaft",
+  "nur_b": [
+   "Dritte Französische Republik",
+   "Königreich Italien (1861–1946)"
+  ]
+ },
+ {
+  "frage": "afrika-cup",
+  "quelle_a": "Africa Cup of Nations",
+  "nur_a": [],
+  "quelle_b": "Afrika-Cup",
+  "nur_b": [
+   "Zaire"
+  ]
+ },
+ {
+  "frage": "copa-america",
+  "quelle_a": "Copa América",
+  "nur_a": [],
+  "quelle_b": "Copa América",
+  "nur_b": []
+ },
+ {
+  "frage": "frauen-weltmeister",
+  "quelle_a": "FIFA Women's World Cup",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft der Frauen",
+  "nur_b": []
+ },
+ {
+  "frage": "frauen-europameister",
+  "quelle_a": "UEFA Women's Championship",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft der Frauen",
+  "nur_b": []
+ },
+ {
+  "frage": "wm-torschuetzenkoenige",
+  "quelle_a": "FIFA World Cup top goalscorers",
+  "nur_a": [],
+  "quelle_b": "Liste der Torschützenkönige der Fußball-Weltmeisterschaften der Männer",
+  "nur_b": []
+ },
+ {
+  "frage": "em-torschuetzenkoenige",
+  "quelle_a": "UEFA European Championship top goalscorers",
+  "nur_a": [],
+  "quelle_b": "Liste der Torschützenkönige der Fußball-Europameisterschaften der Männer",
+  "nur_b": []
+ },
+ {
+  "frage": "wm-siegertrainer",
+  "quelle_a": "List of FIFA World Cup winning managers",
+  "nur_a": [],
+  "quelle_b": "Liste der Fußball-Weltmeistertrainer",
+  "nur_b": []
+ },
+ {
+  "frage": "weltfussballer",
+  "quelle_a": "FIFA World Player of the Year",
+  "nur_a": [],
+  "quelle_b": "FIFA-Weltfußballer des Jahres",
+  "nur_b": [
+   "Luka Modrić",
+   "Ousmane Dembélé",
+   "Robert Lewandowski",
+   "Vinícius Júnior"
+  ]
+ },
+ {
+  "frage": "ballon-dor-feminin",
+  "quelle_a": "Ballon d'Or Féminin",
+  "nur_a": [],
+  "quelle_b": "Ballon d’Or féminin",
   "nur_b": []
  }
 ]

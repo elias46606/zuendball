@@ -62,15 +62,16 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `node tools/pruef/zehn.mjs <ordner>` – zehn Leute auf dem Platz, Bilder bei 844 und 400
 - `npm run einzeldatei` – ganzes Spiel als eine Datei nach `dist-einzel/index.html` (läuft per Doppelklick, ohne Server)
 - `node tools/pruef/spiel.mjs <chromium|webkit> <höhe> <sekunden> <ordner>` – spielt automatisch und macht Bilder (Dev-Server muss laufen; `NUR_KNALL=1`, `URL=` für andere Adresse)
-- `/?test=leer` (nur Dev) – Frage 1 auf 3 Antworten gekürzt, um „leer gespielt“ zu sehen
-- `python3 tools/daten/baue_fragen.py` / `baue_namen.py` – Fragen und Namensdatenbank neu aus Wikipedia/Wikidata bauen
+- `python3 -I tools/daten/baue_fragen.py` / `baue_namen.py` – Fragen und Namensdatenbank neu aus Wikipedia/Wikidata bauen. Fragen stehen in `tools/daten/katalog.py` (je Frage eine de- und eine en-Quelle). `NUR=id1,id2` baut nur diese und behält den Rest, `RAUS=1` zeigt aussortierte Einträge, `FRISCH=1` umgeht den Zwischenspeicher `tools/daten/.cache/`. Danach immer `baue_namen.py`.
+- `python3 -I tools/daten/erkunde.py 'de.wikipedia.org|Seite'` – zeigt die Tabellen einer Seite (`BSP=1` Beispielzeile, `ROH=1` auch Tabellen ohne wikitable-Klasse)
+- `node tools/pruef/frage.mjs <ordner> [chromium|webkit] id1,id2` – spielt einzelne Fragen in der Übung an (Dev: `/?frage=ID`), Bilder bei 844 und 400, meldet, wenn etwas aus dem Bild ragt
 
 ## Aufbau
 - `shared/raum.ts` – ein Spielraum: Kabine, Plätze, Chef, Bots, Spielablauf, 60-s-Rückkehr. Keine Timer: `frist()` sagt, wann `zeit(jetzt)` dran ist; Zustand ist reines JSON (`stand()`). Läuft auf dem Server und genauso in der Übungsrunde.
 - `server/index.ts` – Worker (`/api/neu`, `/api/raum/CODE` als WebSocket, sonst statische Seite) und `RaumDO` (Durable Object, SQLite, Hibernation, Alarm = nächste Frist); `wrangler.jsonc`
 - `src/netz/verbindung.ts` – online (WebSocket, Neuverbinden, Token je Raum in localStorage `zb-platz-CODE`) und Übung (Raum im Browser mit 3 Bots)
 - `shared/logik/` – reine Spiellogik mit Tests (`text`, `erkennen`, `lunte`, `runde`, `bots`, `simulation`); `shared/protokoll.ts` Nachrichten Server↔Handy; `shared/sprueche.ts` Sprüche
-- `data/fragen.json` (Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/`
+- `data/fragen.json` (57 Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen je Art: person, verein, land, stadion), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/` (`katalog.py` Fragen, `baue_fragen.py` Abgleich, `quelle.py` Wikipedia/Wikidata mit Zwischenspeicher)
 - `src/main.ts` – HTML-Oberfläche und Ablauf (Start, Kabine, Spiel, Ende); `src/scene/Spiel.ts` – Phaser-Spielszene (ab 6 Leuten zwei Reihen + Seiten, mit Tastatur Zickzack)
 - `src/spiel/kader.ts` – zehn Trikots/Figuren, Platz-Nummer → Figur; `shared/bots.ts` – zehn Bot-Namen mit Profil; `src/spiel/ton.ts` WebAudio-Töne
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
@@ -121,3 +122,9 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Tagesaufgabe läuft im Handy (Fragen aus dem Datum gewürfelt, 30 s je Frage, Punkte = 100 + 100·log2(N) bei „etwa 1 von N“). „Ergebnis schicken“ teilt nur Punkte, nie Antworten. Vergleich in der Gruppe kommt mit der festen Gruppe (Etappe 5).
 - 2026-12-17: Menü-Höhenstufen über `visualViewport` als `data-hoehe` am Menü: „knapp“ unter 720 px (kleines iPhone), „eng“ unter 540 px (Tastatur offen). CSS-Media-Queries reichen nicht, weil iOS bei Tastatur nur den sichtbaren Ausschnitt verkleinert.
 - 2026-12-17: Hauptmenü online auf Wunsch des Auftraggebers („Online stellen“), Stand Zweig `etappe-4`, Worker-Version 7edd7b8e.
+- 2026-12-17: 57 Fragen (52 neu) nach den Themenwünschen, je Frage de- und en-Wikipedia per Wikidata-QID abgeglichen; Antwort ist nur, was in beiden steht. Rund 54 % mit Deutschland-Bezug (31 von 57). Weggelassen, weil keine zweite vollständige Quelle: Meister der Frauen-Bundesliga, Champions-League-Siegertrainer, Rekordtransfers, Torschützenkönige der 2. Liga.
+- 2026-12-17: Umbenannte Vereine/Staaten werden über Paare in `NACHFOLGER` (baue_fragen.py) zusammengeführt (z. B. 1. FFC Frankfurt ↔ Eintracht Frankfurt Frauen, Turbine Halle ↔ Hallescher FC, Vereinigte Arabische Republik ↔ Ägypten). Typprüfung: Personenfragen nur Menschen, Vereins-/Stadionfragen keine Orte (Einwohnerzahl) und keine Menschen.
+- 2026-12-17: Neue Antwortart `stadion` (Erkennung wie Verein, Füllwörter Stadion/Arena/Park … fallen weg).
+- 2026-12-17: Online-Spiele ziehen standardmäßig nur Kenner- und Nerd-Fragen (Stammtisch nur, wenn weniger als 12 übrig wären), leichtere eher zuerst, aber gemischt. Die Tagesaufgabe nimmt weiter alle Stufen.
+- 2026-12-17: Test `tests/fragen.test.ts`: jede Antwort jeder Frage ist mit vollem Namen erreichbar, Nachnamen führen zur Antwort oder zur Auswahl.
+- 2026-12-17: Auftraggeber fragt nach App-Store-Version, Werbung (Geld pro Einblendung) und TikTok-Werbung. Erklärt: Capacitor-Hülle, Kosten, Werbenetz, Recht (Einwilligung, Impressum, Gewerbe). Noch nicht beschlossen; der Auftrag verbietet bisher Werbung und App-Store-Version.

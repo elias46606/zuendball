@@ -84,7 +84,10 @@ export function online(code: string, name: () => string, h: Hoerer, aussehen?: (
 /** Übungsrunde: derselbe Raum wie auf dem Server, nur im Browser, mit drei Bots und künstlicher Verzögerung. */
 export function uebung(name: string, h: Hoerer, aussehen?: Aussehen): Verbindung {
   const jetzt = () => Date.now();
-  const raum = Raum.neu('UEBEN', (Math.random() * 2 ** 32) >>> 0, jetzt(), FRAGEN, NAMEN);
+  // Nur in der Entwicklerversion: /?frage=ID spielt genau diese Frage (zum Prüfen einzelner Fragen)
+  const nurFrage = import.meta.env.DEV ? new URLSearchParams(location.search).get('frage') : null;
+  const fragen = nurFrage ? FRAGEN.filter((f) => f.id === nurFrage) : FRAGEN;
+  const raum = Raum.neu('UEBEN', (Math.random() * 2 ** 32) >>> 0, jetzt(), fragen.length ? fragen : FRAGEN, NAMEN);
   let aus = false, timer = 0, ich = '';
   // Reihenfolge bleibt erhalten, auch bei zufälliger Verzögerung
   let zuletzt = 0;

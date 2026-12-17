@@ -4,6 +4,10 @@ import { neuesSpiel, starteRunde, antworte, tick, naechsteRunde, lebende, type Z
 import { botZug, type BotProfil } from './bots';
 import { zufall, mische } from './zufall';
 
+// Index je Frage nur einmal bauen (die Namensdatenbank ist groß, 1.000 Partien würden sonst ewig dauern)
+const ixVorrat = new WeakMap<Frage, Index>();
+const indexFuer = (f: Frage, namen: Namen) => ixVorrat.get(f) ?? ixVorrat.set(f, baueIndex(f, namen)).get(f)!;
+
 /** Ganze Partie nur mit Bots, in virtueller Zeit. Für Tests: hängt nichts, wie lange dauert's? */
 export function simuliere(fragen: Frage[], namen: Namen, anzahl: number, seed: number, maxRunden = 200) {
   const r = zufall(seed);
@@ -11,7 +15,7 @@ export function simuliere(fragen: Frage[], namen: Namen, anzahl: number, seed: n
   const profile: BotProfil[] = spieler.map(() => ({ wissen: 0.3 + r() * 0.6, denken: 2500 + r() * 2500, tippen: 160 + r() * 80, patzer: 0.15 + r() * 0.15 }));
   // Fragen zyklisch – eine echte Partie hat genug Fragen
   const folge = Array.from({ length: maxRunden }, (_, i) => fragen[i % fragen.length].id);
-  const ix = new Map<string, Index>(fragen.map((f) => [f.id, baueIndex(f, namen)]));
+  const ix = new Map<string, Index>(fragen.map((f) => [f.id, indexFuer(f, namen)]));
   const byId = new Map(fragen.map((f) => [f.id, f]));
   let z: Zustand = starteRunde(neuesSpiel(mische(r, spieler), folge), 0, r);
   let t = 0, schritte = 0, knalle = 0, leer = 0, paesse = 0;

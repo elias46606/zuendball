@@ -33,7 +33,7 @@ const lunte = $('.lunte');
 const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dpr = Math.min(3, window.devicePixelRatio || 1);
 
-const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
+const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land', 'stadion'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
 let meinName = '';

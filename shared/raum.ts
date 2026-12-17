@@ -241,9 +241,12 @@ export class Raum {
   private anpfiff(jetzt: number): Raus[] {
     const mit = this.s.plaetze.filter((p) => p.bot || p.verbunden);
     if (mit.length < 2) return [];
-    // Leichte Fragen zuerst, innerhalb der Stufe gemischt
+    // Standard für eine fußballfeste Gruppe: Kenner und Nerd, Stammtisch nur, wenn sonst zu wenig da ist.
+    // Eher leichter zuerst, aber gemischt: Rang = Stufe + Zufall, damit nicht jedes Spiel gleich anfängt.
     const reihe = { stammtisch: 0, kenner: 1, nerd: 2 };
-    const ids = mische(this.r, this.fragen).sort((a, b) => reihe[a.stufe] - reihe[b.stufe]).map((f) => f.id);
+    const ohne = this.fragen.filter((f) => f.stufe !== 'stammtisch');
+    const pool = ohne.length >= 12 ? ohne : this.fragen;
+    const ids = mische(this.r, pool).map((f) => ({ f, k: reihe[f.stufe] + this.r() * 1.4 })).sort((a, b) => a.k - b.k).map((x) => x.f.id);
     const z = neuesSpiel(mit.map((p) => ({ id: p.id, name: p.name })), ids);
     this.s.spielNr++;
     this.s.phase = 'spiel';

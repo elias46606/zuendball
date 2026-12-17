@@ -71,28 +71,47 @@ def q5b():
     s, rev = abschnitt_html('de.wikipedia.org', 'Fußball-Weltmeisterschaft 2022')
     t = []
     for i in range(5, 20, 2): t += spalte(s, i, 'Land')
-    return 'de.wikipedia.org', 'Fußball-Weltmeisterschaft 2022', rev, t
+    return 'de.wikipedia.org', 'Fußball-Weltmeisterschaft 2022', rev, [x.split('/', 1)[1] if '/' in x else x for x in t]
 frage('wm2022-teilnehmer', 'Nenn ein Land, das bei der WM 2022 in Katar dabei war', 'stammtisch', 'land', q5a, q5b)
 
 # ---------------------------------------------------------------------------
 
 
+# Falsche Aliasse aus Wikidata (würden andere Antworten erkennen lassen)
+FALSCHE_VARIANTEN = {'Nigerien', 'Bundesrepublik Nigerien', 'GSV Be Quick 1887'}
+
 def varianten(e, art):
-    v = [e['de'], e['en']] + e['alias_de'] + e['alias_en']
+    v = [x for x in [e['de'], e['en']] + e['alias_de'] + e['alias_en'] if x not in FALSCHE_VARIANTEN]
     v = [re.sub(r'\s*\((\d{4}|Verein|Fußballspieler)\)$', '', x) for x in v if x]
     v = [x for x in v if 2 < len(x) < 40 and not re.fullmatch(r'[\d\W]+', x) and not re.search(r'[„“"»«]|\.(de|com|org)$', x)
          and not (x.islower() and len(x) <= 3)]
     return list(dict.fromkeys(v))
 
-def team_land(ids):
-    land = {}
-    for i in range(0, len(ids), 10):
-        r = api('www.wikidata.org', action='wbgetentities', ids='|'.join(ids[i:i+10]), props='claims', format='json')
-        for q, e in r['entities'].items():
-            for p in ('P1532', 'P17'):
-                c = e.get('claims', {}).get(p)
-                if c: land[q] = c[0]['mainsnak']['datavalue']['value']['id']; break
-    return land
+TEAM_TYPEN = {'Q6979593', 'Q1194951', 'Q23905105', 'Q20639856', 'Q47542613'}  # Nationalmannschaften (Männer, Frauen, allgemein)
+
+def zu_land(qm):
+    """Titel->QID: Nationalteams auf ihr Land abbilden (P1532/P17). Gibt Titel->Land und Land->Sprachversionen des Teams zurück."""
+    ent = entitaeten(sorted(set(qm.values())))
+    aus, team_links = {}, {}
+    for t, q in qm.items():
+        e = ent[q]; c = e['claims']; land = None
+        if c.get('P1532'): land = c['P1532'][0]
+        elif set(e['p31']) & TEAM_TYPEN and c.get('P17'): land = c['P17'][0]
+        if land is None and re.search(r'national (football|soccer) team|nationalmannschaft', t, re.I):
+            k = re.sub(r"( men's| women's)? national (football|soccer) team$", '', t)
+            k = {'Congo': 'Republic of the Congo'}.get(k, k)
+            land = qids('en.wikipedia.org', [k]).get(k)
+        if land:
+            team_links[land] = max(team_links.get(land, 0), e['sitelinks'])
+        aus[t] = land or q
+    return aus, team_links
+
+def passt_art(e, art):
+    """Grobe Typprüfung, damit Städte, Länder oder Vereine nicht in Personenfragen rutschen (und umgekehrt)."""
+    mensch = 'Q5' in e['p31']; ort = 'P1082' in e['claims']  # Einwohnerzahl = Ort
+    if art == 'person': return mensch
+    if art in ('verein', 'stadion'): return not mensch and not ort
+    return True
 
 # Nachfolgevereine: en.wikipedia zählt diese Titel dem heutigen Verein zu, de.wikipedia dem damaligen.
 # Beide gelten als Antwort; abgeglichen wird über das Paar (beide Seiten stehen je in ihrer Quelle).
@@ -101,56 +120,69 @@ NACHFOLGER = {
     'VfB Leipzig (1893)': '1. FC Lokomotive Leipzig',
     'BFC Viktoria 1889': 'FC Viktoria 1889 Berlin',
     'Union 92 Berlin': 'SpVg Blau-Weiß 90 Berlin',
+    'VfB Leipzig (1991)': '1. FC Lokomotive Leipzig',
+    'FC Bayern München': 'FC Bayern Munich II',  # nur 3. Liga: de verlinkt den Gesamtverein, en die zweite Mannschaft
+    # Frauen: de führt die Frauenabteilungen unter altem Namen, en unter dem heutigen Verein
+    '1. FFC Frankfurt': 'Eintracht Frankfurt (women)',
+    'TSV Siegen': 'Sportfreunde Siegen',
+    'FSV Frankfurt (Frauenfußball)': 'FSV Frankfurt',
+    'Grün-Weiß Brauweiler': 'FFC Brauweiler Pulheim',
+    'SV Bergisch Gladbach 09 (Frauenfußball)': 'Bergisch Gladbach 09',
+    'De Volewijckers': 'De Volewijckers',  # de und en verweisen auf verschiedene Wikidata-Einträge desselben Vereins
+    # DDR: de nennt den damaligen Namen, en den heutigen Verein
+    'SC Wismut Karl-Marx-Stadt': 'FC Erzgebirge Aue',
+    'Turbine Halle': 'Hallescher FC',
+    'ASK Vorwärts Berlin': '1. FC Frankfurt',
+    # Länder: de nennt den damaligen Staat
+    'Kaiserreich Abessinien': 'Ethiopia national football team',
+    'Volksrepublik Kongo': 'Congo national football team',
+    'Vereinigte Arabische Republik': 'Egypt national football team',
 }
 
 def baue():
+    from katalog import katalog
+    katalog(frage)
+    nur = set(filter(None, os.environ.get('NUR', '').split(',')))
     heute = datetime.date.today().isoformat()
+    alt = {f['id']: f for f in json.load(open('data/fragen.json'))} if nur and os.path.exists('data/fragen.json') else {}
+    alt_abw = {f['frage']: f for f in json.load(open('data/abweichungen.json'))} if nur and os.path.exists('data/abweichungen.json') else {}
     alle, abw = [], []
     for f in FRAGEN:
+        if nur and f['id'] not in nur:
+            if f['id'] in alt: alle.append(alt[f['id']]); abw.append(alt_abw.get(f['id'], dict(frage=f['id'])))
+            continue
         sa, pa, ra, la = f['a'](); sb, pb, rb, lb = f['b']()
+        qa, qb = qids(sa, la), qids(sb, lb)
+        team_links = {}
         if f['art'] == 'land':
-            ta = qids(sa, la); la_land = team_land(sorted(set(ta.values())))
-            fehlt = [t for t, q in ta.items() if q not in la_land]
-            if fehlt:  # Team ohne Land-Angabe in Wikidata: Land über den englischen Seitentitel
-                lt = qids(sa, [re.sub(r"( men's)? national (football|soccer) team$", '', t) for t in fehlt])
-                for t in fehlt:
-                    k = re.sub(r"( men's)? national (football|soccer) team$", '', t)
-                    if k in lt: la_land[ta[t]] = lt[k]
-            qa = {t: la_land.get(q, q) for t, q in ta.items()}
-            qb = qids(sb, [x.split('/', 1)[1] for x in lb])
-        else:
-            qa, qb = qids(sa, la), qids(sb, lb)
+            qa, t1 = zu_land(qa); qb, t2 = zu_land(qb)
+            for k, v in list(t1.items()) + list(t2.items()): team_links[k] = max(team_links.get(k, 0), v)
         paar = {}
-        for alt, neu in NACHFOLGER.items():
-            qalt = next((q for t, q in qb.items() if t == alt), None); qneu = next((q for t, q in qa.items() if t == neu), None)
+        for alt_n, neu in NACHFOLGER.items():
+            qalt = next((q for t, q in qb.items() if t == alt_n), None); qneu = next((q for t, q in qa.items() if t == neu), None)
             if qalt and qneu: paar[qalt] = qneu; qb = {t: (qneu if q == qalt else q) for t, q in qb.items()}
+        ent = entitaeten(sorted(set(qa.values()) | set(qb.values()) | set(paar)))
+        raus = sorted({ent[q]['de'] or ent[q]['en'] for q in set(qa.values()) | set(qb.values()) if not passt_art(ent[q], f['art'])})
+        qa = {t: q for t, q in qa.items() if passt_art(ent[q], f['art'])}; qb = {t: q for t, q in qb.items() if passt_art(ent[q], f['art'])}
         A, B = set(qa.values()), set(qb.values())
         gemeinsam = sorted(A & B)
         nurA = sorted({t for t, q in qa.items() if q not in B}); nurB = sorted({t for t, q in qb.items() if q not in A})
-        print(f"{f['id']}: {sa} {len(A)} / {sb} {len(B)} -> {len(gemeinsam)} gemeinsam")
-        if nurA: print('   nur', sa, nurA)
-        if nurB: print('   nur', sb, nurB)
+        print(f"{f['id']}: {sa[:2]} {len(A)} / {sb[:2]} {len(B)} -> {len(gemeinsam)} gemeinsam ({round(100 * len(gemeinsam) / max(1, len(A), len(B)))} %)")
+        if nurA: print('   nur', sa[:2], nurA)
+        if nurB: print('   nur', sb[:2], nurB)
+        if os.environ.get('RAUS') and raus: print('   Typ passt nicht:', raus[:30])
         abw.append(dict(frage=f['id'], quelle_a=pa, nur_a=nurA, quelle_b=pb, nur_b=nurB))
-        ent = entitaeten(gemeinsam + list(paar.keys()))
-        if f['art'] == 'land':
-            # Teams -> Länder (P17/P1532) für deutsche Ländernamen; Teamname bleibt Variante
-            land = {q: q for q in gemeinsam}
-            te = entitaeten(sorted(set(ta.values())))
-            team_links = {qa[t]: te[ta[t]]['sitelinks'] for t in ta if ta[t] in te}
-            le = ent
+        if not gemeinsam:
+            print('   !! keine gemeinsamen Antworten, Frage fällt weg'); continue
         antworten = []
         for q in gemeinsam:
             e = ent[q]
-            if f['art'] == 'land' and q in land:
-                l = le[land[q]]
-                name = l['de'] or l['en']; var = varianten(l, 'land')
-                links = team_links.get(q, l['sitelinks'])
-            else:
-                name = e['de'] or e['en']; var = varianten(e, f['art']); links = e['sitelinks']
-                alt = next((a for a, n in paar.items() if n == q), None)
-                if alt: var += [ent[alt]['de'], ent[alt]['en']] + ent[alt]['alias_de']
+            name = e['de'] or e['en']; var = varianten(e, f['art'])
+            links = team_links.get(q, e['sitelinks']) if f['art'] == 'land' else e['sitelinks']
+            alt_q = next((a for a, n in paar.items() if n == q), None)
+            if alt_q: var += [ent[alt_q]['de'], ent[alt_q]['en']] + ent[alt_q]['alias_de']
             name = re.sub(r'\s*\(\d{4}\)$', '', name)
-            antworten.append(dict(qid=q, name=name, varianten=[x for x in var if x != name], sprachversionen=links))
+            antworten.append(dict(qid=q, name=name, varianten=[x for x in dict.fromkeys(var) if x and x != name], sprachversionen=links))
         # Seltenheit, vorläufig geschätzt: Bekanntheit = Sprachversionen relativ zur bekanntesten Antwort.
         # "etwa 1 von N" ~ 1,5 / Bekanntheit^1,6 (bekannteste ~ 1 von 2). Wird später durch echte Spieldaten ersetzt.
         m = max(a['sprachversionen'] for a in antworten)
@@ -158,7 +190,9 @@ def baue():
             b = a['sprachversionen'] / m
             a['bekanntheit'] = round(b, 3); a['etwa_1_von'] = max(1, round(1.5 / b ** 1.6))
         antworten.sort(key=lambda a: a['etwa_1_von'])
-        alle.append(dict(id=f['id'], text=f['text'], stufe=f['stufe'], art=f['art'], hinweis=f['hinweis'], stichtag=heute,
+        vorher = alt.get(f['id'], {})
+        stichtag = vorher['stichtag'] if vorher.get('antworten') == antworten else heute
+        alle.append(dict(id=f['id'], text=f['text'], stufe=f['stufe'], art=f['art'], hinweis=f['hinweis'], stichtag=stichtag,
                          quellen=[dict(site=sa, seite=pa, revision=ra), dict(site=sb, seite=pb, revision=rb)], antworten=antworten))
     os.makedirs('data', exist_ok=True)
     json.dump(alle, open('data/fragen.json', 'w'), ensure_ascii=False, indent=1)
