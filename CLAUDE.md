@@ -143,3 +143,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Eigene Fragen: im Gerät (bis 40 Fragen, je bis 150 Antworten, Schreibweisen mit „/“). Der Chef schaltet sie in der Kabine dazu: Aus / Gemischt (zwischen die Fußballfragen gestreut) / Nur eigene (dann so viele Runden wie Fragen). Keine Vorschläge beim Tippen (würden Antworten verraten). Der Server nimmt Nachrichten mit eigenen Fragen bis 120 000 Zeichen an, alle anderen bis 2000.
 - 2026-12-17: Prüfmaß Spieldauer laut Auftrag: 1000 simulierte Spiele, Median bei 5 Spielern 6–12 min (zuletzt 6,6).
 
+- 2026-12-17: Ganze Etappe 4 online auf Wunsch des Auftraggebers („Alles online stellen“): Bank, VAR, Spielbericht, eigene Fragen. Commit 616f0b1, Worker-Version 9ce4d463.
