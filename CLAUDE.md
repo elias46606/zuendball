@@ -120,3 +120,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Tütchen: 3 Karten, Kreisliga 62 / Bezirksliga 26 / Landesliga 9 / Legende 3 %; 30 % Chance, dass die dritte ein Tütchen-Teil ist; Legenden-Tütchen hat mindestens eine Landesliga-Karte.
 - 2026-12-17: Tagesaufgabe läuft im Handy (Fragen aus dem Datum gewürfelt, 30 s je Frage, Punkte = 100 + 100·log2(N) bei „etwa 1 von N“). „Ergebnis schicken“ teilt nur Punkte, nie Antworten. Vergleich in der Gruppe kommt mit der festen Gruppe (Etappe 5).
 - 2026-12-17: Menü-Höhenstufen über `visualViewport` als `data-hoehe` am Menü: „knapp“ unter 720 px (kleines iPhone), „eng“ unter 540 px (Tastatur offen). CSS-Media-Queries reichen nicht, weil iOS bei Tastatur nur den sichtbaren Ausschnitt verkleinert.
+- 2026-12-17: Hauptmenü online auf Wunsch des Auftraggebers („Online stellen“), Stand Zweig `etappe-4`, Worker-Version 7edd7b8e.
