@@ -129,3 +129,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Test `tests/fragen.test.ts`: jede Antwort jeder Frage ist mit vollem Namen erreichbar, Nachnamen führen zur Antwort oder zur Auswahl.
 - 2026-12-17: Auftraggeber fragt nach App-Store-Version, Werbung (Geld pro Einblendung) und TikTok-Werbung. Erklärt: Capacitor-Hülle, Kosten, Werbenetz, Recht (Einwilligung, Impressum, Gewerbe). Noch nicht beschlossen; der Auftrag verbietet bisher Werbung und App-Store-Version.
 - 2026-12-17: 57 Fragen online auf Wunsch des Auftraggebers („Fragen online stellen“), Stand Zweig `etappe-4`, Worker-Version 14739d46.
+- 2026-12-17: Spind-Reparatur allein online auf Wunsch des Auftraggebers („Reparatur online stellen“, iPad zeigte leere Kacheln): Commit 98f2d63, Worker-Version 1edf06fe. Bank/VAR/Bericht noch nicht online. Menü auf Tablets eine Spalte bis 600 px; Kachelbilder feste Größe.
