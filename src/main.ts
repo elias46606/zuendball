@@ -19,7 +19,9 @@ import { online, uebung, neuerRaum, serverDa, type Verbindung, type Status } fro
 import { TON, entsperren, setzeTon, tonAn } from './spiel/ton';
 import { FRAGEN, NAMEN } from '../shared/daten';
 import { baueVorschlagIndex, vorschlaege, type VorschlagIndex } from '../shared/logik/erkennen';
-import { seltenheit, istCode, type AnHandy, type SpielerInfo, type VomHandy } from '../shared/protokoll';
+import { seltenheit, istCode, REAKTIONEN, TREFFER_FUER_COMEBACK, type AnHandy, type SpielerInfo, type VomHandy, type EigeneFrage, type EigeneModus } from '../shared/protokoll';
+import { ladeEigene, zumSchicken } from './profil/eigene';
+import { berichtBild } from './spiel/bericht';
 import type { Art } from '../shared/logik/typen';
 
 let ICH = '';
@@ -33,7 +35,7 @@ const lunte = $('.lunte');
 const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dpr = Math.min(3, window.devicePixelRatio || 1);
 
-const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land', 'stadion'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
+const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land', 'stadion'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a] ?? [])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
 let meinName = '';
@@ -51,6 +53,13 @@ let rundeSeit = 0, grundMs = 28000, rundeNr = 1;
 let tickNaechster = 0;
 let rundeAktiv = false;
 let namen = new Map<string, string>();
+let varOffen: Extract<AnHandy, { t: 'var' }> | null = null;
+let varGestimmt = -1;
+let ichAufBank = false;
+let treffer = new Map<string, number>();
+let spielerJetzt: SpielerInfo[] = [];
+let berichtBlob: Promise<Blob> | null = null;
+let letztesEnde: Extract<AnHandy, { t: 'ende' }> | null = null;
 
 // ---------- Größe: sichtbare Fläche (iPhone mit Tastatur) ----------
 
@@ -126,7 +135,9 @@ function setzeIchDran(ja: boolean) {
 
 function zeigeVorschlaege() {
   vorschlagBox.innerHTML = '';
-  const liste = vorschlaege(vIndex.get(art)!, input.value);
+  // Eigene Fragen bekommen keine Vorschläge: es gibt keine große Namensliste, die nichts verrät
+  const vi = vIndex.get(art);
+  const liste = vi ? vorschlaege(vi, input.value) : [];
   for (const n of liste) vorschlagBox.append(knopf(n, () => { input.value = n; schiessen(); }));
 }
 
@@ -142,6 +153,118 @@ function knopf(text: string, klick: () => void, klasse = '') {
 function herzSVG(voll: boolean) {
   return `<svg viewBox="-12 -11 24 22" aria-hidden="true"><path d="M0 9 C -14 0 -11 -10 -5 -9 C -2 -9 0 -6 0 -5 C 0 -6 2 -9 5 -9 C 11 -10 14 0 0 9 Z" fill="${voll ? '#e5383b' : '#f3eadf'}" fill-opacity="${voll ? 1 : 0.5}" stroke="#2b1b14" stroke-width="2.4"/></svg>`;
 }
+
+// ---------- VAR ----------
+
+const varKarte = $('.var-karte');
+function zeigeVar() {
+  const v = varOffen;
+  if (!v || !v.offen || !dabei) { varKarte.hidden = true; varKarte.innerHTML = ''; return; }
+  varKarte.hidden = false;
+  const vonMir = v.id === ICH;
+  const stand = `${v.stimmen} von ${v.noetig} ${v.noetig === 1 ? 'Stimme' : 'Stimmen'}`;
+  varKarte.innerHTML = `<span class="var-stempel">VAR</span><p>${vonMir ? 'Deine Antwort' : `<b>${esc(name(v.id))}:</b>`} „${esc(v.text)}“ kennt das Spiel nicht. Gilt sie?</p>`;
+  if (vonMir) varKarte.insertAdjacentHTML('beforeend', `<p class="var-stand">Die anderen entscheiden · ${stand}</p>`);
+  else if (varGestimmt === v.nr) varKarte.insertAdjacentHTML('beforeend', `<p class="var-stand">Du hast „Gilt!“ getippt · ${stand}</p>`);
+  else {
+    const zeile = document.createElement('div');
+    zeile.className = 'var-zeile';
+    zeile.append(knopf('Gilt!', () => { varGestimmt = v.nr; sende({ t: 'gilt', nr: v.nr }); zeigeVar(); }, 'gilt'));
+    zeile.insertAdjacentHTML('beforeend', `<span class="var-stand">${stand}</span>`);
+    varKarte.append(zeile);
+  }
+}
+
+// ---------- Bank ----------
+
+const bankBox = $('.bank');
+REAKTIONEN.forEach((r, i) => $('.bank-reaktionen').append(knopf(r, () => sende({ t: 'reaktion', r: i }))));
+
+/** Bin ich raus? Dann statt Eingabe die Bank: tippen, wen es erwischt, und Reaktionen schicken. */
+function setzeBank(sp: SpielerInfo[]) {
+  if (sp.length) spielerJetzt = sp;
+  const ich = sp.find((s) => s.id === ICH);
+  const jetzt = !!ich && ich.herzen <= 0 && laeuft && dabei;
+  if (jetzt !== ichAufBank) {
+    ichAufBank = jetzt;
+    app.classList.toggle('auf-bank', jetzt);
+    bankBox.hidden = !jetzt;
+    if (jetzt) { input.blur(); vorschlagBox.innerHTML = ''; }
+    masse();
+  }
+  if (!jetzt || !ich) return;
+  const t = ich.treffer ?? 0;
+  $('.bank-treffer').textContent = ich.zurueckGenutzt ? 'Comeback genutzt' : `Richtig getippt: ${t} von ${TREFFER_FUER_COMEBACK}`;
+  $('.bank-frage').textContent = ich.zurueckGenutzt ? 'Wen erwischt es? Jetzt nur noch zum Spaß.' : `Wen erwischt es? ${TREFFER_FUER_COMEBACK} Treffer holen dich zurück.`;
+  const box = $('.bank-tipps');
+  box.innerHTML = '';
+  for (const s of sp.filter((x) => x.herzen > 0)) box.append(knopf(s.name, () => sende({ t: 'tipp', auf: s.id }), ich.tipp === s.id ? 'gewaehlt' : ''));
+}
+
+/** Nach dem Knall: wer von der Bank richtig getippt hat. */
+function meldeTreffer(sp: SpielerInfo[]) {
+  const neu: string[] = [];
+  for (const s of sp) {
+    const n = s.treffer ?? 0;
+    if (n > (treffer.get(s.id) ?? 0)) neu.push(s.id === ICH ? `Richtig getippt! ${n} von ${TREFFER_FUER_COMEBACK}` : `${s.name} hat richtig getippt (${n} von ${TREFFER_FUER_COMEBACK})`);
+    treffer.set(s.id, n);
+  }
+  if (neu.length) melde(esc(neu.join(' · ')), false, 3200);
+}
+
+// ---------- Spielbericht ----------
+
+function datumHeute() { return new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }); }
+
+function zeigeBericht(e: Extract<AnHandy, { t: 'ende' }>) {
+  const b = e.bericht;
+  $('.z-rubrik').textContent = `${datumHeute()} – Sport: Zündball nach ${b.runden} ${b.runden === 1 ? 'Runde' : 'Runden'}`;
+  $('.z-schlagzeile').textContent = b.ueberschrift;
+  $('.ende-spruch').textContent = e.spruch;
+  $('.tabelle').innerHTML = b.rangfolge.map(({ id, platz }) => {
+    const s = e.spieler.find((x) => x.id === id)!;
+    return `<li><span><span class="platz">${platz}.</span>${esc(s.id === ICH ? `${meinNameImSpiel()} (du)` : s.name)}</span><span>${Array.from({ length: s.herzenMax }, (_, h) => herzSVG(h < s.herzen)).join('')}</span></li>`;
+  }).join('');
+  const teile: string[] = [];
+  if (b.seltenste) teile.push(`<section><h3>Antwort des Tages</h3><p>„${esc(b.seltenste.antwort)}“ von ${esc(b.seltenste.von)}. Darauf kommt etwa 1 von ${b.seltenste.etwa1von}.</p><p class="klein">${esc(b.seltenste.frage)}</p></section>`);
+  if (b.peinlich) teile.push(`<section><h3>Szene des Spiels</h3><p>${esc(b.peinlich)}</p></section>`);
+  if (b.steil) teile.push(`<section><h3>Steilpass-König</h3><p>${esc(b.steil.name)}, ${b.steil.n}-mal über die Kette.</p></section>`);
+  if (b.var) teile.push(`<section><h3>Videobeweis</h3><p>Der Keller griff ${b.var}-mal ein.</p></section>`);
+  $('.z-spalten').innerHTML = teile.join('');
+  // Bild schon jetzt zeichnen: Teilen muss direkt im Tipp passieren (iPhone)
+  const figuren = figurenAus(e.spieler);
+  berichtBlob = berichtBild({
+    bericht: b, spruch: e.spruch, datum: datumHeute(),
+    spieler: b.rangfolge.map(({ id, platz }) => {
+      const i = e.spieler.findIndex((x) => x.id === id), s = e.spieler[i];
+      return { name: s.name, platz, herzen: s.herzen, herzenMax: s.herzenMax, aussehen: figuren[i].aussehen, sieger: e.sieger.includes(s.id) };
+    }),
+  });
+  berichtBlob.catch(() => undefined);
+  $('.teilen-hinweis').hidden = true;
+}
+
+$('.bericht-teilen').addEventListener('click', async () => {
+  const hinweis = $('.teilen-hinweis');
+  const e = letztesEnde;
+  if (!e || !berichtBlob) return;
+  try {
+    const blob = await berichtBlob;
+    const datei = new File([blob], 'zuendball-spielbericht.png', { type: 'image/png' });
+    const text = `${e.bericht.ueberschrift} – Spielbericht aus Zündball`;
+    if (navigator.canShare?.({ files: [datei] })) { await navigator.share({ files: [datei], text }); return; }
+    // Kein Teilen mit Bild (z. B. am Rechner): Bild speichern und Text für WhatsApp vorbereiten
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = datei.name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+    hinweis.innerHTML = `Bild gespeichert. <a href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">In WhatsApp öffnen</a> und das Bild anhängen.`;
+    hinweis.hidden = false;
+  } catch (err) {
+    if ((err as Error).name === 'AbortError') return;
+    hinweis.textContent = 'Teilen hat nicht geklappt. Mach ein Bildschirmfoto vom Bericht.';
+    hinweis.hidden = false;
+  }
+});
 
 // ---------- Eingabe ----------
 
@@ -223,7 +346,7 @@ async function ereignis(e: AnHandy) {
       tickNaechster = 0;
       art = e.frage.art;
       $('.runde').textContent = `Runde ${e.runde}/${e.von}`;
-      $('.stufe').textContent = STUFE[e.frage.stufe];
+      $('.stufe').textContent = e.frage.art === 'frei' ? 'Eigene Frage' : STUFE[e.frage.stufe];
       $('.frage-text').textContent = e.frage.text;
       $('.genannt').innerHTML = '';
       if (e.nachholen) {
@@ -240,6 +363,9 @@ async function ereignis(e: AnHandy) {
       setzeIchDran(e.dran === ICH);
       masse();
       for (const x of e.spieler) szene.setzeStatus(x.id, x.weg, x.herzen <= 0);
+      varOffen = null; zeigeVar();
+      setzeBank(e.spieler);
+      if (!treffer.size) for (const x of e.spieler) treffer.set(x.id, x.treffer ?? 0);
       if (e.nachholen) melde('Wieder drin.');
       else melde(e.dran === ICH ? 'Du hast Anstoß.' : `${esc(name(e.dran))} hat Anstoß.`);
       if (e.dran === ICH) TON.dran();
@@ -252,7 +378,7 @@ async function ereignis(e: AnHandy) {
     case 'pass': {
       const s = seltenheit(e.etwa1von);
       const blasenArt: BlasenArt = s === 'extrem' ? 'extrem' : s === 'selten' ? 'selten' : 'richtig';
-      szene.blase(e.von, e.name, blasenArt, `etwa 1 von ${e.etwa1von}`, 2200);
+      szene.blase(e.von, e.name, e.var ? 'richtig' : blasenArt, e.var ? 'per VAR' : `etwa 1 von ${e.etwa1von}`, 2200);
       const chip = document.createElement('span');
       chip.textContent = e.name; chip.className = 'neu';
       $('.genannt').querySelectorAll('.neu').forEach((x) => x.classList.remove('neu'));
@@ -289,7 +415,25 @@ async function ereignis(e: AnHandy) {
     case 'leute':
       setzeSpieler(e.spieler);
       for (const x of e.spieler) szene.setzeStatus(x.id, x.weg, x.herzen <= 0 && x.weg);
+      setzeBank(e.spieler);
       break;
+    case 'var':
+      if (e.offen && varOffen?.nr !== e.nr) TON.pfiff();
+      varOffen = e.offen ? e : varOffen?.nr === e.nr ? null : varOffen;
+      zeigeVar();
+      break;
+    case 'reaktion':
+      szene.blase(e.id, REAKTIONEN[e.r] ?? '', 'info', undefined, 1800);
+      break;
+    case 'zurueck': {
+      setzeSpieler(e.spieler);
+      szene.zurueck(e.id);
+      TON.jubel();
+      melde(esc(e.spruch), false, 3200);
+      setzeBank(e.spieler);
+      if (e.id === ICH) $('.weiter-tippen').hidden = false; // Tastatur kommt erst mit einem Tipp zurück (iPhone)
+      break;
+    }
     case 'fehler': {
       const grund = { doppelt: 'war schon', passtnicht: 'passt nicht', unbekannt: 'kenn ich nicht', meinstdu: 'meinst du …?', mehrdeutig: 'welcher?', leer: '' }[e.grund];
       if (e.id === ICH) {
@@ -338,6 +482,8 @@ async function ereignis(e: AnHandy) {
       }, 1900);
       await szene.knall(e.verlierer, e.raus, v.herzen);
       setzeSpieler(e.spieler);
+      setzeBank(e.spieler);
+      meldeTreffer(e.spieler);
       break;
     }
     case 'leer': {
@@ -363,11 +509,16 @@ async function ereignis(e: AnHandy) {
       TON.zischen(0); TON.ende();
       $('.knall-text').classList.remove('an');
       $('.noch-moeglich').classList.remove('an');
-      const liste = [...e.spieler].sort((a, b) => b.herzen - a.herzen);
-      $('.ende-spruch').textContent = e.spruch;
-      $('.tabelle').innerHTML = liste.map((s) => `<li><span>${esc(s.id === ICH ? `${meinNameImSpiel()} (du)` : s.name)}</span><span>${Array.from({ length: s.herzenMax }, (_, i) => herzSVG(i < s.herzen)).join('')}</span></li>`).join('');
+      varOffen = null; zeigeVar();
+      setzeBank(e.spieler);
+      setzeIchDran(false);
+      letztesEnde = e;
+      zeigeBericht(e);
+      app.classList.add('abpfiff');
+      szene.siegerAufTisch(e.sieger);
       $('.ende').hidden = false;
-      $('.nochmal').textContent = verb?.online ? 'Zurück in die Kabine' : 'Nochmal';
+      $('.ende').scrollTop = 0;
+      $('.nochmal').textContent = !verb?.online ? 'Nochmal' : kab?.chef === ICH ? 'Nochmal mit allen' : 'Zurück in die Kabine';
       if (dabei) Menue.passPunkte(PASS_PUNKTE.spielEnde);
       input.blur();
       break;
@@ -401,6 +552,8 @@ function empfange(e: AnHandy) {
       namen = new Map(e.spieler.map((x) => [x.id, x.name]));
       laeuft = true;
       $('.ende').hidden = true; $('.kabine').hidden = true; $('.start').hidden = true;
+      app.classList.remove('abpfiff', 'auf-bank'); ichAufBank = false; bankBox.hidden = true;
+      varOffen = null; varGestimmt = -1; treffer = new Map(); zeigeVar();
       $('.frage-text').textContent = 'Anpfiff!';
       $('.runde').textContent = 'Gleich geht’s los';
       $('.genannt').innerHTML = '';
@@ -441,6 +594,7 @@ function zeigeKabine() {
   kb.hidden = chef || k.phase !== 'kabine' || !!ich?.zuschauer;
   kb.textContent = bereit ? 'Du bist bereit' : 'Bereit';
   kb.classList.toggle('ist-bereit', bereit);
+  zeigeEigeneWahl(k, chef);
   $<HTMLButtonElement>('.anpfiff').disabled = mit < 2;
   $<HTMLButtonElement>('.bot-dazu').disabled = k.leute.length >= 10;
   const chefName = k.leute.find((l) => l.id === k.chef)?.name ?? '';
@@ -454,6 +608,26 @@ function zeigeKabine() {
   $('.kabine').hidden = !zeigen;
   if (zeigen) $('.start').hidden = true;
 }
+
+/** Eigene Fragen in der Kabine: der Chef schaltet seine dazu, alle sehen, ob welche mitspielen */
+function zeigeEigeneWahl(k: Extract<AnHandy, { t: 'kabine' }>, chef: boolean) {
+  const box = $('.k-eigene');
+  const meine = chef && k.phase === 'kabine' ? ladeEigene() : [];
+  const modus = k.eigene?.modus ?? 'aus';
+  if (meine.length) {
+    const wahl = (m: string, text: string) => `<button type="button" data-modus="${m}" class="${modus === m ? 'an' : ''}" aria-pressed="${modus === m}">${text}</button>`;
+    box.innerHTML = `<span class="ke-titel">Eure ${meine.length === 1 ? 'Frage' : `${meine.length} Fragen`}</span><div class="ke-wahl">${wahl('aus', 'Aus')}${wahl('mix', 'Gemischt')}${wahl('nur', 'Nur eigene')}</div>`;
+  } else if (k.eigene) {
+    box.innerHTML = `<span class="ke-titel">${k.eigene.modus === 'nur' ? 'Nur eigene Fragen' : 'Mit eigenen Fragen'}</span><span class="ke-info">${k.eigene.anzahl} von ${esc(k.eigene.von)}</span>`;
+  } else box.innerHTML = '';
+  box.hidden = !box.innerHTML;
+}
+$('.k-eigene').addEventListener('click', (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-modus]');
+  if (!b) return;
+  const modus = b.dataset.modus as EigeneModus;
+  sende({ t: 'eigene', fragen: modus === 'aus' ? [] : zumSchicken(ladeEigene()), modus });
+});
 
 $('.k-leute').addEventListener('click', (e) => {
   const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-bot]');
@@ -544,7 +718,9 @@ async function aufmachen() {
   catch (err) { zeigeStart((err as Error).message || 'Server nicht erreichbar.'); }
 }
 
-function ueben() {
+let uebenMit: EigeneFrage[] | undefined;
+function ueben(eigene?: EigeneFrage[]) {
+  uebenMit = eigene?.length ? zumSchicken(eigene) : undefined;
   nimmName();
   verb?.schliessen();
   ICH = ''; kab = null; dabei = false; spielNr = -1; imRaum = false;
@@ -552,7 +728,7 @@ function ueben() {
   Menue.verstecke();
   szene?.scene.resume();
   bereit = true;
-  verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen());
+  verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen(), uebenMit);
 }
 
 $('.kabine-rein').addEventListener('click', () => { nimmName(); betrete(einladung); });
@@ -568,13 +744,15 @@ $('.nochmal').addEventListener('click', () => {
   bereit = true;
   input.focus({ preventScroll: true });
   $('.ende').hidden = true;
+  app.classList.remove('abpfiff');
   if (verb?.online) {
-    if (kab?.phase === 'ende') sende({ t: 'kabine' });
+    if (kab?.chef === ICH) sende({ t: 'nochmal' }); // Chef: alle zurück und gleich wieder Anpfiff
+    else if (kab?.phase === 'ende') sende({ t: 'kabine' });
     else zeigeKabine();
   } else {
     verb?.schliessen();
     ICH = ''; dabei = false; spielNr = -1;
-    verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen());
+    verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen(), uebenMit);
   }
 });
 

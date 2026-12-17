@@ -62,18 +62,20 @@ const start = Date.now();
 while (Date.now() < bis) {
   let fertig = 0;
   for (const s of alle) {
-    const st = await s.p.evaluate(() => ({ dran: window.zb?.dran, ich: window.zb?.ich, laeuft: window.zb?.laeuft, ende: !document.querySelector('.ende').hidden, start: !document.querySelector('.start').hidden }));
+    const st = await s.p.evaluate(() => ({ dran: window.zb?.dran, ich: window.zb?.ich, laeuft: window.zb?.laeuft, ende: !document.querySelector('.ende').hidden, start: !document.querySelector('.start').hidden, bank: document.querySelector('#app').classList.contains('auf-bank') }));
     if (st.ende) { fertig++; continue; }
     if (st.start && s === B && neugeladen) {
       await foto(B.p, 'B-nach-neuladen');
       await B.p.click('.kabine-rein');
       continue;
     }
-    if (st.laeuft && st.dran && st.dran === st.ich) {
+    // Wer beim Knall rausfliegt, hält den Ball noch bis zur nächsten Runde, sitzt aber schon auf der Bank
+    if (st.laeuft && !st.bank && st.dran && st.dran === st.ich) {
       if (fotos[s.name] < 3) { await foto(s.p, `${s.name}-dran`); fotos[s.name]++; }
+      if (!(await s.p.isVisible('#antwort'))) continue; // Knall kam zwischen Abfrage und Tippen
       const text = RATEN[s.i++ % RATEN.length];
-      await s.p.fill('#antwort', text);
-      await s.p.press('#antwort', 'Enter');
+      await s.p.fill('#antwort', text, { timeout: 3000 }).catch(() => {});
+      await s.p.press('#antwort', 'Enter', { timeout: 3000 }).catch(() => {});
       await s.p.waitForTimeout(350);
     }
   }

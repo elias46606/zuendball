@@ -18,11 +18,18 @@
       <div class="frage-kopf"><span class="runde">Übungsrunde</span><span class="rechts"><span class="stufe">Stammtisch</span><button class="ton" type="button">Ton an</button></span></div>
       <p class="frage-text">Gleich geht’s los.</p>
       <div class="genannt"></div>
+      <div class="var-karte" hidden aria-live="polite"></div>
     </section>
     <section class="dock">
       <div class="meldung" aria-live="polite"></div>
       <div class="dran-tab">Du bist dran</div>
       <div class="lunte" aria-hidden="true"><div class="seil"></div><div class="asche"></div><span class="glut"></span></div>
+      <div class="bank" hidden>
+        <div class="bank-kopf"><b>Auf der Bank</b><span class="bank-treffer"></span></div>
+        <p class="bank-frage">Wen erwischt es?</p>
+        <div class="bank-tipps"></div>
+        <div class="bank-reaktionen" aria-label="Reaktion schicken"></div>
+      </div>
       <div class="vorschlaege"></div>
       <form class="eingabe" autocomplete="off">
         <input id="antwort" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="words" enterkeyhint="send" aria-label="Deine Antwort" placeholder="Antwort tippen …">
@@ -56,6 +63,7 @@
       <button class="neben teilen" type="button">Link schicken</button>
       <p class="k-hinweis">Die anderen öffnen den Link oder tippen den Code ein.</p>
       <ul class="k-leute"></ul>
+      <div class="k-eigene" hidden></div>
       <div class="k-chef"><button class="neben bot-dazu" type="button">Bot dazu</button><button class="haupt anpfiff" type="button">Anpfiff</button></div>
       <button class="haupt k-bereit" type="button" hidden>Bereit</button>
       <p class="k-warten"></p>
@@ -63,11 +71,19 @@
     </div>
   </section>
   <section class="ende" hidden>
-    <div class="tafel">
-      <h2>Abpfiff</h2>
+    <div class="ende-platz" aria-hidden="true"></div>
+    <article class="zeitung" aria-label="Spielbericht">
+      <header class="z-kopf"><span class="z-titel">Kreisbote</span></header>
+      <p class="z-rubrik"></p>
+      <h2 class="z-schlagzeile"></h2>
       <p class="ende-spruch"></p>
       <ul class="tabelle"></ul>
-      <button class="nochmal" type="button">Nochmal</button>
+      <div class="z-spalten"></div>
+    </article>
+    <div class="tafel ende-tafel">
+      <button class="haupt nochmal" type="button">Nochmal</button>
+      <button class="neben bericht-teilen" type="button">Bericht teilen</button>
+      <p class="teilen-hinweis" hidden></p>
       <button class="leise menue-zurueck" type="button">Zum Hauptmenü</button>
     </div>
   </section>

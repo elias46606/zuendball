@@ -64,6 +64,11 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `node tools/pruef/spiel.mjs <chromium|webkit> <höhe> <sekunden> <ordner>` – spielt automatisch und macht Bilder (Dev-Server muss laufen; `NUR_KNALL=1`, `URL=` für andere Adresse)
 - `python3 -I tools/daten/baue_fragen.py` / `baue_namen.py` – Fragen und Namensdatenbank neu aus Wikipedia/Wikidata bauen. Fragen stehen in `tools/daten/katalog.py` (je Frage eine de- und eine en-Quelle). `NUR=id1,id2` baut nur diese und behält den Rest, `RAUS=1` zeigt aussortierte Einträge, `FRISCH=1` umgeht den Zwischenspeicher `tools/daten/.cache/`. Danach immer `baue_namen.py`.
 - `python3 -I tools/daten/erkunde.py 'de.wikipedia.org|Seite'` – zeigt die Tabellen einer Seite (`BSP=1` Beispielzeile, `ROH=1` auch Tabellen ohne wikitable-Klasse)
+- `node tools/pruef/bank.mjs <ordner> [chromium|webkit]` – Übung mit 1 Herz (`/?herzen=1&runden=N`), sitzt auf der Bank, tippt, schickt Reaktion, spielt bis zum Abpfiff, lädt das Spielbericht-Bild herunter (`RUNDEN=`, `HOEHE=`; Dev-Server)
+- `node tools/pruef/var.mjs <ordner>` – zwei echte Leute (Chromium 844, WebKit 400): eigene Fragen in der Kabine an/aus, jeder nennt einmal eine unbekannte Antwort, der andere tippt „Gilt!“, prüft `/api/var` (`npm run server`)
+- `node tools/pruef/eigene.mjs <ordner> [chromium|webkit]` – Menü „Eigene Fragen“: anlegen, ändern, damit üben (`HOEHE=400`; Dev-Server)
+- Dev-Adresse: `/?frage=ID` eine Frage, `/?runden=N` kurze Übung, `/?herzen=N` eigene Herzen in der Übung
+- `curl https://…/api/var` – alle per VAR anerkannten Antworten (Frage, Text, wie oft, zuletzt), zum späteren Aufnehmen in die Listen
 - `node tools/pruef/frage.mjs <ordner> [chromium|webkit] id1,id2` – spielt einzelne Fragen in der Übung an (Dev: `/?frage=ID`), Bilder bei 844 und 400, meldet, wenn etwas aus dem Bild ragt
 
 ## Aufbau
@@ -77,8 +82,10 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
 - `src/art/ball.ts` – Lederball mit Lunte, Nervosität 0–3
 - `src/scene/Platz.ts` – Phaser-Szene: Hintergrund, Figurenkreis, Ball
-- `src/menue/menue.ts` – Hauptmenü (Start, Spind, Spielerpass, Album, Tütchen, Tagesaufgabe); `src/menue/zeichnungen.ts` gezeichnete Symbole; `src/styles/menue.css`
+- `src/menue/menue.ts` – Hauptmenü (Start, Spind, Spielerpass, Album, Tütchen, Tagesaufgabe, Eigene Fragen); `src/menue/zeichnungen.ts` gezeichnete Symbole; `src/styles/menue.css`
 - `src/profil/` – `profil.ts` (Profil in localStorage `zb-profil`: Figur, Teams, Punkte, Freigeschaltetes, Karten, Tütchen, Tagesergebnisse), `katalog.ts` (Farben, Teile, Pass-Stufen und Belohnungen, 40 erfundene Karten, Vereine/Länder mit Farben), `tag.ts` (Tagesaufgabe: Fragen des Tages, Punkte)
+- `shared/eigene.ts` – eigene Fragen prüfen/säubern (`pruefeEigene`), in Spielfragen (Art `frei`) umbauen; `src/profil/eigene.ts` speichert sie im Gerät (`zb-eigene`)
+- `src/spiel/bericht.ts` – Spielbericht als Lokalzeitungs-Bild („Kreisbote“, Canvas → PNG); `src/art/tisch.ts` – Bierzelttisch, auf dem der Sieger jubelt
 - `shared/aussehen.ts` – erlaubte Figurenteile, `pruefeAussehen` (Server säubert die Figur aus `hallo`), `istSignalNah` (kein Leibchen-Gelb in Trikots)
 - `src/styles/` – HTML-Oberfläche je Look; `src/ui/tastatur.ts` nur Attrappe für Standbilder
 - `src/assets/kabine.jpg` – Spind-Hintergrund (eingebettet, weil der Worker nur die Einzeldatei ausliefert); `public/bg/` – Hintergründe (Higgsfield, nano_banana_3); Originale lokal in `art-quellen/` (nicht im Repo)
@@ -130,3 +137,9 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Auftraggeber fragt nach App-Store-Version, Werbung (Geld pro Einblendung) und TikTok-Werbung. Erklärt: Capacitor-Hülle, Kosten, Werbenetz, Recht (Einwilligung, Impressum, Gewerbe). Noch nicht beschlossen; der Auftrag verbietet bisher Werbung und App-Store-Version.
 - 2026-12-17: 57 Fragen online auf Wunsch des Auftraggebers („Fragen online stellen“), Stand Zweig `etappe-4`, Worker-Version 14739d46.
 - 2026-12-17: Spind-Reparatur allein online auf Wunsch des Auftraggebers („Reparatur online stellen“, iPad zeigte leere Kacheln): Commit 98f2d63, Worker-Version 1edf06fe. Bank/VAR/Bericht noch nicht online. Menü auf Tablets eine Spalte bis 600 px; Kachelbilder feste Größe.
+- 2026-12-17: VAR: Nur eine unbekannte Antwort (nicht „passt nicht“) eines Menschen startet ihn. Abstimmen dürfen die anderen verbundenen Menschen, auch von der Bank; bis 4 Spieler 1 Stimme, sonst 2 (höchstens so viele, wie abstimmen können; ohne Abstimmer kein VAR). Der VAR endet, sobald der Ball weitergeht, beim Knall oder Abpfiff. Anerkannte Antworten zu Fußballfragen sammelt ein eigenes Durable Object (`__var__`, höchstens 3000), lesbar unter `/api/var`.
+- 2026-12-17: Bank: Wer raus ist, sitzt sichtbar am Rand, tippt vor der Runde, wen es erwischt (gilt bis 6 s nach Rundenbeginn, sonst für die nächste), und schickt Reaktionen (9 feste Rufe, höchstens alle 1,5 s). 3 richtige Tipps bringen ihn einmal pro Spiel mit 1 Herz zurück. Bots auf der Bank tippen auch.
+- 2026-12-17: Ende: Sieger jubeln auf dem Bierzelttisch vor dem Vereinsheim, darunter der „Kreisbote“ mit Überschrift, Tabelle, Antwort des Tages (seltenste), Szene des Spiels (peinlichster Moment), Steilpass-König, Videobeweis. „Bericht teilen“ schickt das Bild übers Teilen-Menü (sonst Download + WhatsApp-Link). Die Spiel-Adresse steht nicht im Bild. „Nochmal“ des Chefs holt alle zurück und pfeift sofort wieder an.
+- 2026-12-17: Eigene Fragen: im Gerät (bis 40 Fragen, je bis 150 Antworten, Schreibweisen mit „/“). Der Chef schaltet sie in der Kabine dazu: Aus / Gemischt (zwischen die Fußballfragen gestreut) / Nur eigene (dann so viele Runden wie Fragen). Keine Vorschläge beim Tippen (würden Antworten verraten). Der Server nimmt Nachrichten mit eigenen Fragen bis 120 000 Zeichen an, alle anderen bis 2000.
+- 2026-12-17: Prüfmaß Spieldauer laut Auftrag: 1000 simulierte Spiele, Median bei 5 Spielern 6–12 min (zuletzt 6,6).
+

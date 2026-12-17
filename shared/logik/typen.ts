@@ -1,4 +1,5 @@
-export type Art = 'person' | 'verein' | 'land' | 'stadion';
+/** frei = eigene Frage ohne Namensdatenbank (auch ohne Fußball). */
+export type Art = 'person' | 'verein' | 'land' | 'stadion' | 'frei';
 export type Stufe = 'stammtisch' | 'kenner' | 'nerd';
 
 export interface Antwort {
@@ -22,4 +23,4 @@ export interface Frage {
   antworten: Antwort[];
 }
 
-export type Namen = Record<Art, string[]>;
+export type Namen = Partial<Record<Art, string[]>>;

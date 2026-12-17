@@ -3,7 +3,7 @@
 // Alles andere ist die Seite (statische Dateien aus dist/).
 import { pruefeAussehen } from '../shared/aussehen';
 import { DurableObject } from 'cloudflare:workers';
-import { Raum, type Raus, type RaumStand } from '../shared/raum';
+import { Raum, type Raus, type RaumStand, type VarFund } from '../shared/raum';
 import { FRAGEN, NAMEN } from '../shared/daten';
 import { CODE_ZEICHEN, istCode, type VomHandy } from '../shared/protokoll';
 // Die ganze Seite als eine Datei (Bilder, Schriften, Skript eingebettet)
@@ -47,6 +47,8 @@ export default {
       if (req.headers.get('Upgrade')?.toLowerCase() !== 'websocket') return json({ fehler: 'WebSocket erwartet' }, 426);
       return env.RAUM.get(env.RAUM.idFromName(code)).fetch(req);
     }
+    // Per VAR anerkannte Antworten aus allen Räumen (keine Namen von Spielern), zum Nachtragen in die Listen
+    if (url.pathname === '/api/var') return json(await env.RAUM.get(env.RAUM.idFromName(SAMMLUNG)).varListe());
     if (url.pathname.startsWith('/api/')) return json({ fehler: 'unbekannt' }, 404);
     // Jede andere Adresse (/, /r/CODE) ist die Seite
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Nur GET', { status: 405 });
@@ -58,6 +60,11 @@ export default {
 } satisfies ExportedHandler<Env>;
 
 interface Anhang { id?: string }
+/** Name des Durable Objects, das die VAR-Funde sammelt (kein gültiger Raumcode). */
+/** Größte Nachricht mit eigenen Fragen (Zeichen) */
+const EIGENE_ZEICHEN = 120_000;
+const SAMMLUNG = '__var__';
+const VAR_MAX = 3000;
 
 /** Ein Raum. Schläft, wenn nichts los ist (WebSocket-Hibernation); die Lunte läuft über den Alarm. */
 export class RaumDO extends DurableObject<Env> {
@@ -82,6 +89,25 @@ export class RaumDO extends DurableObject<Env> {
     return true;
   }
 
+  /** Nur im Sammel-Objekt: VAR-Funde anhängen. */
+  async merkeVar(neu: VarFund[]) {
+    const alt = (await this.ctx.storage.get<VarFund[]>('var')) ?? [];
+    await this.ctx.storage.put('var', [...alt, ...neu.slice(0, 50)].slice(-VAR_MAX));
+  }
+
+  /** Nur im Sammel-Objekt: alle Funde, zusammengefasst je Frage und Text. */
+  async varListe() {
+    const alle = (await this.ctx.storage.get<VarFund[]>('var')) ?? [];
+    const je = new Map<string, { frage: string; fragetext: string; text: string; anzahl: number; zuletzt: string }>();
+    for (const f of alle) {
+      const k = f.frage + '|' + f.text.toLowerCase();
+      const x = je.get(k) ?? { frage: f.frage, fragetext: f.fragetext, text: f.text, anzahl: 0, zuletzt: '' };
+      x.anzahl++; x.zuletzt = new Date(f.um).toISOString().slice(0, 10);
+      je.set(k, x);
+    }
+    return [...je.values()].sort((a, b) => a.frage.localeCompare(b.frage) || b.anzahl - a.anzahl);
+  }
+
   async fetch(_req: Request): Promise<Response> {
     const { 0: client, 1: server } = new WebSocketPair();
     this.ctx.acceptWebSocket(server);
@@ -94,7 +120,8 @@ export class RaumDO extends DurableObject<Env> {
   }
 
   async webSocketMessage(ws: WebSocket, roh: string | ArrayBuffer) {
-    if (!this.raum || typeof roh !== 'string' || roh.length > 2000) return;
+    // Eigene Fragen des Chefs dürfen größer sein, alles andere ist kurz
+    if (!this.raum || typeof roh !== 'string' || roh.length > (roh.startsWith('{"t":"eigene"') ? EIGENE_ZEICHEN : 2000)) return;
     let m: VomHandy;
     try { m = JSON.parse(roh); } catch { return; }
     if (!m || typeof m !== 'object' || typeof m.t !== 'string') return;
@@ -126,8 +153,13 @@ export class RaumDO extends DurableObject<Env> {
       raus = this.raum.nachricht(anhang.id, m, jetzt);
     }
     this.verteile(raus);
+    // Erst abholen, dann speichern: sonst stünden die Funde nach einem Neustart doppelt an
+    const funde = this.raum.nimmVarFunde();
     // Mittippen ändert nichts am Spiel – nicht bei jedem Buchstaben speichern
     if (m.t !== 'tippe' || raus.some((x) => x.e.t !== 'tippt')) await this.sichern();
+    if (funde.length) {
+      try { await this.env.RAUM.get(this.env.RAUM.idFromName(SAMMLUNG)).merkeVar(funde); } catch { /* Sammlung gerade nicht erreichbar: verschmerzbar */ }
+    }
   }
 
   async webSocketClose(ws: WebSocket, code: number, grund: string) {

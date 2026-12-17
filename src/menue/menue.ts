@@ -18,14 +18,18 @@ import { baueIndex, baueVorschlagIndex, pruefe, vorschlaege, type Index, type Vo
 import type { Art, Frage } from '../../shared/logik/typen';
 import { wuerfeln } from '../art/figure';
 import * as Z from './zeichnungen';
+import { ladeEigene, speichereEigene } from '../profil/eigene';
+import { pruefeEigene, zerlegeAntworten } from '../../shared/eigene';
+import { EIGENE_MAX, type EigeneFrage } from '../../shared/protokoll';
 import kabineBild from '../assets/kabine.jpg';
 
-export type Seite = 'start' | 'spind' | 'pass' | 'album' | 'tuete' | 'tag';
+export type Seite = 'start' | 'spind' | 'pass' | 'album' | 'tuete' | 'tag' | 'eigene';
 export interface Aktionen {
   /** Raum aufmachen (im Tipp aufrufen: setzt den Fokus fürs Eingabefeld) */
   freunde(): void;
   code(c: string): void;
-  ueben(): void;
+  /** Übung gegen Bots, auf Wunsch nur mit eigenen Fragen */
+  ueben(eigene?: EigeneFrage[]): void;
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -88,7 +92,8 @@ export function zeige(s: Seite, merken = true) {
   wurzel.hidden = false;
   wurzel.className = `menue-wurzel look-a menue s-${s === 'tuete' ? 'tuete' : s}`;
   wurzel.style.setProperty('--bild', s === 'spind' || s === 'tuete' || s === 'album' ? `url(${kabineBild})` : `url(${platzUrl})`);
-  ({ start, spind, pass, album, tuete: album, tag })[s]();
+  if (s !== 'eigene') eigeneOffen = null;
+  ({ start, spind, pass, album, tuete: album, tag, eigene })[s]();
   if (meldungen.length) zeigeMeldung(meldungen.splice(0).join(' · '));
 }
 export function verstecke() { beendeTag(); wurzel.hidden = true; }
@@ -162,8 +167,9 @@ function start() {
     <button type="button" class="knopf haupt" data-freunde>Mit Freunden spielen</button>
     <form class="code-zeile"><input data-code maxlength="4" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" enterkeyhint="go" placeholder="Code" aria-label="Raumcode"><button type="button" class="knopf neben" data-rein>Rein</button></form>
     <p class="start-fehler menue-fehler" role="alert"></p>
-    <button type="button" class="leise-link" data-ueben>Allein gegen Bots üben</button>` : `
+    <div class="leise-zeile"><button type="button" class="leise-link" data-ueben>Allein gegen Bots üben</button><button type="button" class="leise-link" data-geh="eigene">Eigene Fragen</button></div>` : `
     <button type="button" class="knopf haupt" data-ueben>Gegen Bots üben</button>
+    <button type="button" class="leise-link" data-geh="eigene">Eigene Fragen</button>
     <p class="offline-hinweis">Mit Freunden spielen geht über die Adresse des Spiels, nicht in dieser Datei.</p>`}
   </section>
   ${nav('spielen')}`;
@@ -483,7 +489,7 @@ interface TagLauf {
 }
 let lauf: TagLauf | null = null;
 const vIndex = new Map<Art, VorschlagIndex>();
-const vix = (a: Art) => { if (!vIndex.has(a)) vIndex.set(a, baueVorschlagIndex(NAMEN[a])); return vIndex.get(a)!; };
+const vix = (a: Art) => { if (!vIndex.has(a)) vIndex.set(a, baueVorschlagIndex(NAMEN[a] ?? [])); return vIndex.get(a)!; };
 
 function beendeTag() { if (lauf) { clearInterval(lauf.timer); lauf = null; } }
 
@@ -667,6 +673,91 @@ async function teileTag(datum: string) {
   setTimeout(() => { b.textContent = 'Ergebnis schicken'; }, 2400);
 }
 
+// ---------- Eigene Fragen ----------
+
+/** null = Liste, -1 = neue Frage, sonst Nummer der Frage, die gerade geändert wird */
+let eigeneOffen: number | null = null;
+let loeschenGefragt = false;
+
+function eigene() {
+  const liste = ladeEigene();
+  if (eigeneOffen !== null) return eigeneForm(liste);
+  wurzel.innerHTML = `
+  ${kopf('Eigene Fragen')}
+  <section class="bogen eigene-bogen">
+    <div class="bogen-kopf"><span>Fragenzettel</span><span>${liste.length ? `${liste.length} ${liste.length === 1 ? 'Frage' : 'Fragen'}` : 'leer'}</span></div>
+    ${liste.length
+      ? `<ol class="eigene-liste">${liste.map((f, i) => `<li><button type="button" data-eigene-auf="${i}"><b>${esc(f.text)}</b><span>${f.antworten.length} Antworten · ändern</span></button></li>`).join('')}</ol>`
+      : `<p class="eigene-leer">Fragen für eure Runde, gern auch ohne Fußball. Zum Beispiel „Lehrer an unserer Schule“ oder „Wer war schon mal mit auf Tour?“.</p>`}
+  </section>
+  <section class="eigene-knoepfe">
+    ${liste.length < EIGENE_MAX.fragen ? `<button type="button" class="knopf ${liste.length ? 'neben' : 'haupt'}" data-eigene-neu>Neue Frage</button>` : ''}
+    ${liste.length ? '<button type="button" class="knopf haupt" data-eigene-ueben>Damit gegen Bots üben</button>' : ''}
+    <p class="eigene-hinweis">Spielt ihr zusammen, schaltet der Chef sie in der Kabine dazu.</p>
+  </section>`;
+}
+
+function eigeneForm(liste: EigeneFrage[]) {
+  const alt = eigeneOffen !== null && eigeneOffen >= 0 ? liste[eigeneOffen] : undefined;
+  loeschenGefragt = false;
+  wurzel.innerHTML = `
+  ${kopf(alt ? 'Frage ändern' : 'Neue Frage')}
+  <form class="bogen eigene-form" data-eigene-form>
+    <label class="e-label" for="e-text">Frage</label>
+    <input id="e-text" data-e-text maxlength="${EIGENE_MAX.text}" autocomplete="off" enterkeyhint="next" placeholder="z. B. Lehrer an unserer Schule" value="${esc(alt?.text ?? '')}">
+    <label class="e-label" for="e-antw">Antworten <span>eine pro Zeile, andere Schreibweisen mit /</span></label>
+    <textarea id="e-antw" data-e-antw autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Herr Schmitt&#10;Frau Özdemir / Özdemir&#10;Herr Wagner">${esc(alt ? alt.antworten.map((a) => a.join(' / ')).join('\n') : '')}</textarea>
+    <div class="e-fuss">
+      <p class="e-stand" data-e-stand aria-live="polite"></p>
+      ${alt ? '<button type="button" class="knopf klein e-loeschen" data-eigene-loeschen>Löschen</button>' : ''}
+      <button type="submit" class="knopf haupt e-speichern">Speichern</button>
+    </div>
+  </form>`;
+  wurzel.querySelector('[data-eigene-form]')!.addEventListener('submit', (e) => { e.preventDefault(); eigeneSpeichern(); });
+  eigeneStand();
+  if (!alt) wurzel.querySelector<HTMLInputElement>('[data-e-text]')!.focus({ preventScroll: true });
+}
+
+function eigeneEntwurf() {
+  const text = wurzel.querySelector<HTMLInputElement>('[data-e-text]')?.value ?? '';
+  const antworten = zerlegeAntworten(wurzel.querySelector<HTMLTextAreaElement>('[data-e-antw]')?.value ?? '');
+  return { text, antworten };
+}
+
+function eigeneStand(fehler = false) {
+  const st = wurzel.querySelector<HTMLElement>('[data-e-stand]');
+  if (!st) return;
+  const { text, antworten } = eigeneEntwurf();
+  const n = antworten.length;
+  const zuKurz = text.trim().length < 5;
+  st.classList.toggle('fehler', fehler);
+  st.textContent = n < 3 ? `${n} ${n === 1 ? 'Antwort' : 'Antworten'}, mindestens 3`
+    : zuKurz && fehler ? 'Die Frage braucht noch ein paar Wörter.'
+    : `${Math.min(n, EIGENE_MAX.antworten)} Antworten${n > EIGENE_MAX.antworten ? ` (mehr als ${EIGENE_MAX.antworten} gehen nicht)` : ''}`;
+}
+
+function eigeneSpeichern() {
+  const f = pruefeEigene(eigeneEntwurf());
+  if (!f) { eigeneStand(true); return; }
+  const liste = ladeEigene();
+  if (eigeneOffen !== null && eigeneOffen >= 0 && eigeneOffen < liste.length) liste[eigeneOffen] = f; else liste.push(f);
+  speichereEigene(liste);
+  eigeneOffen = null;
+  (document.activeElement as HTMLElement | null)?.blur();
+  eigene();
+  zeigeMeldung('Gespeichert');
+}
+
+function eigeneLoeschen(b: HTMLElement) {
+  if (!loeschenGefragt) { loeschenGefragt = true; b.textContent = 'Wirklich?'; return; }
+  const liste = ladeEigene();
+  if (eigeneOffen !== null && eigeneOffen >= 0) liste.splice(eigeneOffen, 1);
+  speichereEigene(liste);
+  eigeneOffen = null;
+  eigene();
+  zeigeMeldung('Gelöscht');
+}
+
 // ---------- Eingaben ----------
 
 function klick(e: Event) {
@@ -675,7 +766,11 @@ function klick(e: Event) {
   if (!el || !wurzel.contains(el)) return;
   const d = el.dataset;
   if (d.geh) { entsperren(); beendeTag(); offenesTuetchen = null; if (d.geh === 'start') { if (history.state?.menue) history.back(); else zeige('start', false); } else zeige(d.geh as Seite); return; }
-  if ('zurueck' in d) { beendeTag(); offenesTuetchen = null; zurueck(); return; }
+  if ('zurueck' in d) { beendeTag(); offenesTuetchen = null; if (seite === 'eigene' && eigeneOffen !== null) { eigeneOffen = null; eigene(); return; } zurueck(); return; }
+  if (d.eigeneAuf) { eigeneOffen = Number(d.eigeneAuf); eigene(); return; }
+  if ('eigeneNeu' in d) { eigeneOffen = -1; eigene(); return; }
+  if ('eigeneLoeschen' in d) { eigeneLoeschen(el); return; }
+  if ('eigeneUeben' in d) { if (!P.name) return namensBlatt(); entsperren(); A.ueben(ladeEigene()); return; }
   if ('ton' in d) { entsperren(); setzeTon(!tonAn()); el.outerHTML = tonKnopf(); return; }
   if ('name' in d) { namensBlatt(); return; }
   if ('freunde' in d) { if (!P.name) return namensBlatt(); A.freunde(); return; }
@@ -701,6 +796,7 @@ function eingabe(e: Event) {
   const t = e.target as HTMLInputElement;
   if (t.matches('[data-code]')) { t.value = t.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4); return; }
   if (t.matches('[data-vereinstrikot]')) { P.vereinsTrikot = t.checked; schreib('zb-vt-gefragt', '1'); speichere(); spind(); return; }
+  if (t.matches('[data-e-text], [data-e-antw]')) { if (loeschenGefragt) { loeschenGefragt = false; const b = wurzel.querySelector('[data-eigene-loeschen]'); if (b) b.textContent = 'Löschen'; } eigeneStand(); return; }
   if (t.matches('[data-name-direkt]')) { P.name = t.value.trim().slice(0, 14); speichere(); return; }
   if (t.matches('[data-tag-feld]') && lauf) {
     const box = wurzel.querySelector('.vorschlaege')!;

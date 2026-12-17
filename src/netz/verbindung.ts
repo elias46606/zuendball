@@ -2,7 +2,7 @@
 import type { Aussehen } from '../art/figure';
 import { Raum, type Raus } from '../../shared/raum';
 import { FRAGEN, NAMEN } from '../../shared/daten';
-import type { AnHandy, VomHandy } from '../../shared/protokoll';
+import type { AnHandy, VomHandy, EigeneFrage } from '../../shared/protokoll';
 import { lies, schreib } from '../spiel/speicher';
 
 export type Status = 'verbinde' | 'verbunden' | 'weg' | 'aus';
@@ -82,11 +82,15 @@ export function online(code: string, name: () => string, h: Hoerer, aussehen?: (
 }
 
 /** Übungsrunde: derselbe Raum wie auf dem Server, nur im Browser, mit drei Bots und künstlicher Verzögerung. */
-export function uebung(name: string, h: Hoerer, aussehen?: Aussehen): Verbindung {
+export function uebung(name: string, h: Hoerer, aussehen?: Aussehen, eigene?: EigeneFrage[]): Verbindung {
   const jetzt = () => Date.now();
-  // Nur in der Entwicklerversion: /?frage=ID spielt genau diese Frage (zum Prüfen einzelner Fragen)
-  const nurFrage = import.meta.env.DEV ? new URLSearchParams(location.search).get('frage') : null;
-  const fragen = nurFrage ? FRAGEN.filter((f) => f.id === nurFrage) : FRAGEN;
+  // Nur in der Entwicklerversion: /?frage=ID spielt genau diese Frage, ?runden=N ein kurzes Spiel,
+  // ?herzen=N gibt mir weniger Herzen (zum Prüfen von Bank und Abpfiff)
+  const q = import.meta.env.DEV ? new URLSearchParams(location.search) : new URLSearchParams();
+  const nurFrage = q.get('frage');
+  const runden = Number(q.get('runden')) || 0;
+  let fragen = nurFrage ? FRAGEN.filter((f) => f.id === nurFrage) : FRAGEN;
+  if (runden) fragen = fragen.filter((f) => f.stufe !== 'stammtisch').slice(0, runden);
   const raum = Raum.neu('UEBEN', (Math.random() * 2 ** 32) >>> 0, jetzt(), fragen.length ? fragen : FRAGEN, NAMEN);
   let aus = false, timer = 0, ich = '';
   // Reihenfolge bleibt erhalten, auch bei zufälliger Verzögerung
@@ -110,7 +114,11 @@ export function uebung(name: string, h: Hoerer, aussehen?: Aussehen): Verbindung
   h.status('verbunden');
   ab(hallo.raus);
   for (let i = 0; i < 3; i++) ab(raum.nachricht(ich, { t: 'bot' }, jetzt()));
+  if (eigene?.length) ab(raum.nachricht(ich, { t: 'eigene', fragen: eigene, modus: 'nur' }, jetzt()));
   ab(raum.nachricht(ich, { t: 'anpfiff' }, jetzt()));
+  const herzen = Number(q.get('herzen')) || 0;
+  const sp = raum.stand().spiel;
+  if (herzen && sp) sp.z = { ...sp.z, spieler: sp.z.spieler.map((x) => (x.id === ich ? { ...x, herzen } : x)) };
   return {
     online: false, code: '',
     senden(m) { spaeter(() => ab(raum.nachricht(ich, m, jetzt()))); },

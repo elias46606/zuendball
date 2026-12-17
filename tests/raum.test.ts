@@ -220,7 +220,7 @@ describe('ganze Partien im Raum', () => {
   });
 
   it('1.000 Partien mit 2–10 Leuten, Menschen und Bots gemischt, wackelige Verbindungen: jede endet', () => {
-    const dauern: number[] = [];
+    const dauern: number[] = [], fuenf: number[] = [];
     for (let i = 0; i < 1000; i++) {
       const n = 2 + (i % 9);
       const menschen = 1 + (i % n);
@@ -228,9 +228,13 @@ describe('ganze Partien im Raum', () => {
       expect(r.phase, `Partie ${i}`).toBe('ende');
       if (i % 50 === 0) geheim(alle);
       dauern.push(t);
+      if (n === 5) fuenf.push(t);
     }
-    dauern.sort((a, b) => a - b);
-    // Fünf Fragen: eine Partie dauert ein paar Minuten
-    expect(dauern[500] / 60000).toBeLessThan(8);
+    const median = (x: number[]) => [...x].sort((a, b) => a - b)[Math.floor(x.length / 2)] / 60000;
+    // Auftrag: bei fünf Spielern im Mittel zwischen 6 und 12 Minuten
+    expect(median(fuenf)).toBeGreaterThan(6);
+    expect(median(fuenf)).toBeLessThan(12);
+    expect(median(dauern)).toBeLessThan(15);
+    console.log(`Median: 5 Spieler ${median(fuenf).toFixed(1)} min, alle ${median(dauern).toFixed(1)} min`);
   }, 120_000);
 });

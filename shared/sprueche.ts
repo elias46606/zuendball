@@ -78,6 +78,69 @@ export const SPRUECHE = {
     'Doppelspitze, mindestens: {namen}.', '{namen} teilen sich die Kapitänsbinde.', 'Gemeinsamer Sieg für {namen}. Kreisliga halt.',
     '{namen} gewinnen und streiten, wer die Netze abbaut.', 'Gleichstand. {namen} jubeln im Chor.', '{namen} gewinnen. Die Bratwurst wird geteilt.',
   ],
+  // VAR hat eine unbekannte Antwort gelten lassen. {name} = wer sie gebracht hat
+  varGilt: [
+    'VAR sagt: zählt. {name} atmet durch.', 'Nach Ansicht der Bilder: Tor. Also, Antwort.', 'Der Keller in Köln nickt. Gilt.',
+    'Die Kollegen haben’s abgesegnet. Weiter.', 'Videobeweis für {name}. Zählt.', 'Kenn ich nicht, aber die Mehrheit schon. Gilt.',
+    'Schiri war draußen am Monitor. Zählt.', 'Durchgewunken. Kommt auf die Liste.', 'Die Bank hat entschieden: gilt.',
+    'Kalibrierte Linien sagen ja.', 'Nach langem Studium: zählt.', 'VAR greift ein. Zu Gunsten von {name}.',
+    'Wird nachgetragen. Gilt.', 'Der Platzwart lernt dazu. Zählt.', 'Abgesegnet vom Kölner Keller. Weiter.',
+  ],
+  // Drei richtige Tipps von der Bank: {name} kommt mit einem Herz zurück
+  zurueck: [
+    '{name} kommt von der Bank. Mit einem Herz.', 'Comeback! {name} ist wieder auf dem Platz.', '{name} hat dreimal richtig getippt. Rein da.',
+    'Einwechslung: {name}. Ein Herz, viel Wut.', '{name} zieht die Trainingsjacke aus. Weiter geht’s.', 'Der Trainer bringt {name} nochmal.',
+    '{name} ist zurück. Wie ein Joker in der 89.', 'Von der Bank aufs Feld: {name}.', '{name} hat die Bank satt. Ein Herz.',
+    'Wiederauferstehung am Mittelkreis: {name}.', '{name} darf nochmal. Die Wurst muss warten.', 'Dreimal richtig getippt, einmal zurück: {name}.',
+    '{name} wechselt sich selbst ein.', 'Die Bank wird leerer: {name} spielt wieder.', 'Hat jemand {name} vermisst? Wieder da.',
+  ],
+  // Schlagzeile im Spielbericht. {name} = Sieger
+  schlagzeile: [
+    '{name} bleibt cool, als es knallt', 'Nervenstark: {name} holt den Sonntag', '{name} gewinnt Ballwechsel-Krimi am Sportplatz',
+    'Am Ende steht nur noch {name}', '{name} lässt Gegner reihenweise verpuffen', 'Großer Tag für {name}',
+    '{name} siegt, der Rest sucht seine Schuhe', 'Lunte, Knall, Sieg: {name} macht’s', '{name} entscheidet hitziges Duell am Vereinsheim',
+    'Kreisliga-Knaller: {name} triumphiert', '{name} behält den Überblick, die anderen nicht', 'Sonntagssieg für {name}',
+    '{name} trägt den Pott vom Platz', 'Souverän: {name} gewinnt ohne Panik', '{name} ist der Held vom Hartplatz',
+  ],
+  schlagzeileMehrere: [
+    'Gleichstand am Mittelkreis: {namen}', '{namen} teilen sich den Sonntag', 'Kein Sieger allein: {namen} jubeln',
+    'Punkteteilung beim Ballwechsel: {namen}', '{namen} bleiben stehen, der Rest fliegt', 'Doppelpack an Siegern: {namen}',
+    'Remis der Nerven: {namen}', '{namen} schieben gemeinsam die Tore weg', 'Unentschieden, aber spektakulär',
+    'Geteilter Pott für {namen}', '{namen} überstehen jede Lunte', 'Gemeinsam unkaputtbar: {namen}',
+    'Am Grill wird geteilt: {namen} gewinnen', 'Keiner gibt nach: {namen}', 'Sonntag ohne Verlierer? Fast: {namen}',
+  ],
+  // Peinlichster Moment im Spielbericht. {name}, {text}, {n}, {runde}
+  peinlichEigen: [
+    '{name} nannte „{text}“. Hatte {name} selbst schon gesagt.', '„{text}“ von {name} – zum zweiten Mal, vom selben Absender.',
+    '{name} zitierte sich selbst: „{text}“.', 'Echo des Tages: {name} mit „{text}“, zum zweiten Mal.',
+    '{name} wiederholte „{text}“. Das Gedächtnis war wohl am Grill.', 'Doppelt gemoppelt: {name} und „{text}“.',
+    '{name} brachte „{text}“ ein zweites Mal. Applaus vom Platzwart.', 'Selbstplagiat: {name} mit „{text}“.',
+    '„{text}“? Hatte {name} doch schon. {name} wusste es nicht mehr.', 'Gedächtnislücke: {name} sagte zweimal „{text}“.',
+    '{name} hörte sich selbst nicht zu: „{text}“.', 'Zweiter Aufguss von {name}: „{text}“.',
+    '{name} wollte „{text}“ so gerne, dass es zweimal kam.', 'Wiederholungstäter {name}: „{text}“.', 'Aus der Kategorie „hatten wir“: {name} mit „{text}“.',
+  ],
+  peinlichSchnell: [
+    '{name} hatte den Ball keine zwei Sekunden. Dann Knall.', '{name} nahm den Ball an – und flog.', 'Kürzester Ballbesitz des Tages: {name}.',
+    '{name} sah den Ball kommen und hörte ihn knallen.', 'Annahme, Knall, Ende: {name}.', '{name} hatte nicht mal Zeit zum Fluchen.',
+    'Zwei Sekunden Ruhm für {name}, dann Ruß.', '{name} bekam den Ball zur falschen Zeit.', 'Pech pur: {name} kaum am Ball, schon geknallt.',
+    '{name} wollte noch tippen. Der Ball nicht.', 'Timing wie ein Kreisliga-Bus: {name}.', '{name} durfte den Ball kurz halten. Sehr kurz.',
+    'Kaum da, schon weg: {name}.', '{name} wurde vom Knall begrüßt.', 'Der schnellste Knall ging an {name}.',
+  ],
+  peinlichVersuche: [
+    '{name} brauchte in Runde {runde} {n} Anläufe.', '{n} Versuche in Runde {runde}: {name} gab nicht auf.', '{name} schoss in Runde {runde} {n}-mal daneben.',
+    'Runde {runde}: {name} probierte {n}-mal. Respekt fürs Durchhalten.', '{n} Fehlschüsse von {name} in Runde {runde}.',
+    '{name} ging in Runde {runde} die halbe Liste falsch durch: {n} Versuche.', 'Rekordverdächtig: {n} Anläufe von {name}.',
+    '{name} tippte in Runde {runde} {n}-mal ins Leere.', 'Runde {runde} gehört {name}: {n} Fehlversuche.', '{name} und Runde {runde}: {n} Anläufe, viel Schweiß.',
+    '{n} Schüsse, Pfosten, Latte: {name} in Runde {runde}.', 'Hartnäckig: {name} mit {n} Versuchen in Runde {runde}.',
+    'Runde {runde}: {name} probierte es {n}-mal, die Tafel blieb streng.', '{name} brauchte {n} Anläufe. Runde {runde} wird verdrängt.', 'Bei {name} klingelte es erst nach {n} Versuchen.',
+  ],
+  peinlichErster: [
+    '{name} flog als Erstes vom Platz.', 'Früh duschen: {name}.', '{name} hatte als Erstes Feierabend.', 'Der erste Platz auf der Bank ging an {name}.',
+    '{name} sah den Großteil des Spiels von der Bank.', 'Frühe Auswechslung: {name}.', '{name} durfte zuerst Würstchen drehen.',
+    'Als Erstes raus: {name}. Nächstes Mal.', '{name} hat das Spiel lieber von außen verfolgt.', 'Die Bank wartete schon auf {name}.',
+    '{name} war als Erstes durch. Mit dem Spiel.', 'Auftakt nach Maß – für alle außer {name}.', '{name} holte als Erstes die Getränke.',
+    'Erstes Opfer der Lunte: {name}.', '{name} war früh fertig. Kommt vor.',
+  ],
 } as const;
 
 export type Situation = keyof typeof SPRUECHE;

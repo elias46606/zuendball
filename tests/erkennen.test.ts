@@ -72,7 +72,7 @@ describe('Antworten erkennen', () => {
 });
 
 describe('Vorschläge', () => {
-  const v = baueVorschlagIndex(NAMEN.person);
+  const v = baueVorschlagIndex(NAMEN.person!);
   it('erst ab 3 Buchstaben, höchstens 3', () => {
     expect(vorschlaege(v, 'Kr')).toEqual([]);
     expect(vorschlaege(v, 'Kram').length).toBeGreaterThan(0);

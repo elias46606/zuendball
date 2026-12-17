@@ -391,3 +391,33 @@
 /* Tastatur offen (Code tippen): nur Code-Zeile und Knöpfe */
 [data-hoehe=eng].s-start .titel, [data-hoehe=eng].s-start .held, [data-hoehe=eng].s-start .aushang { display: none; }
 [data-hoehe=eng].s-start .spielen { margin-top: 8px; }
+
+/* ---------- Eigene Fragen: Fragenzettel ---------- */
+.leise-zeile { display: flex; justify-content: center; gap: 4px 14px; flex-wrap: wrap; }
+.s-eigene .bogen { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.eigene-liste { list-style: none; margin: 0; padding: 0; overflow-y: auto; counter-reset: e; }
+.eigene-liste li { counter-increment: e; border-bottom: 1.5px dashed #c9bda5; }
+.eigene-liste li:last-child { border-bottom: 0; }
+.eigene-liste button { width: 100%; display: grid; grid-template-columns: 26px 1fr; column-gap: 6px; padding: 9px 0; background: none; border: 0; text-align: left; }
+.eigene-liste button::before { content: counter(e); grid-row: span 2; font: 400 20px 'Alfa Slab One', serif; color: var(--stempel); }
+.eigene-liste b { font-size: 18px; line-height: 1.2; overflow-wrap: anywhere; }
+.eigene-liste span { font-size: 15px; font-weight: 700; color: #5a4a3e; }
+.eigene-leer { margin: 4px 0 6px; font-size: 17px; line-height: 1.35; font-weight: 500; }
+.eigene-knoepfe { margin-top: auto; padding: 14px 0 max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; }
+.eigene-knoepfe .knopf.neben { width: 100%; }
+.eigene-hinweis { margin: 0; text-align: center; font-size: 15px; font-weight: 700; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+
+.eigene-form { flex: 1 1 auto; min-height: 0; margin-bottom: 14px; gap: 6px; transform: none; }
+.e-label { font: 400 19px 'Alfa Slab One', serif; color: var(--tafel); }
+.e-label span { display: block; font: 700 15px var(--text); color: #5a4a3e; }
+.eigene-form input, .eigene-form textarea { width: 100%; font: 700 18px var(--text); color: var(--ol); background: #fff; border: 2.5px solid var(--ol); border-radius: 8px; padding: 9px 11px; }
+.eigene-form input:focus, .eigene-form textarea:focus { outline: 3px solid var(--stempel); outline-offset: 1px; }
+.eigene-form textarea { flex: 1 1 140px; min-height: 96px; resize: none; line-height: 1.4;
+  background-image: repeating-linear-gradient(transparent 0 calc(1.4em - 1px), #e3d9c4 calc(1.4em - 1px) 1.4em); background-attachment: local; background-position: 0 9px; }
+.e-fuss { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.e-stand { flex: 1; margin: 0; font-size: 15px; font-weight: 800; color: #5a4a3e; }
+.e-stand.fehler { color: var(--rot); }
+.menue .knopf.haupt.e-speichern { width: auto; height: 52px; padding: 0 22px; font-size: 20px; }
+[data-hoehe=eng] .eigene-form .e-label span { display: none; }
+[data-hoehe=eng] .eigene-form textarea { min-height: 70px; }
+[data-hoehe=eng] .eigene-form { margin-bottom: 8px; }

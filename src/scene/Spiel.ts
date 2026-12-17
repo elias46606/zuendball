@@ -3,6 +3,7 @@ import Phaser from 'phaser';
 import { figurSVG, ANKER, type Aussehen, type Pose } from '../art/figure';
 import { ballSVG, funkeSVG } from '../art/ball';
 import platzBild from '../assets/platz-a.jpg';
+import { tischSVG, TISCH } from '../art/tisch';
 
 export interface Figur { id: string; name: string; aussehen: Aussehen; herzen: number; herzenMax: number; ich?: boolean }
 export interface Flaeche { x: number; y: number; w: number; h: number }
@@ -53,11 +54,16 @@ export class Spiel extends Phaser.Scene {
   private kreide!: Phaser.GameObjects.Graphics;
   private knallLaeuft = false;
   private eng = false;
+  private sieger?: string[];
+  private tisch?: Phaser.GameObjects.Image;
 
   constructor() { super('Spiel'); }
 
   init(d: SpielStart) {
     this.dpr = d.dpr; this.reduziert = d.reduziert; this.f = d.flaeche;
+    // Felder überleben scene.restart(): alles vom letzten Spiel vergessen
+    this.figs.clear(); this.sieger = undefined; this.tisch = undefined;
+    this.dran = ''; this.fliegt = false; this.knallLaeuft = false; this.nerv = 0; this.ichDran = false;
     this.reihenfolge = d.figuren.map((x) => x.id);
     this.registry.set('figuren', d.figuren);
   }
@@ -71,6 +77,8 @@ export class Spiel extends Phaser.Scene {
         const svg = figurSVG(s.aussehen, { pose, ansicht: s.ich && pose !== 'umfallen' && pose !== 'bank' ? 'hinten' : 'vorne', stil: 'kreis', blick: 0 });
         this.load.svg(`fig-${s.id}-${pose}`, svgUrl(svg), { width: 128 * k, height: 186 * k });
       }
+      // Für den Sieger auf dem Tisch: jubeln, von vorne (auch ich)
+      this.load.svg(`fig-${s.id}-sieg`, svgUrl(figurSVG(s.aussehen, { pose: 'jubeln', ansicht: 'vorne', stil: 'kreis', blick: 0 })), { width: 128 * k, height: 186 * k });
     }
     for (let n = 0; n < 4; n++) for (const r of [false, true]) {
       this.load.svg(`ball-${n}-${r ? 'r' : 'l'}`, svgUrl(ballSVG({ nerv: n as 0, stil: 'kreis', blick: r ? 0.9 : -0.9, blickY: -0.6, lunte: LUNTE[n] })), { width: 110 * k, height: 132 * k });
@@ -78,6 +86,7 @@ export class Spiel extends Phaser.Scene {
     this.load.svg('funke', svgUrl(funkeSVG()), { width: 40 * k, height: 40 * k });
     this.load.svg('herz1', svgUrl(HERZ(true)), { width: 24 * k, height: 22 * k });
     this.load.svg('herz0', svgUrl(HERZ(false)), { width: 24 * k, height: 22 * k });
+    this.load.svg('tisch', svgUrl(tischSVG()), { width: TISCH.w * k, height: TISCH.h * k });
   }
 
   create() {
@@ -151,6 +160,7 @@ export class Spiel extends Phaser.Scene {
     cam.centerOn(W / 2, H / 2 + (this.ichDran && !this.reduziert ? f.h * 0.05 : 0));
     const s = Math.max(W / this.bg.width, H / this.bg.height) * 1.14;
     this.bg.setScale(s).setPosition(W / 2, Math.min(0, f.y - this.bg.displayHeight * 0.17));
+    if (this.sieger) { this.platziereSieger(); return; }
 
     const aktiv = this.reihenfolge.filter((id) => !this.figs.get(id)!.raus);
     const n = aktiv.length;
@@ -410,7 +420,7 @@ export class Spiel extends Phaser.Scene {
   // ---------- Sprechblasen ----------
 
   blase(id: string, text: string, art: BlasenArt, zusatz?: string, dauer = 1800) {
-    const o = this.figs.get(id); if (!o || o.raus) return;
+    const o = this.figs.get(id); if (!o || (o.raus && art !== 'info')) return;
     o.blase?.c.destroy();
     const farben: Record<BlasenArt, [number, string]> = {
       tippen: [0xfffdf6, '#2b1b14'], richtig: [0xfffdf6, '#2b1b14'], info: [0xfffdf6, '#2b1b14'],
@@ -573,6 +583,70 @@ export class Spiel extends Phaser.Scene {
     }
   }
 
+  /** Von der Bank zurück aufs Feld (Comeback mit einem Herz). */
+  zurueck(id: string) {
+    const o = this.figs.get(id); if (!o || !o.raus) return;
+    o.raus = false; o.pose = 'stehen';
+    o.fig.setTexture(`fig-${id}-stehen`);
+    o.c.setAlpha(o.weg ? 0.45 : 1); o.schild.setAlpha(1);
+    this.setzeHerzen(id, 1);
+    this.layout(this.f, this.W, this.H);
+    if (!this.reduziert) this.tweens.add({ targets: o.c, y: '-=26', duration: 240, yoyo: true, repeat: 2, delay: 400, ease: 'Quad.easeOut' });
+  }
+
+  /** Abpfiff: Sieger jubeln auf dem Vereinsheim-Tisch, die anderen treten ab. */
+  siegerAufTisch(ids: string[]) {
+    this.ball.setVisible(false); this.ballSchatten.setVisible(false);
+    this.funken.stop(); this.rauch.stop();
+    this.dran = ''; this.ichDran = false;
+    this.blasenWeg();
+    const cam = this.cameras.main;
+    cam.zoomTo(this.dpr, 300, 'Sine.easeInOut', true);
+    cam.pan(this.W / 2, this.H / 2, 300, 'Sine.easeInOut', true);
+    const sieger = (this.sieger = ids.slice(0, 3));
+    this.tisch = this.add.image(this.W / 2, 0, 'tisch').setOrigin(0.5, TISCH.platteY / TISCH.h);
+    for (const o of this.figs.values()) {
+      o.posenTimer?.remove();
+      o.ring.setVisible(false); o.ring2.setVisible(false);
+      if (!sieger.includes(o.d.id)) {
+        for (const x of [o.c, o.schatten, o.schild, o.rahmen, ...o.herzen]) this.tweens.add({ targets: x, alpha: 0, duration: 300 });
+        continue;
+      }
+      o.raus = false; o.pose = 'jubeln';
+      o.fig.setTexture(`fig-${o.d.id}-sieg`);
+      o.c.setAlpha(1).setAngle(0);
+    }
+    this.platziereSieger();
+    if (this.reduziert) return;
+    const konfetti = this.add.particles(0, 0, 'schnipsel', {
+      emitting: false, lifespan: 3200, speedX: { min: -70, max: 70 }, speedY: { min: 40, max: 130 }, gravityY: 25,
+      rotate: { start: 0, end: 720 }, scale: { min: 0.5, max: 0.9 }, tint: [0xffffff, 0xd8322f, 0x1f5fbf, 0x1b8a4a, 0xf2c230],
+    }).setDepth(990);
+    for (let i = 0; i < 10; i++) this.time.delayedCall(i * 160, () => konfetti.explode(12, Math.random() * this.W, -10));
+  }
+
+  /** Tisch und Sieger nach der aktuellen Größe stellen (auch nach Größenänderung). */
+  private platziereSieger() {
+    const sieger = this.sieger!, tisch = this.tisch!;
+    const breite = Math.min(320, this.W * 0.8);
+    tisch.setScale(breite / tisch.width);
+    const sc = (sieger.length > 1 ? 0.92 : 1.08) * Math.min(1.1, this.H / 760);
+    // Tisch im oberen Drittel, Kopf und Herzen der Sieger passen darüber
+    const tischY = Math.max(80 + 165 * sc, this.H * 0.3);
+    tisch.setPosition(this.W / 2, tischY).setDepth(9 + tischY);
+    sieger.forEach((id, i) => {
+      const o = this.figs.get(id); if (!o) return;
+      this.tweens.killTweensOf(o.c);
+      o.pos = { x: this.W / 2 + (i - (sieger.length - 1) / 2) * breite * 0.3, y: tischY - 12 * sc * o.d.aussehen.groesse, s: sc };
+      this.stelleFigur(o, true);
+      o.schild.setPosition(o.pos.x, tischY + 66 * (breite / TISCH.w)).setDepth(1000).setAlpha(1);
+      this.zeichneSchild(o);
+      o.nummer.setVisible(false);
+      o.schatten.setVisible(false);
+      if (!this.reduziert) this.tweens.add({ targets: o.c, y: '-=18', duration: 260, yoyo: true, repeat: -1, repeatDelay: 140 + i * 60, ease: 'Quad.easeOut' });
+    });
+  }
+
   /** Neue Runde: Ball ist wieder ganz, Lunte frisch. */
   neuerBall(dran: string, ichDran: boolean) {
     this.nerv = 0;
@@ -616,7 +690,12 @@ export class Spiel extends Phaser.Scene {
   update(time: number) {
     const t = time / 1000;
     for (const o of this.figs.values()) {
-      if (o.raus) continue;
+      if (o.raus) {
+        // Auf der Bank: nur Sprechblasen (Reaktionen) mitführen
+        if (o.blase) this.stelleBlase(o);
+        if (o.blase && time > o.blase.bis) { const c = o.blase.c; o.blase = undefined; this.tweens.add({ targets: c, alpha: 0, duration: 200, onComplete: () => c.destroy() }); }
+        continue;
+      }
       const sc = o.pos.s * o.d.aussehen.groesse;
       const atmen = this.reduziert ? 0 : Math.sin(t * 2.1 + o.phase) * 0.012;
       if (!this.knallLaeuft || o.d.id !== this.dran) o.fig.setScale((sc * 128) / o.fig.width, ((sc * 128) / o.fig.width) * (1 + atmen));

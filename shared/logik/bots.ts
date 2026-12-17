@@ -28,8 +28,8 @@ export function botZug(frage: Frage, namen: Namen, genannt: ReadonlySet<number>,
     const g = [...genannt];
     text = frage.antworten[g[Math.floor(r() * g.length)]].name; // war schon
   } else if (patzer && r() < 0.5) {
-    const pool = namen[frage.art];
-    text = pool[Math.floor(r() * pool.length)]; // passt meist nicht
+    const pool = namen[frage.art] ?? [];
+    text = pool.length ? pool[Math.floor(r() * pool.length)] : 'Keine Ahnung'; // passt meist nicht
   } else {
     // Gewicht: Bekanntheit, abgeschwächt durch Wissen
     const gew = offen.map(({ a }) => Math.pow(a.bekanntheit, 3 - 2.5 * p.wissen));
