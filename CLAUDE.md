@@ -128,3 +128,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Online-Spiele ziehen standardmäßig nur Kenner- und Nerd-Fragen (Stammtisch nur, wenn weniger als 12 übrig wären), leichtere eher zuerst, aber gemischt. Die Tagesaufgabe nimmt weiter alle Stufen.
 - 2026-12-17: Test `tests/fragen.test.ts`: jede Antwort jeder Frage ist mit vollem Namen erreichbar, Nachnamen führen zur Antwort oder zur Auswahl.
 - 2026-12-17: Auftraggeber fragt nach App-Store-Version, Werbung (Geld pro Einblendung) und TikTok-Werbung. Erklärt: Capacitor-Hülle, Kosten, Werbenetz, Recht (Einwilligung, Impressum, Gewerbe). Noch nicht beschlossen; der Auftrag verbietet bisher Werbung und App-Store-Version.
+- 2026-12-17: 57 Fragen online auf Wunsch des Auftraggebers („Fragen online stellen“), Stand Zweig `etappe-4`, Worker-Version 14739d46.
