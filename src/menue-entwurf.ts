@@ -6,6 +6,7 @@ import '@fontsource/alfa-slab-one';
 import './styles/basis.css';
 import './styles/menue.css';
 import platzBild from './assets/platz-a.jpg';
+import kabineBild from './assets/kabine.jpg';
 import { figurSVG, type Aussehen, type Pose } from './art/figure';
 import { ballSVG } from './art/ball';
 import { FIGUREN, A } from './spiel/kader';
@@ -65,7 +66,7 @@ const KATEGORIEN = ['Frisur', 'Bart', 'Brille', 'Trikot', 'Nummer', 'Schuhe', 'F
 
 function spindRahmen(aktiv: string, inhalt: string, a: Aussehen) {
   app.className = 'look-a menue s-spind';
-  app.style.setProperty('--bild', `url(/bg/kabine.jpg)`);
+  app.style.setProperty('--bild', `url(${kabineBild})`);
   app.innerHTML = `
   <header class="kopf"><button class="rund zurueck" aria-label="Zurück">${Z.pfeilZurueck()}</button><h1 class="seiten-titel">Spind</h1><button class="knopf klein wuerfel">Würfeln</button></header>
   <section class="spind-figur"><img src="${fig(a, 'stehen', 0.2)}" alt="Deine Figur"><span class="nummer-schild">${a.nummer}</span></section>
@@ -192,7 +193,7 @@ function karteHTML(k: Karte, extra = '') {
 
 function tuete() {
   app.className = 'look-a menue s-tuete';
-  app.style.setProperty('--bild', `url(/bg/kabine.jpg)`);
+  app.style.setProperty('--bild', `url(${kabineBild})`);
   const karten: Karte[] = [
     { name: 'Horst', rolle: 'Platzwart seit 1987', satz: 'Kreidet die Linien nach Gefühl. Das Gefühl ist schief.', stufe: 'kreisliga', nr: 23,
       a: A({ haar: 'glatze', bart: 'schnauzer', haut: 1, trikot: '#5d6b52', trikot2: '#5d6b52', hose: '#3a4a35', stutzen: '#3a4a35', statur: 'kraeftig' }), neu: true },

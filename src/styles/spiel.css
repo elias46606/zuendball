@@ -52,7 +52,7 @@
 .noch-moeglich .zettel b { display: block; font-family: 'Alfa Slab One', serif; font-weight: 400; font-size: 16px; margin-bottom: 2px; }
 .mit-tastatur .noch-moeglich { top: auto; bottom: 150px; }
 
-.zurueck { position: absolute; left: 50%; top: 45%; transform: translateX(-50%); z-index: 6; background: #fffdf6; color: var(--ol); border: 3px solid var(--ol); border-radius: 10px; padding: 10px 16px; font-weight: 800; font-size: 17px; box-shadow: 0 4px 0 var(--ol); }
+.weiter-tippen { position: absolute; left: 50%; top: 45%; transform: translateX(-50%); z-index: 6; background: #fffdf6; color: var(--ol); border: 3px solid var(--ol); border-radius: 10px; padding: 10px 16px; font-weight: 800; font-size: 17px; box-shadow: 0 4px 0 var(--ol); }
 
 /* Start und Ende: Vereinstafel */
 .start, .ende { position: absolute; inset: 0; z-index: 10; display: grid; place-items: center; padding: 18px; background: rgba(20, 34, 14, .38); }

@@ -21,3 +21,21 @@ export const FIGUREN: Aussehen[] = [
 ];
 
 export const figur = (i: number): Aussehen => FIGUREN[((i % FIGUREN.length) + FIGUREN.length) % FIGUREN.length];
+
+/** Gleiche Trikots auf dem Platz vermeiden: Wer dieselbe Trikotfarbe trägt wie jemand vor ihm, bekommt die erste noch freie Trikotfarbe ab seinem Platz
+ *  (Kopf, Frisur und Nummer bleiben). Reihenfolge = Platzreihenfolge, damit alle Handys dasselbe sehen. */
+export function entdoppeln(leute: Array<{ figur: number; aussehen?: Aussehen }>): Aussehen[] {
+  const schluessel = (a: Aussehen) => a.trikot; // Hauptfarbe zählt: Grün gestreift und Grün geringelt sind auf dem Handy kaum zu unterscheiden
+  const gesehen = new Set<string>();
+  return leute.map((x) => {
+    let a = x.aussehen ?? figur(x.figur);
+    if (gesehen.has(schluessel(a))) {
+      // erste freie Platzfarbe ab dem eigenen Platz (auch ein Bot kann dieselbe Farbe haben wie ein Mensch vor ihm)
+      let p = figur(x.figur);
+      for (let k = 0; k < FIGUREN.length && gesehen.has(p.trikot); k++) p = figur(x.figur + k);
+      a = { ...a, trikot: p.trikot, trikot2: p.trikot2, muster: p.muster, hose: p.hose, stutzen: p.stutzen, stutzen2: p.stutzen2 };
+    }
+    gesehen.add(schluessel(a));
+    return a;
+  });
+}

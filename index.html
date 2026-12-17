@@ -31,12 +31,11 @@
   <div class="signal-rahmen"></div>
   <div class="knall-text" aria-live="assertive"></div>
   <div class="noch-moeglich"></div>
-  <div class="zurueck" hidden>Tipp hier, um weiterzuschreiben</div>
-  <section class="start">
+  <div class="weiter-tippen" hidden>Tipp hier, um weiterzuschreiben</div>
+  <section class="start" hidden>
     <div class="tafel">
       <h1>Zündball</h1>
-      <p class="unter einladung" hidden>Du bist eingeladen in die Kabine <b class="ein-code"></b>.</p>
-      <p class="unter allgemein">Fußball-Wissen unter Zeitdruck. 2–10 Leute, jeder am eigenen Handy.</p>
+      <p class="unter einladung">Du bist eingeladen in die Kabine <b class="ein-code"></b>.</p>
       <ol class="regeln">
         <li>Ball kommt zu dir: Antwort tippen, <b>Schuss!</b></li>
         <li>Jede Antwort nur einmal. Falsch kostet nur Zeit.</li>
@@ -44,16 +43,8 @@
         <li>Wer den Ball beim Knall hat, verliert ein Herz.</li>
       </ol>
       <label class="name">Dein Spitzname <input id="spitzname" maxlength="14" autocomplete="nickname" autocapitalize="words" placeholder="z. B. Elias"></label>
-      <div class="online-wahl" hidden>
-        <button class="haupt aufmachen" type="button">Raum aufmachen</button>
-        <div class="code-zeile">
-          <input id="code-feld" maxlength="4" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" enterkeyhint="go" placeholder="Code" aria-label="Raumcode">
-          <button class="neben rein" type="button">Rein</button>
-        </div>
-      </div>
-      <button class="haupt kabine-rein" type="button" hidden>Rein in die Kabine</button>
-      <button class="bereit ueben" type="button">Bereit</button>
-      <p class="hinweis nur-offline" hidden>Zusammen spielen geht über die Adresse des Spiels, nicht in dieser Datei.</p>
+      <button class="haupt kabine-rein" type="button">Rein in die Kabine</button>
+      <button class="leise zum-menue" type="button">Erst ins Hauptmenü</button>
       <p class="start-fehler" role="alert"></p>
     </div>
   </section>
@@ -75,10 +66,12 @@
       <p class="ende-spruch"></p>
       <ul class="tabelle"></ul>
       <button class="nochmal" type="button">Nochmal</button>
+      <button class="leise menue-zurueck" type="button">Zum Hauptmenü</button>
     </div>
   </section>
   <div class="netz" hidden>Verbindung weg – komme gleich wieder rein …</div>
 </div>
+<div class="menue-wurzel look-a menue" hidden></div>
 <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

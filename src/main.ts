@@ -7,10 +7,13 @@ import '@fontsource/alfa-slab-one';
 import './styles/basis.css';
 import './styles/look-a.css';
 import './styles/spiel.css';
+import './styles/menue.css';
+import * as Menue from './menue/menue';
+import { PASS_PUNKTE } from './profil/katalog';
 import { lies, schreib } from './spiel/speicher';
 import { Spiel, type Figur, type BlasenArt } from './scene/Spiel';
-import { figur } from './spiel/kader';
-import { figurSVG } from './art/figure';
+import { entdoppeln } from './spiel/kader';
+import { figurSVG, type Aussehen } from './art/figure';
 import platzBild from './assets/platz-a.jpg';
 import { online, uebung, neuerRaum, serverDa, type Verbindung, type Status } from './netz/verbindung';
 import { TON, entsperren, setzeTon, tonAn } from './spiel/ton';
@@ -33,7 +36,7 @@ const dpr = Math.min(3, window.devicePixelRatio || 1);
 const vIndex = new Map<Art, VorschlagIndex>((['person', 'verein', 'land'] as Art[]).map((a) => [a, baueVorschlagIndex(NAMEN[a])]));
 const STUFE = { stammtisch: 'Stammtisch', kenner: 'Kenner', nerd: 'Nerd' };
 
-let meinName = lies('zb-name') || '';
+let meinName = '';
 let szene: Spiel | null = null;
 let game: Phaser.Game | null = null;
 let verb: Verbindung | null = null;
@@ -77,7 +80,8 @@ window.addEventListener('resize', masse);
 // ---------- Szene ----------
 
 function figurenAus(sp: SpielerInfo[]): Figur[] {
-  return sp.map((x) => ({ id: x.id, name: x.name, aussehen: figur(x.figur), herzen: x.herzen, herzenMax: x.herzenMax, ich: x.id === ICH }));
+  const aussehen = entdoppeln(sp);
+  return sp.map((x, i) => ({ id: x.id, name: x.name, aussehen: aussehen[i], herzen: x.herzen, herzenMax: x.herzenMax, ich: x.id === ICH }));
 }
 
 function warteAufSzene(fertig: () => void) {
@@ -169,11 +173,11 @@ document.addEventListener('pointerup', (e) => {
 });
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && (laeuft || bereit)) {
-    $('.zurueck').hidden = document.activeElement === input;
+    $('.weiter-tippen').hidden = document.activeElement === input;
     masse();
   }
 });
-input.addEventListener('focus', () => { $('.zurueck').hidden = true; });
+input.addEventListener('focus', () => { $('.weiter-tippen').hidden = true; });
 
 const tonKnopf = $<HTMLButtonElement>('.ton');
 function zeigeTon() { tonKnopf.textContent = tonAn() ? 'Ton an' : 'Ton aus'; tonKnopf.setAttribute('aria-pressed', String(tonAn())); }
@@ -257,6 +261,7 @@ async function ereignis(e: AnHandy) {
       if (e.von === ICH) { input.value = ''; vorschlagBox.innerHTML = ''; TON.richtig(); }
       else TON.kick();
       if (e.steil) TON.steil(); else TON.flug(false);
+      if (e.von === ICH && e.steil && dabei) Menue.passPunkte(PASS_PUNKTE.steilpass);
       dran = e.an;
       setzeIchDran(false);
       szene.setzeDran(e.an, e.an === ICH);
@@ -363,6 +368,7 @@ async function ereignis(e: AnHandy) {
       $('.tabelle').innerHTML = liste.map((s) => `<li><span>${esc(s.id === ICH ? `${meinNameImSpiel()} (du)` : s.name)}</span><span>${Array.from({ length: s.herzenMax }, (_, i) => herzSVG(i < s.herzen)).join('')}</span></li>`).join('');
       $('.ende').hidden = false;
       $('.nochmal').textContent = verb?.online ? 'Zurück in die Kabine' : 'Nochmal';
+      if (dabei) Menue.passPunkte(PASS_PUNKTE.spielEnde);
       input.blur();
       break;
     }
@@ -398,7 +404,7 @@ function empfange(e: AnHandy) {
       $('.frage-text').textContent = 'Anpfiff!';
       $('.runde').textContent = 'Gleich geht’s los';
       $('.genannt').innerHTML = '';
-      szeneBereit = baueSzene(e.spieler).then(() => { $('.zurueck').hidden = document.activeElement === input; });
+      szeneBereit = baueSzene(e.spieler).then(() => { $('.weiter-tippen').hidden = document.activeElement === input; });
       return;
     }
   }
@@ -412,10 +418,11 @@ function status(s: Status) {
 
 // ---------- Kabine ----------
 
-const avatare = new Map<number, string>();
-function avatar(i: number) {
-  if (!avatare.has(i)) avatare.set(i, 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(figurSVG(figur(i), { pose: 'stehen', ansicht: 'vorne', stil: 'kreis', blick: 0 })));
-  return avatare.get(i)!;
+const avatare = new Map<string, string>();
+function avatar(a: Aussehen) {
+  const k = JSON.stringify(a);
+  if (!avatare.has(k)) avatare.set(k, 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(figurSVG(a, { pose: 'stehen', ansicht: 'vorne', stil: 'kreis', blick: 0 })));
+  return avatare.get(k)!;
 }
 
 function zeigeKabine() {
@@ -424,7 +431,8 @@ function zeigeKabine() {
   const ich = k.leute.find((l) => l.id === ICH);
   const chef = k.chef === ICH;
   $('.k-code').textContent = k.code;
-  $('.k-leute').innerHTML = k.leute.map((l) => `<li class="${l.verbunden ? '' : 'weg'}"><img alt="" src="${avatar(l.figur)}"><span class="n">${esc(l.name)}</span>${
+  const figuren = entdoppeln(k.leute);
+  $('.k-leute').innerHTML = k.leute.map((l, i) => `<li class="${l.verbunden ? '' : 'weg'}"><img alt="" src="${avatar(figuren[i])}"><span class="n">${esc(l.name)}</span>${
     l.id === ICH ? '<em>du</em>' : ''}${l.id === k.chef ? '<em>Chef</em>' : ''}${l.bot ? '<em class="bot">Bot</em>' : ''}${!l.verbunden && !l.bot ? '<em class="weg">weg</em>' : ''}${
     chef && l.bot && k.phase === 'kabine' ? `<button class="raus" type="button" data-bot="${esc(l.id)}" aria-label="${esc(l.name)} raus">×</button>` : ''}</li>`).join('');
   const mit = k.leute.filter((l) => l.bot || l.verbunden).length;
@@ -471,80 +479,88 @@ $('.teilen').addEventListener('click', async () => {
 $('.verlassen').addEventListener('click', () => {
   verb?.schliessen(); verb = null; imRaum = false; kab = null; ICH = '';
   history.replaceState(null, '', '/');
+  input.blur();
   zeigeStart();
 });
 
-// ---------- Start ----------
+// ---------- Start: Hauptmenü, Einladung ----------
 
 const nameFeld = $<HTMLInputElement>('#spitzname');
-const codeFeld = $<HTMLInputElement>('#code-feld');
-nameFeld.value = meinName;
 const einladung = (() => {
   const m = location.pathname.match(/^\/r\/([A-Za-z]{4})\/?$/) ?? location.hash.match(/^#([A-Za-z]{4})$/);
   const c = m?.[1].toUpperCase();
   return c && istCode(c) ? c : '';
 })();
-let mitServer = false;
+let mitServer = false, serverGeprueft = false;
+let einladungOffen = !!einladung;
 
 function nimmName() {
   entsperren();
   bereit = false;
-  meinName = nameFeld.value.trim().slice(0, 14) || 'Neuling';
-  schreib('zb-name', meinName);
+  const p = Menue.profil();
+  if (!$('.start').hidden && nameFeld.value.trim()) { p.name = nameFeld.value.trim().slice(0, 14); Menue.speichere(); }
+  meinName = p.name || 'Neuling';
   // Fokus jetzt setzen (iPhone: nur im Tipp erlaubt) und bis zum Abpfiff halten
   input.focus({ preventScroll: true });
 }
 
 function zeigeStart(fehler = '') {
-  $('.start').hidden = false; $('.kabine').hidden = true; $('.ende').hidden = true;
+  $('.kabine').hidden = true; $('.ende').hidden = true;
   laeuft = false; imRaum = false;
-  $('.start-fehler').textContent = fehler;
-  const ein = !!einladung && !fehler;
-  $('.einladung').hidden = !ein; $('.allgemein').hidden = ein;
-  if (ein) $('.ein-code').textContent = einladung;
-  $('.kabine-rein').hidden = !ein || !mitServer;
-  $('.kabine-rein').textContent = lies('zb-platz-' + einladung) ? 'Zurück in die Kabine' : 'Rein in die Kabine';
-  $('.online-wahl').hidden = ein || !mitServer;
-  $('.nur-offline').hidden = mitServer;
-  const ueben = $('.ueben');
-  ueben.textContent = mitServer ? 'Erst üben – gegen drei Bots' : 'Bereit';
-  ueben.classList.toggle('leise-art', mitServer);
-  if (mitServer && !einladung) codeFeld.value = '';
+  szene?.scene.pause();
+  // Eingeladen, Server noch nicht geprüft: kurz nichts zeigen statt Menü aufblitzen zu lassen
+  if (einladungOffen && !fehler && !serverGeprueft) { Menue.verstecke(); $('.start').hidden = true; return; }
+  if (einladungOffen && !fehler && mitServer) {
+    // Eingeladen: kurze Tafel mit Name und „Rein in die Kabine“
+    Menue.verstecke();
+    $('.start').hidden = false;
+    $('.start-fehler').textContent = '';
+    $('.ein-code').textContent = einladung;
+    nameFeld.value = Menue.profil().name;
+    $('.kabine-rein').textContent = lies('zb-platz-' + einladung) ? 'Zurück in die Kabine' : 'Rein in die Kabine';
+    return;
+  }
+  // Einladung erst verwerfen, wenn feststeht, dass es keinen Server gibt (vorher: Menü zeigen, Einladung merken)
+  if (serverGeprueft || fehler) einladungOffen = false;
+  $('.start').hidden = true;
+  if (!einladungOffen && location.pathname !== '/' && !history.state?.menue) history.replaceState(null, '', '/');
+  Menue.zeige('start', false);
+  if (fehler) Menue.fehlerAmStart(fehler);
 }
 
 function betrete(code: string) {
   verb?.schliessen();
   ICH = ''; kab = null; dabei = false; spielNr = -1; imRaum = true;
   $('.start').hidden = true;
-  verb = online(code, () => meinName, { nachricht: empfange, status });
+  Menue.verstecke();
+  szene?.scene.resume();
+  verb = online(code, () => meinName, { nachricht: empfange, status }, Menue.meinAussehen);
 }
 
-$('.aufmachen').addEventListener('click', async () => {
+async function aufmachen() {
   nimmName();
-  const b = $<HTMLButtonElement>('.aufmachen');
-  b.disabled = true; b.textContent = 'Kabine wird aufgeschlossen …';
+  Menue.verstecke();
   try { betrete(await neuerRaum()); }
   catch (err) { zeigeStart((err as Error).message || 'Server nicht erreichbar.'); }
-  finally { b.disabled = false; b.textContent = 'Raum aufmachen'; }
-});
-function codeRein() {
-  const c = codeFeld.value.trim().toUpperCase();
-  if (!istCode(c)) { $('.start-fehler').textContent = 'Der Code hat vier Buchstaben, z. B. KMBX.'; codeFeld.focus(); return; }
-  nimmName();
-  betrete(c);
 }
-$('.rein').addEventListener('click', codeRein);
-codeFeld.addEventListener('keydown', (e) => { if (e.key === 'Enter') codeRein(); });
-codeFeld.addEventListener('input', () => { codeFeld.value = codeFeld.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4); });
-$('.kabine-rein').addEventListener('click', () => { nimmName(); betrete(einladung); });
 
-$('.ueben').addEventListener('click', () => {
+function ueben() {
   nimmName();
   verb?.schliessen();
   ICH = ''; kab = null; dabei = false; spielNr = -1; imRaum = false;
   $('.start').hidden = true;
+  Menue.verstecke();
+  szene?.scene.resume();
   bereit = true;
-  verb = uebung(meinName, { nachricht: empfange, status });
+  verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen());
+}
+
+$('.kabine-rein').addEventListener('click', () => { nimmName(); betrete(einladung); });
+$('.zum-menue').addEventListener('click', () => { einladungOffen = false; zeigeStart(); });
+$('.menue-zurueck').addEventListener('click', () => {
+  verb?.schliessen(); verb = null; imRaum = false; kab = null; ICH = ''; dabei = false; spielNr = -1;
+  input.blur();
+  zeigeStart();
 });
 
 $('.nochmal').addEventListener('click', () => {
@@ -558,15 +574,18 @@ $('.nochmal').addEventListener('click', () => {
   } else {
     verb?.schliessen();
     ICH = ''; dabei = false; spielNr = -1;
-    verb = uebung(meinName, { nachricht: empfange, status });
+    verb = uebung(meinName, { nachricht: empfange, status }, Menue.meinAussehen());
   }
 });
 
 app.classList.add('vor-dem-spiel');
 app.style.setProperty('--platz', `url(${platzBild})`);
 masse();
+Menue.setzePlatzBild(platzBild);
+Menue.init($('.menue-wurzel'), { freunde: aufmachen, code: (c) => { nimmName(); betrete(c); }, ueben });
+meinName = Menue.profil().name;
 zeigeStart();
-serverDa().then((ja) => { mitServer = ja; zeigeStart(); });
+serverDa().then((ja) => { mitServer = ja; serverGeprueft = true; Menue.setzeServer(ja); if (einladungOffen) zeigeStart(); });
 document.fonts.ready.then(() => Promise.all([
   document.fonts.load('800 16px "Atkinson Hyperlegible Next"'), document.fonts.load('24px "Alfa Slab One"'),
 ]));

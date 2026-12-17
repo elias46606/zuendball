@@ -50,6 +50,8 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 ## Befehle
 - `npm run dev` – Vite auf http://127.0.0.1:5173 (`/stills.html?look=a|b|c&kb=0|1`, `/lab.html` Figuren, `/lab-ball.html` Ball)
 - `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
+- `node tools/pruef/menue.mjs <ordner> [chromium|webkit] [basis]` – klickt das echte Hauptmenü durch (Name, Spind alle Reiter, Teams, Pass, Album, Tütchen, ganze Tagesaufgabe, Üben mit eigener Figur), 24 Bilder; `HOEHE=400` für offene Tastatur, `HOEHE=667` kleines iPhone (Dev-Server muss laufen)
+- `node tools/pruef/menue-start.mjs <ordner> [chromium|webkit]` – Startseite mit Server (Freunde, Code) bei 844/667/400, prüft, dass alles im Bild ist (`npm run dev` + `npm run server`)
 - `node tools/menue-bilder.mjs [ordner]` – rendert die Menü-Entwürfe (`/menue.html?s=start|spind|team|tag|pass|tuete`) nach `docs/etappe4/`
 - `npm test` – Vitest
 - `npm run typen` – Typprüfung (Seite und Server)
@@ -74,8 +76,11 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
 - `src/art/ball.ts` – Lederball mit Lunte, Nervosität 0–3
 - `src/scene/Platz.ts` – Phaser-Szene: Hintergrund, Figurenkreis, Ball
+- `src/menue/menue.ts` – Hauptmenü (Start, Spind, Spielerpass, Album, Tütchen, Tagesaufgabe); `src/menue/zeichnungen.ts` gezeichnete Symbole; `src/styles/menue.css`
+- `src/profil/` – `profil.ts` (Profil in localStorage `zb-profil`: Figur, Teams, Punkte, Freigeschaltetes, Karten, Tütchen, Tagesergebnisse), `katalog.ts` (Farben, Teile, Pass-Stufen und Belohnungen, 40 erfundene Karten, Vereine/Länder mit Farben), `tag.ts` (Tagesaufgabe: Fragen des Tages, Punkte)
+- `shared/aussehen.ts` – erlaubte Figurenteile, `pruefeAussehen` (Server säubert die Figur aus `hallo`), `istSignalNah` (kein Leibchen-Gelb in Trikots)
 - `src/styles/` – HTML-Oberfläche je Look; `src/ui/tastatur.ts` nur Attrappe für Standbilder
-- `public/bg/` – Hintergründe (Higgsfield, nano_banana_3); Originale lokal in `art-quellen/` (nicht im Repo)
+- `src/assets/kabine.jpg` – Spind-Hintergrund (eingebettet, weil der Worker nur die Einzeldatei ausliefert); `public/bg/` – Hintergründe (Higgsfield, nano_banana_3); Originale lokal in `art-quellen/` (nicht im Repo)
 - `alt/index.html` – Vorversion: nur `KATEGORIEN` und `norm`/`dist`/`finde` sind brauchbar, Aussehen nicht übernehmen
 
 ## Entscheidungen
@@ -107,5 +112,11 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Themenwünsche für Fragen: alle Wettbewerbe (Bundesliga/Pokal, Nationalmannschaft, Europapokal, ausländische Ligen), dazu 2./3. Liga, Frauenfußball, Transfers/Trainer, Stadien/Geschichte. Ganze Geschichte gleichmäßig. Kein Lieblingsverein bevorzugt.
 - 2026-12-17: Auftrag erweitert (Auftraggeber): richtiges Hauptmenü wie bei der Konkurrenz. Solo-Modus = Tagesaufgabe (5 Fragen, je eine Antwort, Punkte nach Seltenheit, Vergleich in der Gruppe). Tütchen mit Aussehen für die Figur und zufälligen Sammelkarten. Spielerpass mit Stufen, nur durchs Spielen, ohne Geld (Bezahlen bräuchte Stripe, Impressum, Widerruf, Konten; später nur auf ausdrücklichen Wunsch). Lieblingsverein und Nationalteam: nur Name und Farben, keine Wappen.
 - 2026-12-17: Sammelkarten zeigen erfundene Kreisliga-Typen (Platzwart, ewiger Libero …), keine echten Spieler (Persönlichkeitsrechte, Regel „echte Namen nur in Fragen“). Stufen: Kreisliga, Bezirksliga, Landesliga, Legende.
-- 2026-12-17: Menü-Farben: Vereinsrot `#c62f2b` für den Hauptknopf, Stempelblau `#2c4f9e` für den Spielerpass; Leibchen-Gelb bleibt allein „du bist dran“. Kabine-Hintergrund `public/bg/kabine.jpg` (Higgsfield, 1 Credit; gesamt 5,5).
+- 2026-12-17: Menü-Farben: Vereinsrot `#c62f2b` für den Hauptknopf, Stempelblau `#2c4f9e` für den Spielerpass; Leibchen-Gelb bleibt allein „du bist dran“. Kabine-Hintergrund `src/assets/kabine.jpg` (Higgsfield, 1 Credit; gesamt 5,5).
 - 2026-12-17: Profil (Figur, Teams, Pass, Album) zunächst im Gerät (localStorage), keine Konten.
+- 2026-12-17: Menü-Look abgenommen („Look passt, einbauen“). Die Startseite ist jetzt das Hauptmenü; die alte Starttafel gibt es nur noch für Einladungslinks (`/r/CODE`).
+- 2026-12-17: Eigene Figur geht im `hallo` an den Server, der sie mit `pruefeAussehen` säubert und an alle weitergibt; wer mit geänderter Figur zurückkommt, wird neu verteilt.
+- 2026-12-17: Spielerpass: 200 Punkte je Stufe, 30 Stufen; Tagesaufgabe +100, Spiel zu Ende +50, Steilpass +10, doppelte Karte +20. Belohnungen: Stufe 3/6/…/30 ein Teil, 10 und 20 Legenden-Tütchen, sonst ein Tütchen. Neues Profil startet mit einem Tütchen.
+- 2026-12-17: Tütchen: 3 Karten, Kreisliga 62 / Bezirksliga 26 / Landesliga 9 / Legende 3 %; 30 % Chance, dass die dritte ein Tütchen-Teil ist; Legenden-Tütchen hat mindestens eine Landesliga-Karte.
+- 2026-12-17: Tagesaufgabe läuft im Handy (Fragen aus dem Datum gewürfelt, 30 s je Frage, Punkte = 100 + 100·log2(N) bei „etwa 1 von N“). „Ergebnis schicken“ teilt nur Punkte, nie Antworten. Vergleich in der Gruppe kommt mit der festen Gruppe (Etappe 5).
+- 2026-12-17: Menü-Höhenstufen über `visualViewport` als `data-hoehe` am Menü: „knapp“ unter 720 px (kleines iPhone), „eng“ unter 540 px (Tastatur offen). CSS-Media-Queries reichen nicht, weil iOS bei Tastatur nur den sichtbaren Ausschnitt verkleinert.

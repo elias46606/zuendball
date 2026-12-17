@@ -1,12 +1,13 @@
 // Nachrichten zwischen Server (bzw. Übungs-Spielleiter) und Handy. Das Handy bekommt nie den Knallzeitpunkt
 // und nie die Antwortliste – nur, was gerade passiert.
 import type { Stufe, Art } from './logik/typen';
+import type { Aussehen } from '../src/art/figure';
 
 export type Seltenheit = 'gewoehnlich' | 'selten' | 'extrem';
 export const seltenheit = (etwa1von: number): Seltenheit => (etwa1von >= 12 ? 'extrem' : etwa1von >= 5 ? 'selten' : 'gewoehnlich');
 
-export interface SpielerInfo { id: string; name: string; herzen: number; herzenMax: number; weg: boolean; figur: number; bot: boolean }
-export interface KabinenPlatz { id: string; name: string; figur: number; bot: boolean; verbunden: boolean; zuschauer: boolean }
+export interface SpielerInfo { id: string; name: string; herzen: number; herzenMax: number; weg: boolean; figur: number; bot: boolean; /** selbst gebaute Figur, sonst gilt figur */ aussehen?: Aussehen }
+export interface KabinenPlatz { id: string; name: string; figur: number; bot: boolean; verbunden: boolean; zuschauer: boolean; aussehen?: Aussehen }
 export type RaumPhase = 'kabine' | 'spiel' | 'ende';
 
 export type AnHandy =
@@ -28,7 +29,7 @@ export type AnHandy =
   | { t: 'ende'; sieger: string[]; spruch: string; spieler: SpielerInfo[] };
 
 export type VomHandy =
-  | { t: 'hallo'; name: string; token?: string }
+  | { t: 'hallo'; name: string; token?: string; aussehen?: Aussehen }
   | { t: 'bot' }
   | { t: 'botweg'; id: string }
   | { t: 'anpfiff' }

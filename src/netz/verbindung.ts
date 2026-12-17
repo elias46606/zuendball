@@ -1,4 +1,5 @@
 // Zwei Wege zum Raum: online über WebSocket zum Server, oder die Übungsrunde, die denselben Raum im Browser laufen lässt.
+import type { Aussehen } from '../art/figure';
 import { Raum, type Raus } from '../../shared/raum';
 import { FRAGEN, NAMEN } from '../../shared/daten';
 import type { AnHandy, VomHandy } from '../../shared/protokoll';
@@ -9,7 +10,7 @@ export interface Hoerer { nachricht(e: AnHandy): void; status(s: Status): void }
 export interface Verbindung { readonly online: boolean; readonly code: string; senden(m: VomHandy): void; schliessen(): void }
 
 /** Online: verbindet sich nach Funkloch, Sperre oder App-Wechsel selbst wieder und behält den Platz (Token je Raum). */
-export function online(code: string, name: () => string, h: Hoerer): Verbindung {
+export function online(code: string, name: () => string, h: Hoerer, aussehen?: () => Aussehen): Verbindung {
   const key = 'zb-platz-' + code;
   let ws: WebSocket | null = null;
   let aus = false, versuche = 0, da = false;
@@ -25,7 +26,7 @@ export function online(code: string, name: () => string, h: Hoerer): Verbindung 
     const s = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/api/raum/${code}`);
     ws = s;
     s.onopen = () => {
-      s.send(JSON.stringify({ t: 'hallo', name: name(), token: lies(key) ?? undefined } satisfies VomHandy));
+      s.send(JSON.stringify({ t: 'hallo', name: name(), token: lies(key) ?? undefined, aussehen: aussehen?.() } satisfies VomHandy));
       clearInterval(ping);
       ping = window.setInterval(() => { if (s.readyState === 1) s.send('ping'); }, 20_000);
     };
@@ -81,7 +82,7 @@ export function online(code: string, name: () => string, h: Hoerer): Verbindung 
 }
 
 /** Übungsrunde: derselbe Raum wie auf dem Server, nur im Browser, mit drei Bots und künstlicher Verzögerung. */
-export function uebung(name: string, h: Hoerer): Verbindung {
+export function uebung(name: string, h: Hoerer, aussehen?: Aussehen): Verbindung {
   const jetzt = () => Date.now();
   const raum = Raum.neu('UEBEN', (Math.random() * 2 ** 32) >>> 0, jetzt(), FRAGEN, NAMEN);
   let aus = false, timer = 0, ich = '';
@@ -101,7 +102,7 @@ export function uebung(name: string, h: Hoerer): Verbindung {
     const f = raum.frist();
     if (f !== undefined && !aus) timer = window.setTimeout(() => ab(raum.zeit(jetzt())), Math.max(0, f - jetzt()));
   };
-  const hallo = raum.hallo(name, undefined, jetzt());
+  const hallo = raum.hallo(name, undefined, jetzt(), aussehen);
   ich = hallo.id!;
   h.status('verbunden');
   ab(hallo.raus);

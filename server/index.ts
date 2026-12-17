@@ -1,6 +1,7 @@
 // Zündball-Server: Cloudflare Worker + ein Durable Object je Raum.
 // Der Worker verteilt nur: /api/neu macht einen Raum auf, /api/raum/CODE ist der WebSocket.
 // Alles andere ist die Seite (statische Dateien aus dist/).
+import { pruefeAussehen } from '../shared/aussehen';
 import { DurableObject } from 'cloudflare:workers';
 import { Raum, type Raus, type RaumStand } from '../shared/raum';
 import { FRAGEN, NAMEN } from '../shared/daten';
@@ -102,7 +103,7 @@ export class RaumDO extends DurableObject<Env> {
     let raus: Raus[];
     if (m.t === 'hallo') {
       if (anhang.id) return;
-      const r = this.raum.hallo(String(m.name ?? '').slice(0, 20), typeof m.token === 'string' ? m.token.slice(0, 64) : undefined, jetzt);
+      const r = this.raum.hallo(String(m.name ?? '').slice(0, 20), typeof m.token === 'string' ? m.token.slice(0, 64) : undefined, jetzt, pruefeAussehen(m.aussehen));
       if (!r.id) {
         ws.send(JSON.stringify(r.raus[0].e));
         ws.close(4009, 'voll');

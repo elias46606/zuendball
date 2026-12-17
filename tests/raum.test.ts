@@ -45,6 +45,26 @@ describe('Kabine', () => {
     geheim([...los, ...runde]);
   });
 
+  it('eigene Figur kommt bei allen an und wird beim Zurückkommen aktualisiert', () => {
+    const r = neu();
+    const figur = { haut: 2, haar: 'locken', haarFarbe: 1, bart: 'ohne', brille: 'rund', trikot: '#c62f2b', trikot2: '#1f2a44', muster: 'streifen', nummer: 23, hose: '#1f2a44', stutzen: '#c62f2b', schuhe: '#1a1a1a', statur: 'normal', groesse: 1 } as any;
+    const a = r.hallo('Eli', undefined, 0, figur);
+    const b = r.hallo('Mats', undefined, 10);
+    const kab = nur(b.raus, 'kabine').at(-1)!.e as Extract<AnHandy, { t: 'kabine' }>;
+    expect(kab.leute.find((l) => l.name === 'Eli')!.aussehen).toEqual(figur);
+    expect(kab.leute.find((l) => l.name === 'Mats')!.aussehen).toBeUndefined();
+    const los = r.nachricht(a.id!, { t: 'anpfiff' }, 30);
+    const an = nur(los, 'anpfiff')[0].e as Extract<AnHandy, { t: 'anpfiff' }>;
+    expect(an.spieler.find((s) => s.name === 'Eli')!.aussehen).toEqual(figur);
+    // Mit neuer Figur zurück (gleicher Token): neue Figur gilt
+    const neuFigur = { ...figur, nummer: 7 };
+    const token = (nur(a.raus, 'willkommen')[0].e as Extract<AnHandy, { t: 'willkommen' }>).token;
+    const zur = r.hallo('Eli', token, 40, neuFigur);
+    expect(zur.id).toBe(a.id);
+    const leute = nur(zur.raus, 'leute').at(-1)!.e as Extract<AnHandy, { t: 'leute' }>;
+    expect(leute.spieler.find((s) => s.name === 'Eli')!.aussehen!.nummer).toBe(7);
+  });
+
   it('gleicher Name bekommt eine Nummer, Figuren sind verschieden', () => {
     const r = neu();
     r.hallo('Eli', undefined, 0); r.hallo('eli', undefined, 0);

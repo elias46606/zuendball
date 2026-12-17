@@ -14,7 +14,7 @@
 .menue .rund { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--tafel); border: 3px solid var(--ol); box-shadow: 0 3px 0 var(--ol); padding: 0; }
 .menue .rund svg { width: 24px; height: 24px; }
 .menue .rund.zurueck { background: var(--papier); }
-.menue .seiten-titel { margin: 0; font: 400 26px 'Alfa Slab One', serif; color: var(--kreide); -webkit-text-stroke: 1.2px var(--ol); text-shadow: 0 3px 0 var(--ol); }
+.menue .seiten-titel { flex: 1; margin: 0; font: 400 26px 'Alfa Slab One', serif; color: var(--kreide); -webkit-text-stroke: 1.2px var(--ol); text-shadow: 0 3px 0 var(--ol); }
 .menue .platzhalter { width: 44px; }
 
 /* Spielerpass-Chip oben links */
@@ -205,3 +205,187 @@
 .karte .neu-zettel { top: -10px; left: auto; right: -8px; transform: rotate(8deg); }
 .tuete-fuss { margin-top: auto; padding-bottom: max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .tuete-fuss p { margin: 0 0 4px; color: #fff; font-size: 16px; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+
+/* ======================= Eingebaut (Etappe 4) ======================= */
+.menue-wurzel { z-index: 20; top: 0; bottom: auto; height: 100%; }
+.menue[hidden] { display: none !important; }
+.menue .rollen { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; margin: 0 -14px; padding: 0 14px 10px; -webkit-overflow-scrolling: touch; }
+.menue .ton-rund.aus svg path:last-child { opacity: .25; }
+.menue .ton-rund.aus { background: #5d6b52; }
+
+/* Start */
+.s-start .held-knopf { position: absolute; inset: 0 0 18px; background: none; border: 0; padding: 0; }
+.s-start .schild { cursor: pointer; z-index: 1; }
+.s-start .offline-hinweis, .menue-fehler { margin: 0; min-height: 0; color: #fff; font-size: 15px; font-weight: 700; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+.menue-fehler:empty { display: none; }
+.aushang p b { font-weight: 800; }
+.aushang-fuss span:empty { display: none; }
+.aushang-fuss .knopf { margin-left: auto; }
+.leiste .zahl.punkt { min-width: 16px; width: 16px; height: 16px; padding: 0; top: -4px; right: 14px; }
+
+/* Meldung (Stufe erreicht, gesperrt …) */
+.menue-meldung { position: absolute; left: 16px; right: 16px; top: max(64px, calc(env(safe-area-inset-top) + 56px)); z-index: 30; padding: 10px 14px; text-align: center;
+  font-size: 16px; font-weight: 800; color: #fff; background: var(--stempel); border: 3px solid var(--ol); border-radius: 10px; box-shadow: 0 4px 0 var(--ol);
+  opacity: 0; transform: translateY(-10px) rotate(-1deg); transition: opacity .25s, transform .25s; pointer-events: none; }
+.menue-meldung.an { opacity: 1; transform: rotate(-1deg); }
+
+/* Overlays: Name, Teamwahl, Karte groß */
+.blatt-overlay { position: absolute; inset: 0; z-index: 25; display: flex; align-items: flex-end; justify-content: center; background: rgba(20,14,8,.55); padding: 12px; }
+.name-blatt { width: 100%; max-width: 380px; margin-bottom: auto; margin-top: 18%; padding: 16px; background: var(--papier); border: 3px solid var(--ol); border-radius: 12px; box-shadow: 0 6px 0 var(--ol); display: flex; flex-direction: column; gap: 12px; }
+.name-blatt h2 { margin: 0; font: 400 24px 'Alfa Slab One', serif; color: var(--tafel); }
+.name-blatt input, .name-zeile input { height: 52px; padding: 0 14px; font: 800 21px var(--text); color: var(--ol); background: #fff; border: 3px solid var(--ol); border-radius: 12px; outline: none; width: 100%; }
+.team-blatt { width: 100%; max-width: 420px; max-height: 86%; display: flex; flex-direction: column; background: var(--papier); border: 3px solid var(--ol); border-radius: 14px 14px 8px 8px; box-shadow: 0 6px 0 var(--ol); overflow: hidden; }
+.tb-kopf { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px 6px; }
+.tb-kopf h2 { margin: 0; font: 400 22px 'Alfa Slab One', serif; }
+.tb-kopf .rund { width: 40px; height: 40px; }
+.tb-kopf .rund svg { transform: rotate(-90deg); }
+.tb-suche { flex: none; margin: 0 12px 8px; height: 46px; padding: 0 12px; font: 700 18px var(--text); border: 2.5px solid var(--ol); border-radius: 10px; outline: none; background: #fff; color: var(--ol); }
+.tb-liste { overflow-y: auto; padding: 0 12px 12px; overscroll-behavior: contain; }
+.tb-liste h3 { margin: 10px 0 4px; font-size: 15px; font-weight: 800; color: #5a4a3e; }
+.team-zeile-wahl { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 0 10px; margin-bottom: 4px; text-align: left; font-size: 17px; font-weight: 800; background: #f4ecda; border: 2px solid rgba(43,27,20,.35); border-radius: 8px; }
+.team-zeile-wahl.an { border: 2.5px solid var(--tafel); background: var(--kreide); }
+.team-zeile-wahl.keiner { justify-content: center; color: #5a4a3e; margin-top: 8px; }
+.karte-overlay { align-items: center; flex-direction: column; gap: 14px; }
+.karte-gross { position: relative; width: 240px; height: 380px; }
+.karte-gross .karte { transform: scale(1.12); top: 20px; }
+.tipp-zu { color: #fff; font-size: 15px; font-weight: 700; margin: 0; }
+
+/* Spind */
+.blatt-inhalt { max-height: 46vh; overflow-y: auto; overscroll-behavior: contain; }
+.kacheln.vier { grid-template-columns: repeat(4, 1fr); margin-top: 8px; }
+.kacheln.fuenf { grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 8px; }
+.kacheln.drei { grid-template-columns: repeat(3, 1fr); margin-top: 8px; }
+.kacheln.fuenf .k-name { font-size: 15px; letter-spacing: -.02em; }
+.rumpf-ausschnitt { display: block; width: 100%; height: 62px; overflow: hidden; position: relative; }
+.rumpf-ausschnitt img { position: absolute; left: 50%; top: -58%; width: 135%; transform: translateX(-50%); }
+.ganz-ausschnitt { display: block; width: 100%; height: 92px; position: relative; overflow: hidden; }
+.ganz-ausschnitt img { position: absolute; left: 50%; top: 2px; height: 96%; transform: translateX(-50%); }
+.farben { flex-wrap: wrap; row-gap: 6px; }
+.farben .f-titel { width: 100%; }
+.farben .f-reihe { display: flex; flex-wrap: wrap; gap: 8px; }
+.farben button { position: relative; display: grid; place-items: center; }
+.farben button.zu { opacity: .55; }
+.farben button.zu svg { width: 18px; height: 20px; }
+.farben button.neu::after { content: ''; position: absolute; top: -4px; right: -4px; width: 12px; height: 12px; border-radius: 50%; background: var(--rot); border: 2px solid var(--ol); }
+.klein-hinweis.oben { margin: 0 0 8px; }
+.nummer-wahl { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 4px 0 10px; }
+.nummer-wahl .knopf { width: 56px; padding: 0; font-size: 28px; }
+.nummer-gross { min-width: 90px; text-align: center; font: 400 52px 'Alfa Slab One', serif; color: var(--tafel); }
+.nummer-schnell { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.nummer-schnell button { height: 42px; font: 400 18px 'Alfa Slab One', serif; background: #f4ecda; border: 2.5px solid var(--ol); border-radius: 8px; }
+.nummer-schnell button.an { background: var(--tafel); color: var(--kreide); }
+.name-zeile { display: grid; gap: 4px; margin-bottom: 12px; }
+.name-zeile input { height: 48px; font-size: 19px; }
+.team-wahl b.leer { color: #8a7a6a; font: 700 17px var(--text); }
+.trikot-schalter.aus { opacity: .5; }
+
+/* Spielerpass */
+.s-pass .stempelfelder { margin-bottom: 4px; }
+.feld .lohn-bild.rund-bild { width: 54px; height: 54px; border-radius: 50%; border: 2px solid var(--ol); background: #d9e3ea; }
+.feld .lohn-bild.kopf-ausschnitt img { width: 190%; top: -2px; }
+.feld .lohn-bild.rumpf-ausschnitt img { width: 180%; top: -62%; }
+.feld .lohn-bild.schuh { background: var(--c); }
+
+/* Album */
+.s-album .kopf, .s-album .album-kopf { position: relative; }
+.tueten-reihe { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 14px; }
+.tuete-knopf { display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 10px; text-align: left; background: var(--papier); border: 3px solid var(--ol); border-radius: 12px; box-shadow: 0 5px 0 var(--ol); }
+.tuete-knopf svg { width: 56px; height: 72px; flex: none; transform: rotate(-6deg); }
+.tuete-knopf b { display: block; font: 400 21px 'Alfa Slab One', serif; color: var(--rot); }
+.tuete-knopf.legende b { color: #9a6418; }
+.tuete-knopf small { display: block; font-size: 15px; font-weight: 700; color: #5a4a3e; }
+.album-hinweis { margin: 8px 0 12px; padding: 10px 12px; font-size: 16px; font-weight: 700; background: var(--papier); border: 2.5px solid var(--ol); border-radius: 8px; }
+.album-kopf { display: flex; justify-content: space-between; align-items: baseline; color: #fff; text-shadow: 0 2px 3px rgba(0,0,0,.7); margin-bottom: 8px; }
+.album-kopf h2 { margin: 0; font: 400 22px 'Alfa Slab One', serif; color: var(--kreide); -webkit-text-stroke: 1px var(--ol); }
+.album-kopf span { font-size: 16px; font-weight: 700; }
+.album-raster { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 10px; background: #2d6b3e; border: 3px solid var(--ol); border-radius: 8px; box-shadow: 0 5px 0 var(--ol); }
+.album-karte, .album-luecke { position: relative; height: 112px; border-radius: 6px; }
+.album-karte { padding: 0; display: flex; flex-direction: column; overflow: hidden; background: var(--papier); border: 2.5px solid var(--ol); --rand: #7d8f6c; box-shadow: inset 0 0 0 3px var(--rand); }
+.album-karte.bezirksliga { --rand: #3f6fb5; } .album-karte.landesliga { --rand: #c62f2b; } .album-karte.legende { --rand: #c8892a; background: #fff3d6; }
+.ak-bild { flex: 1; position: relative; overflow: hidden; margin: 5px 5px 0; background: linear-gradient(180deg, #cfe0ea, #b8d0a0); border-radius: 3px; }
+.ak-bild img { position: absolute; left: 50%; top: 0; width: 150%; transform: translateX(-50%); }
+.ak-name { padding: 2px 4px 4px; font-size: 15px; font-weight: 800; line-height: 1.05; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ak-nr { position: absolute; top: 6px; left: 7px; font: 400 15px 'Alfa Slab One', serif; color: var(--ol); text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
+.ak-mal { position: absolute; top: 5px; right: 6px; font-size: 15px; font-weight: 800; background: var(--papier); border: 1.5px solid var(--ol); border-radius: 4px; padding: 0 3px; line-height: 1.2; }
+.album-luecke { display: grid; place-items: center; border: 2.5px dashed rgba(245,231,184,.55); background: rgba(0,0,0,.12); }
+.album-luecke span { font: 400 22px 'Alfa Slab One', serif; color: rgba(245,231,184,.6); }
+.album-luecke.legende { border-color: rgba(230,180,90,.7); }
+
+/* Tütchen aufreißen und Karten aufdecken */
+.aufgerissen.reissen svg { animation: reissen .7s cubic-bezier(.3,1.4,.6,1) both; }
+@keyframes reissen { 0% { transform: translateY(160px) rotate(0) scale(1.4); } 30% { transform: translateY(160px) rotate(-6deg) scale(1.4); } 45% { transform: translateY(160px) rotate(6deg) scale(1.4); } 100% { transform: rotate(-8deg); } }
+.karte.aufdecken { animation: aufdecken .55s cubic-bezier(.3,1.3,.5,1) both; animation-delay: calc(.55s + var(--i) * .38s); }
+@keyframes aufdecken { from { opacity: 0; transform: translateY(-120px) scale(.3) rotate(0); } }
+.karte.links.aufdecken { --end: translate(-88px, 30px) rotate(-11deg) scale(.88); }
+.teil-karte .k-bild { display: grid; place-items: center; }
+.teil-karte .lohn-gross { width: 120px; height: 120px; border-radius: 50%; border: 3px solid var(--ol); background: #d9e3ea; position: relative; overflow: hidden; display: block; }
+.teil-karte .lohn-gross img { position: absolute; left: 50%; transform: translateX(-50%); width: 200%; top: -4px; }
+.teil-karte .lohn-gross.rumpf-ausschnitt img { top: -70%; width: 190%; }
+.teil-karte .lohn-gross.schuh { width: 120px; height: 60px; border-radius: 10px 44px 18px 10px; background: var(--c); }
+.teil-karte { --rand: var(--stempel); }
+
+/* Tagesaufgabe: spielen */
+.s-tag.spielt { background-position: center 30%; }
+.s-tag .kopf .tag-stand { flex: 1; font: 400 20px 'Alfa Slab One', serif; color: var(--kreide); -webkit-text-stroke: 1px var(--ol); text-shadow: 0 2px 0 var(--ol); }
+.s-tag .kopf .tag-punkte { min-width: 44px; text-align: right; font: 400 20px 'Alfa Slab One', serif; color: #fff; text-shadow: 0 2px 0 var(--ol); }
+.tag-tafel { margin-top: 6px; }
+.frage-hinweis { margin: 6px 0 0; font-size: 15px; color: #d9e8cf; font-weight: 700; }
+.tag-mitte { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; position: relative; }
+.tag-ball { height: min(150px, 60%); filter: drop-shadow(0 6px 0 rgba(0,0,0,.2)); }
+.tag-rueck { min-height: 0; max-width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; text-align: center; font-size: 17px; font-weight: 800; }
+.tag-rueck:empty { display: none; }
+.tag-rueck.fehler, .tag-rueck.frage-zurueck, .tag-rueck.treffer, .tag-rueck.vorbei { padding: 8px 14px; background: var(--papier); border: 3px solid var(--ol); border-radius: 10px; box-shadow: 0 4px 0 var(--ol); }
+.tag-rueck.fehler { color: #8b1d1a; background: #fff0ea; }
+.tag-rueck.treffer { flex-direction: column; gap: 0; transform: rotate(-1deg); animation: rein .3s ease-out; }
+.tag-rueck.treffer b { font: 400 24px 'Alfa Slab One', serif; }
+.tag-rueck.treffer span { font-size: 16px; }
+.tag-rueck.treffer em { font: 400 28px 'Alfa Slab One', serif; font-style: normal; color: var(--rot); }
+.tag-rueck.vorbei { flex-direction: column; }
+.tag-rueck.vorbei span { font-size: 16px; font-weight: 700; }
+.vorschlag-knopf { font: 800 17px var(--text); padding: 5px 12px; background: var(--kreide); border: 2.5px solid var(--ol); border-radius: 999px; box-shadow: 0 3px 0 var(--ol); }
+.tag-dock { padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+.tag-lunte { --rest: 1; }
+.tag-lunte .seil { right: calc((1 - var(--rest)) * 100%); transition: right .25s linear; }
+.tag-lunte .asche { left: calc(var(--rest) * 100%); transition: left .25s linear; }
+.tag-lunte .glut { left: calc(var(--rest) * 100%); transition: left .25s linear; animation: flackern .18s infinite alternate; }
+.s-tag .vorschlaege button { background: #fffdf6; color: var(--ol); border: 2.5px solid var(--ol); box-shadow: 0 3px 0 var(--ol); }
+.s-tag .eingabe input { background: #fffdf6; color: var(--ol); border: 3px solid var(--ol); box-shadow: 0 4px 0 var(--ol); }
+.s-tag .eingabe .schuss { font-family: 'Alfa Slab One', serif; color: #fff; background: var(--tafel); border: 3px solid var(--ol); box-shadow: 0 4px 0 var(--ol); }
+.s-tag .eingabe.wackeln { animation: wackeln .3s; }
+[data-hoehe=eng].s-tag.spielt .tag-ball { display: none; }
+[data-hoehe=eng].s-tag.spielt .frage-text { font-size: 22px; }
+[data-hoehe=eng].s-tag.spielt .kopf { min-height: 40px; }
+[data-hoehe=eng].s-tag.spielt .kopf .rund { width: 38px; height: 38px; }
+[data-hoehe=eng] .tag-rueck.treffer { flex-direction: row; flex-wrap: nowrap; align-items: baseline; gap: 10px; }
+[data-hoehe=eng] .tag-rueck.treffer b { font-size: 20px; }
+[data-hoehe=eng] .tag-rueck.treffer em { font-size: 22px; }
+.aushang.gross { margin-top: 30px; padding: 16px; }
+.aushang.gross .knopf { margin-top: 6px; }
+.bogen.rein { animation: bogenRein .5s cubic-bezier(.3,1.3,.5,1) both; }
+@keyframes bogenRein { from { transform: translateY(40px) rotate(-4deg); opacity: 0; } }
+.b-antwort.nichts { color: #8a7a6a; font-weight: 700; font-style: italic; }
+.gruppe.verlauf li::before { content: none; }
+.tag-hinweis { margin: 14px 4px 0; color: #fff; font-size: 16px; font-weight: 700; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+@media (prefers-reduced-motion: reduce) { .menue *, .menue *::before, .menue *::after { animation: none !important; transition: none !important; } }
+
+/* Niedrige Bildschirme (kleine Handys, Tastatur offen): Tütchen-Karten kleiner, damit der Knopf frei bleibt */
+[data-hoehe=eng] .aufgerissen { display: none; }
+[data-hoehe=eng] .faecher { height: 200px; }
+[data-hoehe=eng] .faecher .karte { top: -72px; }
+[data-hoehe=eng] .faecher .karte.mitte { transform: scale(.56); }
+[data-hoehe=eng] .faecher .karte.links { transform: translate(-70px, -6px) rotate(-11deg) scale(.48); }
+[data-hoehe=eng] .faecher .karte.rechts { transform: translate(70px, -6px) rotate(11deg) scale(.48); }
+[data-hoehe=eng] .karte-gross { transform: scale(.78); margin: -40px 0; }
+[data-hoehe=eng] .tipp-zu { display: none; }
+
+/* Start auf kleinen Handys: Figur darf schrumpfen, Leiste bleibt sichtbar */
+.s-start .held { flex: 1 1 238px; min-height: 120px; max-height: 238px; height: auto; }
+.s-start .held .ich { height: 90%; }
+.s-start .held .ball-held { height: 50%; }
+[data-hoehe=knapp].s-start .titel { font-size: 40px; }
+[data-hoehe=knapp].s-start .aushang .erklaer { display: none; }
+[data-hoehe=knapp].s-start .aushang { margin-top: 12px; }
+[data-hoehe=knapp].s-start .aushang-fuss { margin-top: 4px; }
+/* Tastatur offen (Code tippen): nur Code-Zeile und Knöpfe */
+[data-hoehe=eng].s-start .titel, [data-hoehe=eng].s-start .held, [data-hoehe=eng].s-start .aushang { display: none; }
+[data-hoehe=eng].s-start .spielen { margin-top: 8px; }

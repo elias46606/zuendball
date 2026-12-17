@@ -2,6 +2,7 @@
 // Läuft auf dem Server (Durable Object) und genauso im Browser für die Übungsrunde.
 // Keine Timer: Wer den Raum benutzt, fragt frist() und ruft zur Zeit zeit(jetzt) auf.
 // Der ganze Zustand ist reines JSON (stand()), damit der Server zwischendurch schlafen kann.
+import type { Aussehen } from '../src/art/figure';
 import type { Frage, Namen } from './logik/typen';
 import { baueIndex, type Index } from './logik/erkennen';
 import { neuesSpiel, starteRunde, antworte, nimmAntwort, tick, naechsteRunde, lebende, setzeWeg, type Zustand, type Ereignis } from './logik/runde';
@@ -19,7 +20,7 @@ export const ANPFIFF_PAUSE = 1400;
 export const AUFRAEUMEN = 6 * 3600_000; // leerer Raum verschwindet
 
 export interface Platz {
-  id: string; name: string; figur: number; bot: boolean;
+  id: string; name: string; figur: number; bot: boolean; aussehen?: Aussehen;
   token?: string; verbunden: boolean; wegSeit?: number;
   profil?: BotProfil;
   /** kam während eines Spiels dazu, spielt ab dem nächsten */
@@ -73,17 +74,18 @@ export class Raum {
   // ---------- Kabine ----------
 
   /** Jemand meldet sich (neu oder mit Token zurück). */
-  hallo(name: string, token: string | undefined, jetzt: number): { id?: string; raus: Raus[] } {
+  hallo(name: string, token: string | undefined, jetzt: number, aussehen?: Aussehen): { id?: string; raus: Raus[] } {
     this.s.aktivUm = jetzt;
     const raus: Raus[] = [...this.zeit(jetzt)];
     const alt = token ? this.s.plaetze.find((p) => !p.bot && p.token === token) : undefined;
     if (alt) {
       alt.verbunden = true; alt.wegSeit = undefined;
+      const neueFigur = !!aussehen && JSON.stringify(aussehen) !== JSON.stringify(alt.aussehen);
+      if (aussehen) alt.aussehen = aussehen;
       const sp = this.s.spiel;
-      if (this.s.phase === 'spiel' && sp && sp.z.spieler.some((x) => x.id === alt.id && x.weg)) {
-        sp.z = setzeWeg(sp.z, alt.id, false, jetzt);
-        raus.push({ an: ALLE, ausser: alt.id, e: { t: 'leute', spieler: this.info() } });
-      }
+      const warWeg = this.s.phase === 'spiel' && sp && sp.z.spieler.some((x) => x.id === alt.id && x.weg);
+      if (warWeg) sp!.z = setzeWeg(sp!.z, alt.id, false, jetzt);
+      if (this.s.phase === 'spiel' && (warWeg || neueFigur)) raus.push({ an: ALLE, ausser: alt.id, e: { t: 'leute', spieler: this.info() } });
       if (!this.chefDa()) this.s.chef = alt.id;
       raus.push({ an: alt.id, e: { t: 'willkommen', id: alt.id, token: alt.token!, code: this.s.code } });
       raus.push(this.kabine());
@@ -96,7 +98,7 @@ export class Raum {
     const id = 'p' + this.s.naechsteId++;
     const neuerToken = Array.from({ length: 4 }, () => Math.floor(this.r() * 2 ** 32).toString(36)).join('');
     this.s.plaetze.push({
-      id, name: this.freierName(name), figur: this.freieFigur(), bot: false, token: neuerToken, verbunden: true,
+      id, name: this.freierName(name), figur: this.freieFigur(), bot: false, token: neuerToken, verbunden: true, aussehen,
       zuschauer: this.s.phase === 'spiel',
     });
     if (!this.chefDa()) this.s.chef = id;
@@ -466,13 +468,13 @@ export class Raum {
     if (!sp) return [];
     return sp.z.spieler.map((s) => {
       const p = this.platz(s.id);
-      return { id: s.id, name: s.name, herzen: s.herzen, herzenMax: sp.herzenStart, weg: s.weg, figur: p?.figur ?? 0, bot: !!p?.bot };
+      return { id: s.id, name: s.name, herzen: s.herzen, herzenMax: sp.herzenStart, weg: s.weg, figur: p?.figur ?? 0, bot: !!p?.bot, aussehen: p?.aussehen };
     });
   }
 
   private kabine(): Raus {
     const sp = this.s.spiel;
-    const leute: KabinenPlatz[] = this.s.plaetze.map((p) => ({ id: p.id, name: p.name, figur: p.figur, bot: p.bot, verbunden: p.verbunden, zuschauer: p.zuschauer }));
+    const leute: KabinenPlatz[] = this.s.plaetze.map((p) => ({ id: p.id, name: p.name, figur: p.figur, bot: p.bot, verbunden: p.verbunden, zuschauer: p.zuschauer, aussehen: p.aussehen }));
     return { an: ALLE, e: { t: 'kabine', code: this.s.code, phase: this.s.phase, chef: this.s.chef, leute,
       stand: this.s.phase === 'spiel' && sp ? { runde: sp.z.runde, von: sp.fragen.length } : undefined } };
   }

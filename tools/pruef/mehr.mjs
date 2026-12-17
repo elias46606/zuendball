@@ -21,11 +21,17 @@ async function neu(typ, name, hoehe) {
   return { b, p, name, i: Math.floor(Math.random() * RATEN.length) };
 }
 const A = await neu('chromium', 'A', 844), B = await neu('webkit', 'B', 844), C = await neu('chromium', 'C', 400);
+// A hat schon einen Namen und baut sich im Spind eine eigene Figur (Locken, Nummer 23); die soll bei B und C ankommen
+await A.p.addInitScript(() => { if (!localStorage.getItem('zb-name')) localStorage.setItem('zb-name', 'Eli'); });
 await A.p.goto(BASIS + '/');
-await A.p.waitForSelector('.online-wahl:not([hidden])');
+await A.p.waitForSelector('[data-freunde]');
+await A.p.click('[data-geh="spind"]');
+await A.p.click('[data-setze="haar"][data-wert="locken"]');
+await A.p.click('[data-reiter="Nummer"]');
+await A.p.click('[data-setze="nummer"][data-wert="23"]');
+await A.p.click('[data-geh="start"]');
 await foto(A.p, 'A-start');
-await A.p.fill('#spitzname', 'Eli');
-await A.p.click('.aufmachen');
+await A.p.click('[data-freunde]');
 await A.p.waitForSelector('.kabine:not([hidden])');
 const code = await A.p.textContent('.k-code');
 console.log('Code', code);
@@ -36,11 +42,11 @@ await B.p.fill('#spitzname', 'Mats');
 await B.p.click('.kabine-rein');
 await B.p.waitForSelector('.kabine:not([hidden])');
 await B.p.click('.k-bereit');
+await C.p.addInitScript(() => { if (!localStorage.getItem('zb-name')) localStorage.setItem('zb-name', 'Jo'); });
 await C.p.goto(BASIS + '/');
-await C.p.waitForSelector('.online-wahl:not([hidden])');
-await C.p.fill('#spitzname', 'Jo');
-await C.p.fill('#code-feld', code.toLowerCase());
-await C.p.click('.rein');
+await C.p.waitForSelector('[data-freunde]');
+await C.p.fill('[data-code]', code.toLowerCase());
+await C.p.click('[data-rein]');
 await C.p.waitForSelector('.kabine:not([hidden])');
 await C.p.click('.k-bereit');
 await A.p.click('.bot-dazu');
@@ -89,5 +95,11 @@ await A.p.click('.nochmal');
 await A.p.waitForTimeout(800);
 await foto(A.p, 'A-zurueck-kabine');
 console.log('B auf Platz nach Neuladen:', await B.p.evaluate(() => window.zb.ich), '| A sieht Leute:', (await A.p.textContent('.k-leute'))?.replace(/\s+/g, ' '));
+// Spielerpass: wer bis zum Ende dabei war, hat +50 (plus 10 je Steilpass)
+for (const s of alle) {
+  const pk = await s.p.evaluate(() => JSON.parse(localStorage.getItem('zb-profil') || '{}').punkte ?? 0);
+  console.log(`${s.name} Pass-Punkte: ${pk}`);
+  if (pk < 50) fehler.push(`${s.name}: Spiel zu Ende gab keine Pass-Punkte (${pk})`);
+}
 console.log(fehler.length ? 'FEHLER:\n' + fehler.join('\n') : 'keine Fehler');
 for (const s of alle) await s.b.close();
