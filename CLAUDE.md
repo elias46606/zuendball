@@ -38,18 +38,19 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - iPhone zuerst: Spielansicht muss bei 390×400 sichtbarer Fläche komplett funktionieren (`visualViewport`). Fokus beim Tipp auf „Bereit“ setzen und Feld das ganze Spiel aktiv lassen. Ton erst nach Tipp, alles Wichtige auch sichtbar. Kein Vibrieren einplanen. Nach Sperre/App-Wechsel automatisch wieder drin.
 - Fragen: Wikidata oder Listen mit zweiter Quelle abgeglichen, nichts aus dem Gedächtnis. Je Frage: Text, Stufe (Stammtisch/Kenner/Nerd), Antworten mit Schreibweisen, Stichtag, Quelle. Lieber weniger, dafür belegt. Rund 60 % Deutschland-Bezug.
 - Daten: nur Spitzname, Figur, Spielergebnisse. Keine Konten, kein Tracking, keine Werbung. Gruppen löschen sich nach 12 Monaten ohne Spiel.
-- Nicht bauen: Shop, Münzen, Kartenpakete, Glücksrad, Rangliste/Chat mit Fremden, App-Store-Version.
+- Nicht bauen: Shop, Münzen, Glücksrad, Rangliste/Chat mit Fremden, App-Store-Version, Bezahlen mit echtem Geld (vorerst). Tütchen mit Aussehen und Sammelkarten gibt es seit 2026-12-17, aber nur erspielt, nie gekauft.
 
 ## Etappen
 1. Look: drei Standbilder A/B/C, 390×844 und mit Tastatur. **STOPP: Auftraggeber wählt.**
 2. Ein perfekter Moment: eine Runde gegen Bots, alle Animationen und Ton, fünf Fragen. **STOPP: er spielt.**
 3. Online: Räume, Link, Kabine, Wiederverbinden, 2–10 Spieler. **STOPP: Test mit Freund auf zwei Handys.**
-4. Alles drumherum: Figur bauen, Bank, VAR, Ende, Spielbericht, alle Fragen, eigene Fragen.
+4. Alles drumherum: Hauptmenü (Spind mit Figur und Lieblingsteam, Tagesaufgabe, Spielerpass, Tütchen und Album), Bank, VAR, Ende, Spielbericht, alle Fragen, eigene Fragen. **STOPP: Menü-Look zeigen (`docs/etappe4/`).**
 5. Dranbleiben: feste Gruppe, ewige Tabelle, Titel. **STOPP vor dem Veröffentlichen.**
 
 ## Befehle
 - `npm run dev` – Vite auf http://127.0.0.1:5173 (`/stills.html?look=a|b|c&kb=0|1`, `/lab.html` Figuren, `/lab-ball.html` Ball)
 - `npm run stills` – rendert die Standbilder nach `docs/etappe1/`
+- `node tools/menue-bilder.mjs [ordner]` – rendert die Menü-Entwürfe (`/menue.html?s=start|spind|team|tag|pass|tuete`) nach `docs/etappe4/`
 - `npm test` – Vitest
 - `npm run typen` – Typprüfung (Seite und Server)
 - `npm run veroeffentlichen` – Einzeldatei bauen und mit `wrangler deploy` hochladen (nur mit Okay des Auftraggebers; hier mit `CLOUDFLARE_API_TOKEN=proxy-injected CLOUDFLARE_ACCOUNT_ID=3f41f92ae7a0bcda6f3798f0e504c091 WRANGLER_SEND_METRICS=false`, der echte Token kommt vom Proxy)
@@ -103,3 +104,8 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-16: Online auf Wunsch des Auftraggebers: https://zuendball.elihesse2008.workers.dev (Cloudflare Free, Worker „zuendball“).
 - 2026-12-16: Die Seite steckt als Einzeldatei im Worker (Text-Modul), nicht als Workers Assets: der Asset-Upload braucht einen eigenen Upload-Schlüssel, den der Proxy dieser Umgebung durch den API-Token ersetzt (401). Seite mit ETag + no-cache, damit Updates sofort ankommen.
 - 2026-12-17: Etappe 2 und 3 abgenommen: Test mit einem Freund auf zwei Handys über die echte Adresse, alles hat funktioniert. Stand in `main` übernommen.
+- 2026-12-17: Themenwünsche für Fragen: alle Wettbewerbe (Bundesliga/Pokal, Nationalmannschaft, Europapokal, ausländische Ligen), dazu 2./3. Liga, Frauenfußball, Transfers/Trainer, Stadien/Geschichte. Ganze Geschichte gleichmäßig. Kein Lieblingsverein bevorzugt.
+- 2026-12-17: Auftrag erweitert (Auftraggeber): richtiges Hauptmenü wie bei der Konkurrenz. Solo-Modus = Tagesaufgabe (5 Fragen, je eine Antwort, Punkte nach Seltenheit, Vergleich in der Gruppe). Tütchen mit Aussehen für die Figur und zufälligen Sammelkarten. Spielerpass mit Stufen, nur durchs Spielen, ohne Geld (Bezahlen bräuchte Stripe, Impressum, Widerruf, Konten; später nur auf ausdrücklichen Wunsch). Lieblingsverein und Nationalteam: nur Name und Farben, keine Wappen.
+- 2026-12-17: Sammelkarten zeigen erfundene Kreisliga-Typen (Platzwart, ewiger Libero …), keine echten Spieler (Persönlichkeitsrechte, Regel „echte Namen nur in Fragen“). Stufen: Kreisliga, Bezirksliga, Landesliga, Legende.
+- 2026-12-17: Menü-Farben: Vereinsrot `#c62f2b` für den Hauptknopf, Stempelblau `#2c4f9e` für den Spielerpass; Leibchen-Gelb bleibt allein „du bist dran“. Kabine-Hintergrund `public/bg/kabine.jpg` (Higgsfield, 1 Credit; gesamt 5,5).
+- 2026-12-17: Profil (Figur, Teams, Pass, Album) zunächst im Gerät (localStorage), keine Konten.
