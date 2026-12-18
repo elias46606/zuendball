@@ -109,18 +109,27 @@ export class TruppeDO extends DurableObject {
   constructor(ctx: DurableObjectState, env: unknown) {
     super(ctx, env as never);
     this.sql = ctx.storage.sql;
+  }
+
+  /** Tabellen erst beim Gründen anlegen: ein falsch getippter Code legt so nichts an. */
+  private tabellen() {
     this.sql.exec(`
       CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY, v TEXT);
       CREATE TABLE IF NOT EXISTS mitglied(h TEXT PRIMARY KEY, name TEXT, aussehen TEXT, seit INTEGER);
       CREATE TABLE IF NOT EXISTS tag(datum TEXT, h TEXT, punkte INTEGER, selten INTEGER, selten_name TEXT, PRIMARY KEY(datum, h));`);
   }
 
-  private code() { return this.sql.exec("SELECT v FROM meta WHERE k = 'code'").toArray()[0]?.v as string | undefined; }
+  /** Code der Truppe, undefined wenn es sie (noch oder nicht mehr) nicht gibt. */
+  private code(): string | undefined {
+    try { return this.sql.exec("SELECT v FROM meta WHERE k = 'code'").toArray()[0]?.v as string | undefined; } catch { return undefined; }
+  }
+  private async loeschen() { await this.ctx.storage.deleteAlarm(); await this.ctx.storage.deleteAll(); }
   private async lebt() { await this.ctx.storage.setAlarm(Date.now() + JAHR_MS); }
 
   /** Neue Truppe. false, wenn es den Code schon gibt. */
   async gruende(code: string, h: string, name: string, aussehen: Aussehen | null): Promise<boolean> {
     if (this.code()) return false;
+    this.tabellen();
     this.sql.exec("INSERT INTO meta(k, v) VALUES('code', ?)", code);
     this.sql.exec('INSERT INTO mitglied(h, name, aussehen, seit) VALUES(?, ?, ?, ?)', h, name, JSON.stringify(aussehen), Date.now());
     await this.lebt();
@@ -139,13 +148,15 @@ export class TruppeDO extends DurableObject {
 
   /** Austreten: Mitglied und seine Tage werden gelöscht. Letzter raus → Truppe weg. */
   async raus(h: string) {
+    if (!this.code()) return;
     this.sql.exec('DELETE FROM mitglied WHERE h = ?', h);
     this.sql.exec('DELETE FROM tag WHERE h = ?', h);
-    if (zahl(this.sql.exec('SELECT COUNT(*) AS n FROM mitglied').one().n) === 0) await this.ctx.storage.deleteAll();
+    if (zahl(this.sql.exec('SELECT COUNT(*) AS n FROM mitglied').one().n) === 0) await this.loeschen();
   }
 
   /** Tagesergebnis eines Mitglieds (Server hat es nachgerechnet). */
   async melde(h: string, name: string, aussehen: Aussehen | null, datum: string, punkte: number, selten: number, seltenName: string) {
+    if (!this.code()) return false;
     if (!this.sql.exec('SELECT 1 FROM mitglied WHERE h = ?', h).toArray().length) return false;
     this.sql.exec('UPDATE mitglied SET name = ?, aussehen = ? WHERE h = ?', name, JSON.stringify(aussehen), h);
     this.sql.exec('INSERT OR IGNORE INTO tag(datum, h, punkte, selten, selten_name) VALUES(?, ?, ?, ?, ?)', datum, h, punkte, selten, seltenName);
@@ -204,6 +215,6 @@ export class TruppeDO extends DurableObject {
 
   async alarm() {
     // Ein Jahr ohne Tagesaufgabe und ohne Beitritt: Truppe löschen
-    await this.ctx.storage.deleteAll();
+    await this.loeschen();
   }
 }
