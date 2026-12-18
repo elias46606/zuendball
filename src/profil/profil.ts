@@ -9,7 +9,9 @@ import {
   type Belohnung, type KartenStufe, type TeilArt, istFreiVonAnfang, TRIKOTFARBEN, SCHUHFARBEN,
 } from './katalog';
 
-export interface TagErgebnis { punkte: number; antworten: Array<{ frage: string; name?: string; etwa1von?: number; punkte: number }> }
+export interface TagAntwort { frage: string; name?: string; etwa1von?: number; punkte: number; id?: string; text?: string; idx?: number }
+/** welt: Platz in der weltweiten Liste, sobald der Server das Ergebnis nachgerechnet hat. */
+export interface TagErgebnis { punkte: number; antworten: TagAntwort[]; gemeldet?: boolean; welt?: { platz: number; von: number; prozent: number } }
 
 export interface Profil {
   v: 1;
@@ -29,6 +31,8 @@ export interface Profil {
   tage: Record<string, TagErgebnis>;
   /** zuletzt neu bekommene Teile, für den „neu“-Zettel im Spind */
   neu: string[];
+  /** Code der festen Gruppe (fünf Buchstaben) */
+  truppe: string | null;
 }
 
 /** Gewürfelte Startfigur nur aus Teilen, die man von Anfang an hat, damit in einer Gruppe nicht alle gleich aussehen. */
@@ -50,7 +54,7 @@ export function startFigur(r: () => number = Math.random): Aussehen {
 export function neuesProfil(name = '', r: () => number = Math.random): Profil {
   return {
     v: 1, name, aussehen: startFigur(r), verein: null, land: null, vereinsTrikot: false,
-    punkte: 0, frei: [], karten: {}, tueten: 1, legendenTueten: 0, tage: {}, neu: [],
+    punkte: 0, frei: [], karten: {}, tueten: 1, legendenTueten: 0, tage: {}, neu: [], truppe: null,
   };
 }
 
@@ -72,6 +76,7 @@ export function ladeProfil(roh: string | null, altName = ''): Profil {
     p.legendenTueten = Number.isInteger(x.legendenTueten) ? Math.max(0, x.legendenTueten!) : 0;
     p.tage = x.tage && typeof x.tage === 'object' ? x.tage : {};
     p.neu = Array.isArray(x.neu) ? x.neu.filter((s) => typeof s === 'string') : [];
+    p.truppe = typeof x.truppe === 'string' && /^[A-HJ-NP-Z]{5}$/.test(x.truppe) ? x.truppe : null;
   } catch { /* neues Profil */ }
   return p;
 }

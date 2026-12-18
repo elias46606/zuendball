@@ -76,3 +76,5 @@ export type VomHandy =
 /** Raumcodes: vier Buchstaben, ohne I und O (Verwechslung mit 1 und 0). */
 export const CODE_ZEICHEN = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 export const istCode = (s: string) => /^[A-HJ-NP-Z]{4}$/.test(s);
+/** Truppen-Code: fünf Buchstaben (anders als Raumcodes), Link /t/CODE */
+export const istTruppenCode = (s: string) => /^[A-HJ-NP-Z]{5}$/.test(s);

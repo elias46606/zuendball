@@ -1,28 +1,9 @@
-// Tagesaufgabe: jeden Tag dieselben fünf Fragen für alle (aus dem Datum gewürfelt). Punkte nach Seltenheit der Antwort.
-import type { Frage } from '../../shared/logik/typen';
-import { zufall } from '../../shared/logik/zufall';
+// Tagesaufgabe im Handy. Die Regeln (Fragen des Tages, Punkte) liegen in shared/tag.ts, weil der Server sie nachrechnet.
+export { FRAGEN_JE_TAG, SEKUNDEN_JE_FRAGE, punkteFuer, tagesFragen } from '../../shared/tag';
+import { tagBerlin } from '../../shared/tag';
 
-export const FRAGEN_JE_TAG = 5;
-export const SEKUNDEN_JE_FRAGE = 30;
-
-export function heute(d = new Date()): string {
-  const z = (n: number) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
-}
-
-/** Datum → Startwert für den Zufall (gleich für alle, die am selben Tag spielen). */
-const saat = (datum: string) => [...datum].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 2166136261);
-
-export function tagesFragen(datum: string, fragen: readonly Frage[]): Frage[] {
-  const r = zufall(saat(datum));
-  const l = [...fragen];
-  for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; }
-  const stufe = { stammtisch: 0, kenner: 1, nerd: 2 };
-  return l.slice(0, FRAGEN_JE_TAG).sort((a, b) => stufe[a.stufe] - stufe[b.stufe]);
-}
-
-/** Richtige Antwort: 100 Grundpunkte plus 100 je Verdopplung der Seltenheit („etwa 1 von 8“ → 400). */
-export const punkteFuer = (etwa1von: number) => 100 + Math.round(100 * Math.log2(Math.max(1, etwa1von)));
+/** Heutiger Tag der Tagesaufgabe (deutsche Zeit, gleich für alle). Mit d: dieser Zeitpunkt. */
+export const heute = (d = new Date()) => tagBerlin(d.getTime());
 
 export const tausender = (n: number) => n.toLocaleString('de-DE');
 

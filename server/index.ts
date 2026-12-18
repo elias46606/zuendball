@@ -5,7 +5,10 @@ import { pruefeAussehen } from '../shared/aussehen';
 import { DurableObject } from 'cloudflare:workers';
 import { Raum, type Raus, type RaumStand, type VarFund } from '../shared/raum';
 import { FRAGEN, NAMEN } from '../shared/daten';
-import { CODE_ZEICHEN, istCode, type VomHandy } from '../shared/protokoll';
+import { CODE_ZEICHEN, istCode, istTruppenCode, type VomHandy } from '../shared/protokoll';
+import { tabellenName, tagBerlin, tagDavor, tagesFragen, werteTag } from '../shared/tag';
+import { TruppeDO, WeltDO } from './tabelle';
+export { TruppeDO, WeltDO } from './tabelle';
 // Die ganze Seite als eine Datei (Bilder, Schriften, Skript eingebettet)
 import SEITE from '../dist-einzel/index.html';
 
@@ -18,12 +21,12 @@ async function etag() {
   return seitenTag;
 }
 
-interface Env { RAUM: DurableObjectNamespace<RaumDO> }
+interface Env { RAUM: DurableObjectNamespace<RaumDO>; WELT: DurableObjectNamespace<WeltDO>; TRUPPE: DurableObjectNamespace<TruppeDO> }
 
 const json = (x: unknown, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 
-function zufallsCode() {
-  const b = crypto.getRandomValues(new Uint8Array(4));
+function zufallsCode(n = 4) {
+  const b = crypto.getRandomValues(new Uint8Array(n));
   return Array.from(b, (x) => CODE_ZEICHEN[x % CODE_ZEICHEN.length]).join('');
 }
 
@@ -47,6 +50,10 @@ export default {
       if (req.headers.get('Upgrade')?.toLowerCase() !== 'websocket') return json({ fehler: 'WebSocket erwartet' }, 426);
       return env.RAUM.get(env.RAUM.idFromName(code)).fetch(req);
     }
+    if (url.pathname.startsWith('/api/tabelle/')) {
+      if (req.method !== 'POST') return json({ fehler: 'POST' }, 405);
+      return tabelle(url.pathname.slice(13), req, env);
+    }
     // Per VAR anerkannte Antworten aus allen Räumen (keine Namen von Spielern), zum Nachtragen in die Listen
     if (url.pathname === '/api/var') return json(await env.RAUM.get(env.RAUM.idFromName(SAMMLUNG)).varListe());
     if (url.pathname.startsWith('/api/')) return json({ fehler: 'unbekannt' }, 404);
@@ -58,6 +65,75 @@ export default {
     return new Response(req.method === 'HEAD' ? null : SEITE, { headers: kopf });
   },
 } satisfies ExportedHandler<Env>;
+
+// ---------- Bestenliste ----------
+
+const hex = async (s: string) => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s))), (b) => b.toString(16).padStart(2, '0')).join('');
+const FARBE = /^#[0-9a-f]{6}$/i;
+
+/** Alle Tabellen-Aufrufe: POST mit JSON, darin der Geräteschlüssel `ich` (der Server speichert nur seinen Hash). */
+async function tabelle(was: string, req: Request, env: Env): Promise<Response> {
+  const roh = await req.text();
+  if (roh.length > 8000) return json({ fehler: 'zu groß' }, 413);
+  let b: Record<string, unknown>;
+  try { b = JSON.parse(roh); } catch { return json({ fehler: 'JSON' }, 400); }
+  if (!b || typeof b !== 'object' || typeof b.ich !== 'string' || b.ich.length < 16 || b.ich.length > 64) return json({ fehler: 'Geräteschlüssel fehlt' }, 400);
+  const h = (await hex('zb-ich:' + b.ich)).slice(0, 32);
+  const name = tabellenName(b.name, 'Spieler ' + parseInt(h.slice(0, 4), 16) % 1000);
+  const aussehen = pruefeAussehen(b.aussehen) ?? null;
+  const schal = Array.isArray(b.schal) && b.schal.length === 2 && b.schal.every((f) => typeof f === 'string' && FARBE.test(f)) ? b.schal as [string, string] : null;
+  const code = typeof b.truppe === 'string' ? b.truppe.toUpperCase() : '';
+  const truppe = istTruppenCode(code) ? env.TRUPPE.get(env.TRUPPE.idFromName(code)) : null;
+  const welt = env.WELT.get(env.WELT.idFromName('welt'));
+  const heute = tagBerlin();
+
+  // Wer gründet oder beitritt, bringt sein Ergebnis von heute und gestern mit (sonst zählt der erste Tag nicht)
+  const mitbringen = async (t: DurableObjectStub<TruppeDO>) => {
+    for (const d of await welt.tageVon(h, tagDavor(heute))) await t.melde(h, name, aussehen, d.datum, d.punkte, d.selten, d.seltenName);
+  };
+  if (was === 'tag') {
+    // Heute oder gestern (wer kurz vor Mitternacht angefangen hat)
+    const datum = String(b.datum);
+    if (datum !== heute && datum !== tagDavor(heute)) return json({ fehler: 'Diese Tagesaufgabe ist vorbei.' }, 409);
+    const w = werteTag(datum, FRAGEN, NAMEN, b.antworten);
+    if ('fehler' in w) return json({ fehler: w.fehler === 'fragen' ? 'Die Seite ist nicht mehr aktuell. Bitte neu laden.' : 'Ergebnis unvollständig.' }, 409);
+    const ip = (await hex(heute + (req.headers.get('cf-connecting-ip') ?? 'lokal'))).slice(0, 16);
+    // Seltenste Antwort des Tages (für den Seltenheits-Wimpel der Truppe)
+    const fr = tagesFragen(datum, FRAGEN);
+    let sel = 0, selName = '';
+    w.antworten.forEach((a, i) => { if (a && a.etwa1von > sel) { sel = a.etwa1von; selName = fr[i].antworten[a.idx].name; } });
+    const erg = await welt.melde(h, name, schal, datum, w.punkte, ip, sel, selName);
+    if ('fehler' in erg) return json(erg, 429);
+    if (truppe && !erg.doppelt) {
+      try { await truppe.melde(h, name, aussehen, datum, w.punkte, sel, selName); } catch { /* Truppe gerade nicht erreichbar */ }
+    }
+    return json({ ...erg, punkte: w.punkte, antworten: w.antworten });
+  }
+  if (was === 'welt') return json(await welt.liste(b.art === 'ewig' ? 'ewig' : 'heute', heute, h));
+  if (was === 'truppe-neu') {
+    for (let i = 0; i < 8; i++) {
+      const c = zufallsCode(5);
+      const neu = env.TRUPPE.get(env.TRUPPE.idFromName(c));
+      if (await neu.gruende(c, h, name, aussehen)) { await mitbringen(neu); return json({ code: c }); }
+    }
+    return json({ fehler: 'Gerade kein Code frei. Gleich nochmal.' }, 503);
+  }
+  if (was === 'vitrine') return json({ welt: await welt.ich(h, heute), truppe: truppe ? await truppe.meine(h, heute) : null });
+  if (!truppe) return json({ fehler: 'Den Truppen-Code gibt es nicht.' }, 404);
+  if (was === 'truppe-rein') {
+    const r = await truppe.rein(h, name, aussehen);
+    if (r === 'unbekannt') return json({ fehler: 'Diese Truppe gibt es nicht (mehr).' }, 404);
+    if (r === 'voll') return json({ fehler: 'Die Truppe ist voll.' }, 409);
+    await mitbringen(truppe);
+    return json(await truppe.stand(h, heute));
+  }
+  if (was === 'truppe') {
+    const st = await truppe.stand(h, heute);
+    return st ? json(st) : json({ fehler: 'Diese Truppe gibt es nicht (mehr).' }, 404);
+  }
+  if (was === 'truppe-raus') { await truppe.raus(h); return json({ ok: true }); }
+  return json({ fehler: 'unbekannt' }, 404);
+}
 
 interface Anhang { id?: string }
 /** Name des Durable Objects, das die VAR-Funde sammelt (kein gültiger Raumcode). */

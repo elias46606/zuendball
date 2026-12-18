@@ -10,7 +10,7 @@ import {
 } from '../profil/katalog';
 import {
   bisNaechste, istFrei, kartenAnzahl, ladeProfil, oeffneTuete, punkteDazu, spielAussehen, stufe, stufenAnteil,
-  type Aufstieg, type Profil, type TuetenInhalt,
+  type Aufstieg, type Profil, type TagAntwort, type TagErgebnis, type TuetenInhalt,
 } from '../profil/profil';
 import { FRAGEN_JE_TAG, SEKUNDEN_JE_FRAGE, heute, punkteFuer, tagesFragen, tausender, teilText } from '../profil/tag';
 import { FRAGEN, NAMEN } from '../../shared/daten';
@@ -22,8 +22,11 @@ import { ladeEigene, speichereEigene } from '../profil/eigene';
 import { pruefeEigene, zerlegeAntworten } from '../../shared/eigene';
 import { EIGENE_MAX, type EigeneFrage } from '../../shared/protokoll';
 import kabineBild from '../assets/kabine.jpg';
+import * as T from '../netz/tabelle';
+import { istTruppenCode } from '../../shared/protokoll';
+import { monatName } from '../../shared/tag';
 
-export type Seite = 'start' | 'spind' | 'pass' | 'album' | 'tuete' | 'tag' | 'eigene';
+export type Seite = 'start' | 'spind' | 'pass' | 'album' | 'tuete' | 'tag' | 'eigene' | 'tabelle';
 export interface Aktionen {
   /** Raum aufmachen (im Tipp aufrufen: setzt den Fokus fürs Eingabefeld) */
   freunde(): void;
@@ -91,9 +94,9 @@ export function zeige(s: Seite, merken = true) {
   seite = s;
   wurzel.hidden = false;
   wurzel.className = `menue-wurzel look-a menue s-${s === 'tuete' ? 'tuete' : s}`;
-  wurzel.style.setProperty('--bild', s === 'spind' || s === 'tuete' || s === 'album' ? `url(${kabineBild})` : `url(${platzUrl})`);
+  wurzel.style.setProperty('--bild', s === 'spind' || s === 'tuete' || s === 'album' || s === 'tabelle' ? `url(${kabineBild})` : `url(${platzUrl})`);
   if (s !== 'eigene') eigeneOffen = null;
-  ({ start, spind, pass, album, tuete: album, tag, eigene })[s]();
+  ({ start, spind, pass, album, tuete: album, tag, eigene, tabelle })[s]();
   if (meldungen.length) zeigeMeldung(meldungen.splice(0).join(' · '));
 }
 export function verstecke() { beendeTag(); wurzel.hidden = true; }
@@ -104,10 +107,11 @@ function zurueck() { if (history.state?.menue) history.back(); else zeige('start
 
 // ---------- kleine Bausteine ----------
 
-const nav = (aktiv: 'spind' | 'spielen' | 'album') => `
-<nav class="leiste">
+const nav = (aktiv: 'spind' | 'spielen' | 'album' | 'tabelle') => `
+<nav class="leiste vier">
   <button type="button" data-geh="spind" class="${aktiv === 'spind' ? 'an' : ''}"><span class="zeichen">${Z.buegel()}</span>Spind${P.neu.length ? '<b class="zahl punkt"></b>' : ''}</button>
   <button type="button" data-geh="start" class="${aktiv === 'spielen' ? 'an' : ''}"><span class="zeichen ball"><img src="${ball(0, 0, 0.6)}" alt=""></span>Spielen</button>
+  <button type="button" data-geh="tabelle" class="${aktiv === 'tabelle' ? 'an' : ''}"><span class="zeichen">${Z.schaukasten()}</span>Tabelle</button>
   <button type="button" data-geh="album" class="${aktiv === 'album' ? 'an' : ''}"><span class="zeichen">${Z.album()}</span>Album${P.tueten + P.legendenTueten ? `<b class="zahl">${P.tueten + P.legendenTueten}</b>` : ''}</button>
 </nav>`;
 
@@ -191,7 +195,8 @@ export function fehlerAmStart(text: string) {
   if (f) f.textContent = text;
 }
 
-function namensBlatt() {
+/** danach: läuft, sobald der Name steht (z. B. Einladung in eine Truppe) */
+function namensBlatt(danach?: () => void) {
   if (wurzel.querySelector('.blatt-overlay')) return;
   const o = document.createElement('div');
   o.className = 'blatt-overlay';
@@ -206,7 +211,8 @@ function namensBlatt() {
     e.preventDefault();
     P.name = f.value.trim().slice(0, 14) || 'Neuling'; speichere();
     o.remove();
-    if (seite === 'start') zeige('start', false); else if (seite === 'spind') spind();
+    if (danach) danach();
+    else if (seite === 'start') zeige('start', false); else if (seite === 'spind') spind();
   });
 }
 
@@ -485,7 +491,9 @@ function karteGross(nr: number) {
 
 interface TagLauf {
   datum: string; fragen: Frage[]; nr: number; idx: Index | null; seit: number; timer: number;
-  antworten: Array<{ frage: string; name?: string; etwa1von?: number; punkte: number }>; fertig: boolean; vorschlag?: string;
+  antworten: TagAntwort[]; fertig: boolean; vorschlag?: string;
+  /** zuletzt getippter Text (für den Server: er prüft, ob der Text die gewählte Antwort trifft) */
+  letzte: string;
 }
 let lauf: TagLauf | null = null;
 const vIndex = new Map<Art, VorschlagIndex>();
@@ -496,7 +504,7 @@ function beendeTag() { if (lauf) { clearInterval(lauf.timer); lauf = null; } }
 function tag() {
   const datum = heute();
   const erg = P.tage[datum];
-  if (erg && !lauf) return tagErgebnis(datum, erg);
+  if (erg && !lauf) { void meldeTagErgebnis(datum); return tagErgebnis(datum, erg); }
   if (!lauf) {
     wurzel.innerHTML = `${kopf('Tagesaufgabe')}<section class="aushang gross"><h2>Gleich geht’s los</h2><p>Fünf Fragen, je ${SEKUNDEN_JE_FRAGE} Sekunden. Eine richtige Antwort reicht, je seltener, desto mehr Punkte. Falsche Versuche kosten nur Zeit.</p><button type="button" class="knopf haupt" data-tag-los>Anstoß</button></section>`;
     return;
@@ -510,7 +518,7 @@ function starteTag() {
   if (P.tage[datum]) { zeige('tag'); return; }
   beendeTag();
   const fragen = tagesFragen(datum, FRAGEN);
-  lauf = { datum, fragen, nr: 0, idx: null, seit: 0, timer: 0, antworten: [], fertig: false };
+  lauf = { datum, fragen, nr: 0, idx: null, seit: 0, timer: 0, antworten: [], fertig: false, letzte: '' };
   if (seite !== 'tag') history.pushState({ menue: 'tag' }, '');
   seite = 'tag';
   wurzel.className = 'menue-wurzel look-a menue s-tag spielt';
@@ -575,6 +583,7 @@ function tagSchuss(text: string) {
   if (!l || l.fertig || !l.idx) return;
   const f = l.fragen[l.nr];
   const p = pruefe(l.idx, text, new Set());
+  if (p.art !== 'leer') l.letzte = text.slice(0, 80);
   const feld = wurzel.querySelector<HTMLInputElement>('[data-tag-feld]');
   const wackel = () => { const fo = wurzel.querySelector('.eingabe'); fo?.classList.remove('wackeln'); void (fo as HTMLElement)?.offsetWidth; fo?.classList.add('wackeln'); };
   if (p.art === 'richtig') return richtig(p.idx);
@@ -599,7 +608,7 @@ function richtig(i: number) {
   const l = lauf!;
   const a = l.fragen[l.nr].antworten[i];
   const pkt = punkteFuer(a.etwa_1_von);
-  l.antworten.push({ frage: l.fragen[l.nr].text, name: a.name, etwa1von: a.etwa_1_von, punkte: pkt });
+  l.antworten.push({ frage: l.fragen[l.nr].text, name: a.name, etwa1von: a.etwa_1_von, punkte: pkt, id: l.fragen[l.nr].id, text: l.letzte, idx: i });
   clearInterval(l.timer);
   a.etwa_1_von >= 5 ? TON.steil() : TON.richtig();
   rueck(`<b>${esc(a.name)}</b><span>etwa 1 von ${a.etwa_1_von}</span><em>+${pkt}</em>`, 'treffer');
@@ -614,7 +623,7 @@ function frageVorbei() {
   const l = lauf!;
   clearInterval(l.timer);
   const f = l.fragen[l.nr];
-  l.antworten.push({ frage: f.text, punkte: 0 });
+  l.antworten.push({ frage: f.text, punkte: 0, id: f.id });
   TON.knall();
   const beispiele = [...f.antworten].sort((a, b) => b.etwa_1_von - a.etwa_1_von).slice(0, 3).map((a) => esc(a.name)).join(', ');
   rueck(`<b>Abgepfiffen.</b><span>Gegangen wären z. B. ${beispiele}.</span><button type="button" class="knopf klein" data-tag-weiter>Weiter</button>`, 'vorbei');
@@ -637,9 +646,28 @@ function tagFertig() {
   (document.activeElement as HTMLElement | null)?.blur();
   tagErgebnis(l.datum, P.tage[l.datum], true);
   if (meldungen.length) zeigeMeldung(meldungen.splice(0).join(' · '));
+  void meldeTagErgebnis(l.datum);
 }
 
-function tagErgebnis(datum: string, erg: { punkte: number; antworten: TagLauf['antworten'] }, frisch = false) {
+/** Ergebnis an den Server (weltweite Liste, Truppe). Der Server rechnet nach; seine Punkte gelten für die Tabellen. */
+let meldetGerade = '';
+async function meldeTagErgebnis(datum: string) {
+  const e = P.tage[datum];
+  if (!mitServer || !e || e.gemeldet || meldetGerade === datum || e.antworten.some((a) => !a.id)) return;
+  meldetGerade = datum;
+  try {
+    const r = await T.meldeTag(ich(), datum, e.antworten.map((a) => (a.name && a.text != null && a.idx != null ? { id: a.id!, text: a.text, idx: a.idx } : null)));
+    e.gemeldet = true; e.welt = { platz: r.platz, von: r.von, prozent: r.prozent };
+    speichere();
+  } catch (err) {
+    // 409: Tag vorbei oder alte Seite – nicht ewig neu versuchen
+    if ((err as { status?: number }).status === 409) { e.gemeldet = true; speichere(); }
+  } finally { meldetGerade = ''; }
+  if (seite === 'tag' && !lauf && P.tage[datum]?.welt) tagErgebnis(datum, P.tage[datum]);
+  else if (seite === 'tabelle') tabelle();
+}
+
+function tagErgebnis(datum: string, erg: TagErgebnis, frisch = false) {
   wurzel.className = 'menue-wurzel look-a menue s-tag';
   const verlauf = Object.entries(P.tage).filter(([d]) => d !== datum).sort(([a], [b]) => (a < b ? 1 : -1)).slice(0, 4);
   wurzel.innerHTML = `
@@ -652,6 +680,8 @@ function tagErgebnis(datum: string, erg: { punkte: number; antworten: TagLauf['a
     </ol>
     <div class="bogen-summe"><span>Endstand</span><b>${tausender(erg.punkte)}</b></div>
   </section>
+  ${erg.welt ? `<button type="button" class="welt-platz" data-geh="tabelle" data-tab="welt"><span>Weltweit heute</span><b>${tausender(erg.welt.platz)}. von ${tausender(erg.welt.von)}</b><span>besser als ${erg.welt.prozent} %</span></button>`
+    : mitServer && !erg.gemeldet && erg.antworten.every((a) => a.id) ? '<p class="tag-hinweis">Wird für die Tabelle nachgerechnet …</p>' : ''}
   ${verlauf.length ? `<section class="gruppe verlauf"><h2>Deine letzten Tage</h2><ol>${verlauf.map(([d, e]) => `<li><span>${datumKurz(d)}</span><b>${tausender(e.punkte)}</b></li>`).join('')}</ol></section>`
     : `<p class="tag-hinweis">Morgen gibt’s fünf neue Fragen. Schick dein Ergebnis an die anderen, ohne Antworten zu verraten.</p>`}
   <div class="tag-knoepfe"><button type="button" class="knopf haupt" data-teilen-tag="${datum}">Ergebnis schicken</button></div>`;
@@ -671,6 +701,190 @@ async function teileTag(datum: string) {
     b.textContent = 'Kopieren ging nicht';
   }
   setTimeout(() => { b.textContent = 'Ergebnis schicken'; }, 2400);
+}
+
+// ---------- Tabelle: Truppe, Weltweit, Pokale ----------
+
+type TabReiter = 'truppe' | 'welt' | 'vitrine';
+let tabReiter: TabReiter = 'truppe';
+let weltArt: 'heute' | 'ewig' = 'heute';
+let tabLauf = 0;
+let raus = false;
+
+/** Was der Server über mich wissen darf: Spitzname, Figur, Schal-Farben, Truppe. */
+function ich(): T.Ich {
+  const t = teamNach(P.verein) ?? teamNach(P.land);
+  return { name: P.name, aussehen: spielAussehen(P), schal: t ? [t.f1, t.f2] : null, truppe: P.truppe };
+}
+
+const kopfKlein = (a: Aussehen | null) => a ? `<span class="t-kopf kopf-ausschnitt"><img src="${fig(a)}" alt=""></span>` : '<span class="t-kopf"></span>';
+const mini = (k: string) => `<i>${k === 'p' ? Z.pokal() : k === 's' ? Z.schale() : Z.wimpel('1', '#2c4f9e')}</i>`;
+const datumLang = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' });
+const kasten = (inhalt: string) => `<section class="kasten"><div class="aushang-blatt">${inhalt}</div><span class="glas"></span></section>`;
+
+function tabelle() {
+  raus = false;
+  const nr = ++tabLauf;
+  const reiter = `<div class="t-reiter" role="tablist">${([['truppe', 'Unsere Truppe'], ['welt', 'Weltweit'], ['vitrine', 'Pokale']] as const)
+    .map(([k, n]) => `<button type="button" role="tab" aria-selected="${tabReiter === k}" class="${tabReiter === k ? 'an' : ''}" data-tab="${k}">${n}</button>`).join('')}</div>`;
+  const rechts = tabReiter === 'truppe' && P.truppe && mitServer ? '<button type="button" class="knopf klein" data-einladen>Einladen</button>' : undefined;
+  wurzel.className = `menue-wurzel look-a menue s-tabelle${tabReiter === 'welt' ? ' s-welt' : tabReiter === 'vitrine' ? ' s-vitrine' : ''}`;
+  const rahmen = (inhalt: string) => `${kopf('Tabelle', rechts)}${reiter}<div class="rollen t-rollen">${inhalt}</div>${nav('tabelle')}`;
+  if (!mitServer) {
+    wurzel.innerHTML = rahmen(`<section class="aushang gross"><h2>Nur online</h2><p>Tabelle und Pokale gibt es über die Adresse des Spiels, nicht in dieser Datei.</p></section>`);
+    return;
+  }
+  if (tabReiter === 'truppe' && !P.truppe) { wurzel.innerHTML = rahmen(ohneTruppe()); return; }
+  wurzel.innerHTML = rahmen(`${tabReiter === 'welt' ? umschalter() : ''}${kasten('<p class="t-laedt">Wird geholt …</p>')}`);
+  const fertig = (html: string) => { if (nr === tabLauf && seite === 'tabelle') { wurzel.innerHTML = rahmen(html); } };
+  const fehler = (err: unknown) => {
+    const e = err as Error & { status?: number };
+    // Truppe gibt es nicht mehr (nach einem Jahr ohne Spiel gelöscht oder alle ausgetreten)
+    if (tabReiter === 'truppe' && e.status === 404) { P.truppe = null; speichere(); fertig(ohneTruppe('Eure Truppe gibt es nicht mehr. Gründet eine neue.')); return; }
+    fertig(`${tabReiter === 'welt' ? umschalter() : ''}${kasten(`<p class="t-laedt">${esc(e.message)}</p><button type="button" class="knopf klein" data-nochmal-laden>Nochmal</button>`)}`);
+  };
+  // Heutiges Ergebnis noch nicht beim Server? Erst melden, dann die Liste holen.
+  const vorher = P.tage[heute()] && !P.tage[heute()].gemeldet ? meldeTagErgebnis(heute()) : Promise.resolve();
+  vorher.then(() => {
+    if (tabReiter === 'truppe') return T.truppeStand(ich()).then((st) => fertig(truppeHTML(st)));
+    if (tabReiter === 'welt') return T.weltListe(ich(), weltArt).then((l) => fertig(umschalter() + weltHTML(l)));
+    return T.vitrine(ich()).then((v) => fertig(vitrineHTML(v)));
+  }).catch(fehler);
+}
+
+function ohneTruppe(meldung = '') {
+  return `<section class="aushang gross truppe-leer">
+    <span class="tesa l"></span><span class="tesa r"></span>
+    <h2>Eure Truppe</h2>
+    ${meldung ? `<p class="menue-fehler">${esc(meldung)}</p>` : ''}
+    <p>Eine feste Gruppe mit ewiger Tabelle: Jeder spielt die Tagesaufgabe, wann er will. Wer die Woche oder den Monat gewinnt, holt einen Pokal.</p>
+    <button type="button" class="knopf haupt" data-truppe-neu>Truppe gründen</button>
+    <form class="code-zeile" data-truppe-form><input data-truppen-code maxlength="5" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" enterkeyhint="go" placeholder="Code" aria-label="Truppen-Code"><button type="button" class="knopf neben" data-truppe-rein>Beitreten</button></form>
+    <p class="t-fehler menue-fehler" role="alert"></p>
+  </section>`;
+}
+
+function truppeHTML(st: T.TruppenStand) {
+  const zeilen = st.mitglieder.map((m, i) => `<tr class="${m.ich ? 'ich' : ''}"><td class="pl">${i + 1}.</td><td>${kopfKlein(m.aussehen)}</td>
+    <td class="l"><b>${esc(m.name)}</b><span class="t-pokale">${m.pokale.map(mini).join('')}</span></td><td>${m.tage}</td><td class="pkt">${tausender(m.punkte)}</td></tr>`).join('');
+  const fuss = st.woche ? `<span>Diese Woche führt <b>${esc(st.woche.name)}</b> mit ${tausender(st.woche.punkte)}.</span><span class="ab-stempel">${Z.stempel('KW ' + st.woche.kw, -9)}</span>`
+    : '<span>Diese Woche hat noch keiner gespielt.</span>';
+  const neu = st.neu ? `<section class="neuigkeit"><span class="nz-bild">${st.neu.art === 'woche' ? Z.pokal() : st.neu.art === 'monat' ? Z.schale() : Z.wimpel('1:' + (st.neu.selten ?? ''), '#2c4f9e')}</span><p>${
+    st.neu.art === 'woche' ? `<b>${esc(st.neu.name)}</b> holt den Wochenpokal (${st.neu.zeit}) mit ${tausender(st.neu.punkte)} Punkten.`
+    : st.neu.art === 'monat' ? `<b>${esc(st.neu.name)}</b> holt die Monatsschale (${st.neu.zeit}) mit ${tausender(st.neu.punkte)} Punkten.`
+    : `<b>${esc(st.neu.name)}</b> holt den Seltenheits-Wimpel (${st.neu.zeit}): ${esc(st.neu.antwort ?? '')}, etwa 1 von ${st.neu.selten}.`}</p></section>`
+    : st.mitglieder.length < 2 ? `<section class="neuigkeit"><span class="nz-bild">${Z.pokal(true)}</span><p>Noch allein hier. Tipp oben auf <b>Einladen</b> und schick den Link an die anderen.</p></section>`
+    : `<section class="neuigkeit"><span class="nz-bild">${Z.pokal(true)}</span><p>Der erste <b>Wochenpokal</b> wird nach dem Sonntag vergeben.</p></section>`;
+  return `${kasten(`<div class="ab-kopf"><b>Die Truppe</b><span>Ewige Tabelle · Tagesaufgabe</span></div>
+    <table class="ewig"><thead><tr><th>Pl.</th><th></th><th class="l">Name</th><th>Tage</th><th>Punkte</th></tr></thead><tbody>${zeilen}</tbody></table>
+    <div class="ab-fuss">${fuss}</div>`)}
+  ${neu}
+  <p class="t-code">Code <b>${esc(st.code)}</b> · <button type="button" class="leise-link" data-truppe-raus>Truppe verlassen</button></p>`;
+}
+
+const umschalter = () => `<div class="w-umschalter" role="tablist"><button type="button" role="tab" aria-selected="${weltArt === 'heute'}" class="${weltArt === 'heute' ? 'an' : ''}" data-welt-art="heute">Heute</button><button type="button" role="tab" aria-selected="${weltArt === 'ewig'}" class="${weltArt === 'ewig' ? 'an' : ''}" data-welt-art="ewig">Ewig</button></div>`;
+
+function weltHTML(l: T.WeltListe) {
+  const zeige = 10;
+  const zeile = (z: { name: string; schal: [string, string] | null; punkte: number; ich?: boolean }, platz: number) =>
+    `<li class="${z.ich ? 'ich' : ''}"><span class="pl">${tausender(platz)}.</span><span class="w-schal">${z.schal ? Z.schal(z.schal[0], z.schal[1]) : ''}</span><b>${esc(z.name)}</b><span class="pkt">${tausender(z.punkte)}</span></li>`;
+  // Platz bei Gleichstand: gleiche Punkte, gleicher Platz
+  let platz = 0, vorher = -1;
+  const oben = l.oben.slice(0, zeige).map((z, i) => { if (z.punkte !== vorher) { platz = i + 1; vorher = z.punkte; } return zeile(z, platz); }).join('');
+  const ichDrin = l.oben.slice(0, zeige).some((z) => z.ich);
+  const kopfZeile = l.art === 'heute' ? `${datumLang(l.datum)} · ${tausender(l.anzahl)} ${l.anzahl === 1 ? 'Spieler' : 'Spieler'}` : `Alle Tage · ${tausender(l.anzahl)} Spieler`;
+  const fuss = l.ich ? `<span>Du bist besser als <b>${l.prozent} %</b> ${l.art === 'heute' ? 'heute' : 'aller Spieler'}.</span>`
+    : `<span>${l.art === 'heute' ? 'Spiel die Tagesaufgabe, dann stehst du hier auch.' : 'Nach deiner ersten Tagesaufgabe stehst du hier auch.'}</span>${l.art === 'heute' && !P.tage[heute()] ? '<button type="button" class="knopf klein" data-tag-los>Anstoß</button>' : ''}`;
+  return `${kasten(`<div class="ab-kopf"><b>Tagesaufgabe weltweit</b><span>${kopfZeile}</span></div>
+    ${l.oben.length ? `<ol class="welt-liste">${oben}${l.ich && !ichDrin ? `<li class="luecke">…</li>${zeile(l.ich, l.ich.platz)}` : ''}</ol>` : '<p class="t-laedt">Heute hat noch keiner gespielt. Sei der Erste.</p>'}
+    <div class="ab-fuss">${fuss}</div>`)}
+  <p class="w-hinweis">Nur Spitznamen, keine Konten. Die Punkte rechnet der Server nach.</p>`;
+}
+
+function vitrineHTML(v: { welt: { serie: number; besteSerie: number; besterPlatz: number }; truppe: T.MeineTruppe | null }) {
+  const fach = (bild: string, titel: string, wer: string, leer: boolean, anzahl = 0) => `<div class="pokal-fach ${leer ? 'leer' : ''}">
+    <span class="pf-bild">${bild}${anzahl > 1 ? `<b class="pf-anzahl">×${anzahl}</b>` : ''}</span><span class="pf-schild"><b>${titel}</b><span>${wer}</span></span></div>`;
+  const t = v.truppe, w = v.welt;
+  const monat = monatName(heute());
+  const monatText = !t ? 'erst mit Truppe' : t.monat ? 'bester Monat der Truppe' : t.monatLaeuft ? `${monat} läuft` : 'bester Monat der Truppe';
+  const serie = (n: number) => w.besteSerie >= n ? `${n} Tage am Stück` : `noch ${n - w.serie} ${n - w.serie === 1 ? 'Tag' : 'Tage'}`;
+  let neu = '';
+  if (t?.monatLaeuft) {
+    const ende = new Date(+heute().slice(0, 4), +heute().slice(5, 7), 0).getDate();
+    neu = `<section class="neuigkeit"><span class="nz-bild">${Z.schale()}</span><p>Am ${ende}. ${monat} wird die <b>Monatsschale</b> vergeben. ${
+      t.monatLaeuft.ichVorn ? 'Du liegst vorn.' : `Du liegst ${tausender(t.monatLaeuft.rueckstand)} hinter ${esc(t.monatLaeuft.fuehrer)}.`}</p></section>`;
+  } else if (!t) neu = `<section class="neuigkeit"><span class="nz-bild">${Z.pokal(true)}</span><p>Wochenpokal und Monatsschale gibt es in einer <b>Truppe</b>. Gründe eine unter „Unsere Truppe“.</p></section>`;
+  return `<section class="vitrine">
+    <div class="regal">
+      ${fach(Z.pokal(!t?.woche), 'Wochenpokal', t ? 'beste Woche der Truppe' : 'erst mit Truppe', !t?.woche, t?.woche)}
+      ${fach(Z.schale(!t?.monat), 'Monatsschale', monatText, !t?.monat, t?.monat)}
+      ${fach(Z.wimpel(t?.selten ? '1:' + t.selten.selten : '?', '#2c4f9e', !t?.selten), 'Seltenheits-Wimpel', t?.selten ? `${esc(t.selten.name)}, ${t.selten.zeit.slice(0, 3)}.` : 'seltenste Antwort im Monat', !t?.selten)}
+    </div>
+    <div class="regal">
+      ${fach(Z.medaille('7', w.besteSerie < 7), 'Serie 7', serie(7), w.besteSerie < 7)}
+      ${fach(Z.medaille('30', w.besteSerie < 30), 'Serie 30', serie(30), w.besteSerie < 30)}
+      ${fach(Z.wimpel('Top 100', '#c62f2b', !(w.besterPlatz && w.besterPlatz <= 100)), 'Welt-Wimpel', w.besterPlatz && w.besterPlatz <= 100 ? `bester Platz: ${w.besterPlatz}.` : 'einmal Top 100 weltweit', !(w.besterPlatz && w.besterPlatz <= 100))}
+    </div>
+    <span class="glas"></span>
+  </section>
+  ${neu}`;
+}
+
+function truppeAktion(knopf: HTMLElement | null, tu: () => Promise<unknown>) {
+  if (!P.name) return namensBlatt(() => truppeAktion(knopf, tu));
+  if (knopf) (knopf as HTMLButtonElement).disabled = true;
+  tu().then(() => { tabReiter = 'truppe'; if (seite !== 'tabelle') zeige('tabelle'); else tabelle(); })
+    .catch((e: Error) => {
+      if (knopf) (knopf as HTMLButtonElement).disabled = false;
+      const f = wurzel.querySelector('.t-fehler'); if (f) f.textContent = e.message; else zeigeMeldung(e.message);
+    });
+}
+
+function truppeBeitreten() {
+  const f = wurzel.querySelector<HTMLInputElement>('[data-truppen-code]');
+  const c = f?.value.trim().toUpperCase() ?? '';
+  if (!istTruppenCode(c)) { const e = wurzel.querySelector('.t-fehler'); if (e) e.textContent = 'Der Truppen-Code hat fünf Buchstaben.'; f?.focus(); return; }
+  truppeAktion(wurzel.querySelector('[data-truppe-rein]'), () => T.truppeRein(ich(), c).then(() => { P.truppe = c; speichere(); }));
+}
+
+function truppeVerlassen(b: HTMLElement) {
+  if (!raus) { raus = true; b.textContent = 'Wirklich? Nochmal tippen'; return; }
+  T.truppeRaus(ich()).then(() => { P.truppe = null; speichere(); tabelle(); }).catch((e: Error) => zeigeMeldung(e.message));
+}
+
+async function ladeEin(b: HTMLElement) {
+  if (!P.truppe) return;
+  const link = `${location.origin}/t/${P.truppe}`;
+  const text = `Komm in unsere Zündball-Truppe (Code ${P.truppe}): ewige Tabelle für die Tagesaufgabe.`;
+  try {
+    if (navigator.share) { await navigator.share({ text, url: link }); return; }
+    await navigator.clipboard.writeText(`${text}\n${link}`);
+    b.textContent = 'Link kopiert';
+  } catch (err) {
+    if ((err as Error).name === 'AbortError') return;
+    b.textContent = P.truppe;
+  }
+  setTimeout(() => { b.textContent = 'Einladen'; }, 2400);
+}
+
+/** Aufgerufen über einen Einladungslink /t/CODE. */
+export function truppenEinladung(code: string) {
+  tabReiter = 'truppe';
+  zeige('tabelle', false);
+  if (P.truppe === code) return;
+  if (!P.name) return namensBlatt(() => { tabelle(); zeigeEinladung(code); });
+  zeigeEinladung(code);
+}
+
+function zeigeEinladung(code: string) {
+  const o = document.createElement('div');
+  o.className = 'blatt-overlay';
+  o.innerHTML = `<div class="name-blatt einladung-blatt" role="dialog" aria-label="Einladung">
+    <h2>Truppe ${esc(code)}</h2>
+    <p>${P.truppe ? `Du bist schon in Truppe ${esc(P.truppe)}. Wechseln? Deine Punkte dort bleiben dort.` : 'Du bist eingeladen. Rein in die ewige Tabelle?'}</p>
+    <button type="button" class="knopf haupt" data-einladung-ja="${esc(code)}">${P.truppe ? 'Wechseln' : 'Beitreten'}</button>
+    <button type="button" class="leise-link" data-einladung-nein>Nicht jetzt</button></div>`;
+  wurzel.appendChild(o);
 }
 
 // ---------- Eigene Fragen ----------
@@ -765,7 +979,7 @@ function klick(e: Event) {
   const el = z.closest<HTMLElement>('button, [data-karte]');
   if (!el || !wurzel.contains(el)) return;
   const d = el.dataset;
-  if (d.geh) { entsperren(); beendeTag(); offenesTuetchen = null; if (d.geh === 'start') { if (history.state?.menue) history.back(); else zeige('start', false); } else zeige(d.geh as Seite); return; }
+  if (d.geh) { entsperren(); beendeTag(); offenesTuetchen = null; if (d.tab) tabReiter = d.tab as TabReiter; if (d.geh === 'start') { if (history.state?.menue) history.back(); else zeige('start', false); } else zeige(d.geh as Seite); return; }
   if ('zurueck' in d) { beendeTag(); offenesTuetchen = null; if (seite === 'eigene' && eigeneOffen !== null) { eigeneOffen = null; eigene(); return; } zurueck(); return; }
   if (d.eigeneAuf) { eigeneOffen = Number(d.eigeneAuf); eigene(); return; }
   if ('eigeneNeu' in d) { eigeneOffen = -1; eigene(); return; }
@@ -790,10 +1004,20 @@ function klick(e: Event) {
   if (d.oeffne) { oeffne(d.oeffne === 'legende'); return; }
   if ('einkleben' in d) { offenesTuetchen = null; album(); return; }
   if (d.karte) { karteGross(Number(d.karte)); return; }
+  if (d.tab) { tabReiter = d.tab as TabReiter; tabelle(); return; }
+  if (d.weltArt) { weltArt = d.weltArt as 'heute' | 'ewig'; tabelle(); return; }
+  if ('truppeNeu' in d) { truppeAktion(el, () => T.truppeGruenden(ich()).then((r) => { P.truppe = r.code; speichere(); })); return; }
+  if ('truppeRein' in d) { truppeBeitreten(); return; }
+  if ('einladen' in d) { ladeEin(el); return; }
+  if ('truppeRaus' in d) { truppeVerlassen(el); return; }
+  if ('einladungJa' in d) { const c = d.einladungJa!; wurzel.querySelector('.blatt-overlay')?.remove(); truppeAktion(null, () => T.truppeRein(ich(), c).then(() => { P.truppe = c; speichere(); })); return; }
+  if ('einladungNein' in d) { wurzel.querySelector('.blatt-overlay')?.remove(); return; }
+  if ('nochmalLaden' in d) { tabelle(); return; }
 }
 
 function eingabe(e: Event) {
   const t = e.target as HTMLInputElement;
+  if (t.matches('[data-truppen-code]')) { t.value = t.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 5); return; }
   if (t.matches('[data-code]')) { t.value = t.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4); return; }
   if (t.matches('[data-vereinstrikot]')) { P.vereinsTrikot = t.checked; schreib('zb-vt-gefragt', '1'); speichere(); spind(); return; }
   if (t.matches('[data-e-text], [data-e-antw]')) { if (loeschenGefragt) { loeschenGefragt = false; const b = wurzel.querySelector('[data-eigene-loeschen]'); if (b) b.textContent = 'Löschen'; } eigeneStand(); return; }

@@ -1,4 +1,4 @@
-// Zündball: Seite und Server unter derselben Adresse. Ein Durable Object (SQLite) je Raum.
+// Zündball: Seite und Server unter derselben Adresse. Ein Durable Object (SQLite) je Raum, je Truppe und eins für die Weltliste.
 {
   "name": "zuendball",
   "main": "server/index.ts",
@@ -7,7 +7,12 @@
   "preview_urls": false,
   // Die Seite steckt als eine Datei im Server (dist-einzel/index.html, vorher `npm run einzeldatei`).
   "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": false }],
-  "durable_objects": { "bindings": [{ "name": "RAUM", "class_name": "RaumDO" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RaumDO"] }],
+  "durable_objects": { "bindings": [
+    { "name": "RAUM", "class_name": "RaumDO" },
+    { "name": "WELT", "class_name": "WeltDO" },
+    { "name": "TRUPPE", "class_name": "TruppeDO" }
+  ] },
+  // v2: Bestenliste (weltweite Tagesaufgabe, je Truppe ein Objekt)
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RaumDO"] }, { "tag": "v2", "new_sqlite_classes": ["WeltDO", "TruppeDO"] }],
   "observability": { "enabled": false }
 }

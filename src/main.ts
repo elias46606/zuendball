@@ -19,7 +19,7 @@ import { online, uebung, neuerRaum, serverDa, type Verbindung, type Status } fro
 import { TON, entsperren, setzeTon, tonAn } from './spiel/ton';
 import { FRAGEN, NAMEN } from '../shared/daten';
 import { baueVorschlagIndex, vorschlaege, type VorschlagIndex } from '../shared/logik/erkennen';
-import { seltenheit, istCode, REAKTIONEN, TREFFER_FUER_COMEBACK, type AnHandy, type SpielerInfo, type VomHandy, type EigeneFrage, type EigeneModus } from '../shared/protokoll';
+import { seltenheit, istCode, istTruppenCode, REAKTIONEN, TREFFER_FUER_COMEBACK, type AnHandy, type SpielerInfo, type VomHandy, type EigeneFrage, type EigeneModus } from '../shared/protokoll';
 import { ladeEigene, zumSchicken } from './profil/eigene';
 import { berichtBild } from './spiel/bericht';
 import type { Art } from '../shared/logik/typen';
@@ -665,6 +665,11 @@ const einladung = (() => {
   const c = m?.[1].toUpperCase();
   return c && istCode(c) ? c : '';
 })();
+// Einladung in eine Truppe (/t/CODE): nach der Server-Prüfung die Tabelle mit „Beitreten?“ zeigen
+const truppenEinladung = (() => {
+  const c = location.pathname.match(/^\/t\/([A-Za-z]{5})\/?$/)?.[1].toUpperCase();
+  return c && istTruppenCode(c) ? c : '';
+})();
 let mitServer = false, serverGeprueft = false;
 let einladungOffen = !!einladung;
 
@@ -763,7 +768,7 @@ Menue.setzePlatzBild(platzBild);
 Menue.init($('.menue-wurzel'), { freunde: aufmachen, code: (c) => { nimmName(); betrete(c); }, ueben });
 meinName = Menue.profil().name;
 zeigeStart();
-serverDa().then((ja) => { mitServer = ja; serverGeprueft = true; Menue.setzeServer(ja); if (einladungOffen) zeigeStart(); });
+serverDa().then((ja) => { mitServer = ja; serverGeprueft = true; Menue.setzeServer(ja); if (einladungOffen) zeigeStart(); else if (ja && truppenEinladung) Menue.truppenEinladung(truppenEinladung); });
 document.fonts.ready.then(() => Promise.all([
   document.fonts.load('800 16px "Atkinson Hyperlegible Next"'), document.fonts.load('24px "Alfa Slab One"'),
 ]));

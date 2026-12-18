@@ -495,3 +495,24 @@ table.ewig tr.ich td.l b { color: var(--rot); }
 .pf-schild b { font-size: 15px; font-weight: 800; line-height: 1.1; }
 .pf-schild span { font-size: 15px; font-weight: 500; line-height: 1.1; }
 .pokal-fach.leer .pf-schild { background: #6a5444; color: var(--kreide); border-color: #2b1b14; }
+
+/* Etappe 5: Zustände der Tabelle */
+.t-laedt { margin: 14px 4px; font-size: 17px; font-weight: 700; text-align: center; }
+.aushang-blatt .knopf.klein { display: block; margin: 0 auto 6px; }
+.truppe-leer { display: flex; flex-direction: column; gap: 10px; }
+.truppe-leer p { margin: 0; }
+.truppe-leer .code-zeile input { letter-spacing: .12em; }
+.t-code { flex: none; margin: 12px 4px 0; text-align: center; font-size: 15px; font-weight: 700; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.85); }
+.t-code b { letter-spacing: .12em; }
+.t-code .leise-link { color: #fff; font-size: 15px; }
+.welt-platz { flex: none; display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 10px; margin: 12px 0 0; padding: 8px 14px; text-align: left;
+  background: var(--papier); border: 3px solid var(--ol); border-radius: 12px; box-shadow: 0 4px 0 var(--ol); color: var(--ol); }
+.welt-platz span { font-size: 15px; font-weight: 700; color: #5a4a3e; }
+.welt-platz b { grid-row: span 2; align-self: center; font: 400 24px 'Alfa Slab One', serif; color: var(--stempel); }
+.einladung-blatt p { margin: 0 0 12px; font-size: 17px; }
+.einladung-blatt .leise-link { margin-top: 8px; }
+/* Inhalt der Tabelle rollt (kleines Handy, Tastatur offen); Reiter und Leiste bleiben stehen */
+.t-rollen { display: flex; flex-direction: column; padding-top: 4px; padding-bottom: 14px; }
+.t-rollen > .w-umschalter { align-self: center; }
+.truppe-leer .menue-fehler { margin: 0; color: var(--rot); text-shadow: none; font-weight: 800; }
+.truppe-leer .menue-fehler:empty { display: none; }
