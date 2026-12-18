@@ -8,6 +8,16 @@
 .frage-kopf .rechts { display: flex; align-items: center; gap: 8px; }
 .look-a .ton { font: 800 15px var(--text); color: #f5e7b8; background: transparent; border: 2px solid rgba(245,231,184,.6); border-radius: 6px; padding: 1px 8px; }
 .look-a .ton[aria-pressed="false"] { opacity: .75; text-decoration: line-through; }
+/* Zurück ins Hauptmenü: fest oben rechts in der Tafel (auch wenn die Kopfzeile bei offener Tastatur fehlt). Zweimal tippen. */
+.look-a .frage::after { display: none; }
+.raus-knopf { position: absolute; top: 3px; right: 3px; z-index: 2; height: 34px; min-width: 34px; padding: 0 5px; display: flex; align-items: center; justify-content: center; gap: 4px;
+  background: transparent; border: 2px solid rgba(245,231,184,.6); border-radius: 17px; color: #f5e7b8; font: 800 15px var(--text); cursor: pointer; }
+.raus-knopf svg { width: 20px; height: 20px; flex: none; }
+.raus-knopf span { display: none; white-space: nowrap; }
+.raus-knopf.sicher { background: #c62f2b; border-color: var(--ol); padding: 0 10px 0 7px; box-shadow: 0 2px 0 var(--ol); }
+.raus-knopf.sicher span { display: inline; }
+.frage-kopf .rechts { margin-right: 34px; }
+.mit-tastatur .frage-text { padding-right: 30px; }
 .genannt:empty { display: none; }
 .genannt span.neu { animation: rein .3s ease-out; }
 @keyframes rein { from { transform: scale(.4); opacity: 0; } }

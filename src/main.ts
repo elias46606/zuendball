@@ -738,10 +738,30 @@ function ueben(eigene?: EigeneFrage[]) {
 
 $('.kabine-rein').addEventListener('click', () => { nimmName(); betrete(einladung); });
 $('.zum-menue').addEventListener('click', () => { einladungOffen = false; zeigeStart(); });
-$('.menue-zurueck').addEventListener('click', () => {
+function zurueckInsMenue() {
   verb?.schliessen(); verb = null; imRaum = false; kab = null; ICH = ''; dabei = false; spielNr = -1;
   input.blur();
+  $('.ende').hidden = true;
+  app.classList.remove('abpfiff');
   zeigeStart();
+}
+$('.menue-zurueck').addEventListener('click', zurueckInsMenue);
+// Im Spiel: erster Tipp fragt „Raus?“, zweiter Tipp innerhalb von 3 s geht ins Hauptmenü (online: Platz wird sofort frei).
+const rausKnopf = $('.raus-knopf');
+let rausTimer = 0;
+rausKnopf.addEventListener('pointerdown', (e) => e.preventDefault()); // Eingabefeld behält den Fokus (iPhone-Tastatur bleibt offen)
+rausKnopf.addEventListener('click', () => {
+  if (!rausKnopf.classList.contains('sicher')) {
+    rausKnopf.classList.add('sicher');
+    rausKnopf.setAttribute('aria-label', 'Nochmal tippen: zurück ins Hauptmenü');
+    clearTimeout(rausTimer);
+    rausTimer = window.setTimeout(() => { rausKnopf.classList.remove('sicher'); rausKnopf.setAttribute('aria-label', 'Zurück ins Hauptmenü'); }, 3000);
+    return;
+  }
+  clearTimeout(rausTimer);
+  rausKnopf.classList.remove('sicher');
+  rausKnopf.setAttribute('aria-label', 'Zurück ins Hauptmenü');
+  zurueckInsMenue();
 });
 
 $('.nochmal').addEventListener('click', () => {
