@@ -36,7 +36,7 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - Spiellogik als reine Funktionen in eigenem Ordner, ohne Netz und Grafik, mit Tests.
 - Keine direkte Verbindung zwischen Handys.
 - iPhone zuerst: Spielansicht muss bei 390×400 sichtbarer Fläche komplett funktionieren (`visualViewport`). Fokus beim Tipp auf „Bereit“ setzen und Feld das ganze Spiel aktiv lassen. Ton erst nach Tipp, alles Wichtige auch sichtbar. Kein Vibrieren einplanen. Nach Sperre/App-Wechsel automatisch wieder drin.
-- Fragen: Wikidata oder Listen mit zweiter Quelle abgeglichen, nichts aus dem Gedächtnis. Je Frage: Text, Stufe (Stammtisch/Kenner/Nerd), Antworten mit Schreibweisen, Stichtag, Quelle. Lieber weniger, dafür belegt. Rund 60 % Deutschland-Bezug.
+- Fragen: Wikidata oder Listen mit zweiter Quelle abgeglichen, nichts aus dem Gedächtnis. Je Frage: Text, Stufe (Stammtisch/Kenner/Nerd), Antworten mit Schreibweisen, Stichtag, Quelle. Lieber weniger, dafür belegt. Rund 35–40 % Deutschland-Bezug (bis 2026-12-17: 60 %).
 - Daten: nur Spitzname, Figur, Spielergebnisse. Keine Konten, kein Tracking, keine Werbung. Gruppen löschen sich nach 12 Monaten ohne Spiel.
 - Nicht bauen: Shop, Münzen, Glücksrad, Rangliste/Chat mit Fremden, App-Store-Version, Bezahlen mit echtem Geld (vorerst). Tütchen mit Aussehen und Sammelkarten gibt es seit 2026-12-17, aber nur erspielt, nie gekauft.
 
@@ -76,7 +76,7 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - `server/index.ts` – Worker (`/api/neu`, `/api/raum/CODE` als WebSocket, sonst statische Seite) und `RaumDO` (Durable Object, SQLite, Hibernation, Alarm = nächste Frist); `wrangler.jsonc`
 - `src/netz/verbindung.ts` – online (WebSocket, Neuverbinden, Token je Raum in localStorage `zb-platz-CODE`) und Übung (Raum im Browser mit 3 Bots)
 - `shared/logik/` – reine Spiellogik mit Tests (`text`, `erkennen`, `lunte`, `runde`, `bots`, `simulation`); `shared/protokoll.ts` Nachrichten Server↔Handy; `shared/sprueche.ts` Sprüche
-- `data/fragen.json` (57 Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen je Art: person, verein, land, stadion), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/` (`katalog.py` Fragen, `baue_fragen.py` Abgleich, `quelle.py` Wikipedia/Wikidata mit Zwischenspeicher)
+- `data/fragen.json` (82 Fragen mit Quellen + Revision), `data/namen.json` (Vorschlags-Namen je Art: person, verein, land, stadion), `data/abweichungen.json` (Quellen-Widersprüche); erzeugt von `tools/daten/` (`katalog.py` Fragen, `baue_fragen.py` Abgleich, `quelle.py` Wikipedia/Wikidata mit Zwischenspeicher)
 - `src/main.ts` – HTML-Oberfläche und Ablauf (Start, Kabine, Spiel, Ende); `src/scene/Spiel.ts` – Phaser-Spielszene (ab 6 Leuten zwei Reihen + Seiten, mit Tastatur Zickzack)
 - `src/spiel/kader.ts` – zehn Trikots/Figuren, Platz-Nummer → Figur; `shared/bots.ts` – zehn Bot-Namen mit Profil; `src/spiel/ton.ts` WebAudio-Töne
 - `src/art/figure.ts` – Figur aus Teilen → SVG-Text (Posen: stehen, annehmen, passen, panik, jubeln, umfallen, bank; Ansicht vorne/hinten; Stil kreis/sticker/blech)
@@ -144,3 +144,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-17: Prüfmaß Spieldauer laut Auftrag: 1000 simulierte Spiele, Median bei 5 Spielern 6–12 min (zuletzt 6,6).
 
 - 2026-12-17: Ganze Etappe 4 online auf Wunsch des Auftraggebers („Alles online stellen“): Bank, VAR, Spielbericht, eigene Fragen. Commit 616f0b1, Worker-Version 9ce4d463.
+- 2026-12-18: Auftraggeber: „etwas zu Deutschland fokussiert, mehr internationale Fragen“. 25 neue internationale Fragen (Copa Libertadores/Sudamericana, Pokalsieger-Cup, Super Cup, Klub-WM, Premier-League-Vereine, Pokalsieger Spanien/Italien/Frankreich/Niederlande/Schottland, Meister Schottland/Belgien/Österreich/Türkei/Brasilien/Argentinien, Goldener Schuh, 30+ Champions-League-Tore, Afrikas/Südamerikas Fußballer des Jahres, EM-Gastgeber, Kader Frankreich 2018, Argentinien 2022, Portugal 2016). Jetzt 82 Fragen, 31 mit Deutschland-Bezug (38 %); Test prüft 30–45 %. Nicht genommen: Gold Cup, Konföderationen-Pokal, Asienmeister (zu wenige Antworten), Weltfußballerin (en-Liste nur bis 2009), Kader Spanien 2010/Brasilien 2002/Italien 2006 (keine de-Tabelle).

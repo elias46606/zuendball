@@ -133,6 +133,9 @@ NACHFOLGER = {
     'SC Wismut Karl-Marx-Stadt': 'FC Erzgebirge Aue',
     'Turbine Halle': 'Hallescher FC',
     'ASK Vorwärts Berlin': '1. FC Frankfurt',
+    # Belgien: de führt den heutigen Verein, en den damaligen
+    'Beerschot AC': 'K. Beerschot V.A.C.',
+    'FC Brüssel': 'R.W.D. Molenbeek (1909)',
     # Länder: de nennt den damaligen Staat
     'Kaiserreich Abessinien': 'Ethiopia national football team',
     'Volksrepublik Kongo': 'Congo national football team',

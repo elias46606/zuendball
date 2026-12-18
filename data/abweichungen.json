@@ -516,5 +516,257 @@
   "nur_a": [],
   "quelle_b": "Ballon d’Or féminin",
   "nur_b": []
+ },
+ {
+  "frage": "libertadores-sieger",
+  "quelle_a": "List of Copa Libertadores finals",
+  "nur_a": [],
+  "quelle_b": "Copa Libertadores",
+  "nur_b": []
+ },
+ {
+  "frage": "sudamericana-sieger",
+  "quelle_a": "Copa Sudamericana",
+  "nur_a": [],
+  "quelle_b": "Copa Sudamericana",
+  "nur_b": []
+ },
+ {
+  "frage": "pokalsieger-cup",
+  "quelle_a": "List of UEFA Cup Winners' Cup finals",
+  "nur_a": [
+   "Sporting CP"
+  ],
+  "quelle_b": "Europapokal der Pokalsieger (Fußball)",
+  "nur_b": []
+ },
+ {
+  "frage": "super-cup-sieger",
+  "quelle_a": "UEFA Super Cup",
+  "nur_a": [
+   "CSA Steaua București (football)"
+  ],
+  "quelle_b": "UEFA Super Cup",
+  "nur_b": [
+   "FCSB Bukarest"
+  ]
+ },
+ {
+  "frage": "klub-wm-sieger",
+  "quelle_a": "FIFA Club World Cup",
+  "nur_a": [],
+  "quelle_b": "FIFA-Klub-Weltmeisterschaft",
+  "nur_b": []
+ },
+ {
+  "frage": "pl-vereine",
+  "quelle_a": "All-time Premier League table",
+  "nur_a": [],
+  "quelle_b": "Ewige Tabelle der Premier League",
+  "nur_b": []
+ },
+ {
+  "frage": "copa-del-rey-sieger",
+  "quelle_a": "List of Copa del Rey finals",
+  "nur_a": [
+   "Club Ciclista de San Sebastián"
+  ],
+  "quelle_b": "Copa del Rey",
+  "nur_b": [
+   "UD Levante"
+  ]
+ },
+ {
+  "frage": "coppa-italia-sieger",
+  "quelle_a": "List of Coppa Italia finals",
+  "nur_a": [],
+  "quelle_b": "Coppa Italia",
+  "nur_b": []
+ },
+ {
+  "frage": "coupe-de-france-sieger",
+  "quelle_a": "List of Coupe de France finals",
+  "nur_a": [
+   "Toulouse FC (1937)",
+   "ÉF Nancy-Lorraine"
+  ],
+  "quelle_b": "Französischer Fußballpokal",
+  "nur_b": []
+ },
+ {
+  "frage": "knvb-pokal-sieger",
+  "quelle_a": "KNVB Cup",
+  "nur_a": [
+   "DSV Concordia",
+   "Quick 1888",
+   "RCH (football club)",
+   "VSV Velsen",
+   "Velocitas 1897"
+  ],
+  "quelle_b": "KNVB-Pokal",
+  "nur_b": []
+ },
+ {
+  "frage": "schottischer-pokal",
+  "quelle_a": "List of Scottish Cup finals",
+  "nur_a": [
+   "Airdrieonians F.C. (1878)"
+  ],
+  "quelle_b": "Scottish FA Cup",
+  "nur_b": [
+   "FC Airdrieonians"
+  ]
+ },
+ {
+  "frage": "schottische-meister",
+  "quelle_a": "List of Scottish football champions",
+  "nur_a": [],
+  "quelle_b": "Liste der schottischen Fußballmeister",
+  "nur_b": []
+ },
+ {
+  "frage": "belgische-meister",
+  "quelle_a": "List of Belgian football champions",
+  "nur_a": [
+   "Daring de Bruxelles",
+   "K.F.C. Rhodienne-Verrewinkel"
+  ],
+  "quelle_b": "Belgische Fußballmeisterschaft",
+  "nur_b": []
+ },
+ {
+  "frage": "oesterreichische-meister",
+  "quelle_a": "List of Austrian football champions",
+  "nur_a": [],
+  "quelle_b": "Österreichische Fußballmeisterschaft",
+  "nur_b": [
+   "FC Swarovski Tirol",
+   "FC Tirol Innsbruck",
+   "FC Wacker Innsbruck (2002)",
+   "SC Wacker Wien",
+   "SK Admira Wien"
+  ]
+ },
+ {
+  "frage": "tuerkische-meister",
+  "quelle_a": "List of Turkish football champions",
+  "nur_a": [
+   "Harp Okulu S.K."
+  ],
+  "quelle_b": "Liste der türkischen Fußballmeister",
+  "nur_b": [
+   "Millî Küme"
+  ]
+ },
+ {
+  "frage": "brasilianische-meister",
+  "quelle_a": "List of Brazilian football champions",
+  "nur_a": [],
+  "quelle_b": "Liste der brasilianischen Fußballmeister",
+  "nur_b": []
+ },
+ {
+  "frage": "argentinische-meister",
+  "quelle_a": "List of Argentine football champions",
+  "nur_a": [
+   "Alumni Athletic Club",
+   "Belgrano Athletic Club",
+   "Club Atlético Porteño",
+   "Estudiantil Porteño",
+   "Lomas Academy",
+   "Lomas Athletic Club",
+   "Old Caledonians Football Club",
+   "Sportivo Dock Sud",
+   "St. Andrew's Athletic Club"
+  ],
+  "quelle_b": "Liste der argentinischen Fußballmeister",
+  "nur_b": []
+ },
+ {
+  "frage": "goldener-schuh",
+  "quelle_a": "European Golden Shoe",
+  "nur_a": [],
+  "quelle_b": "Goldener Schuh (UEFA)",
+  "nur_b": []
+ },
+ {
+  "frage": "cl-30-tore",
+  "quelle_a": "List of UEFA Champions League top scorers",
+  "nur_a": [],
+  "quelle_b": "UEFA Champions League",
+  "nur_b": []
+ },
+ {
+  "frage": "afrikas-fussballer",
+  "quelle_a": "African Footballer of the Year",
+  "nur_a": [],
+  "quelle_b": "Afrikas Fußballer des Jahres",
+  "nur_b": []
+ },
+ {
+  "frage": "suedamerikas-fussballer",
+  "quelle_a": "South American Footballer of the Year + South American Footballer of the Year",
+  "nur_a": [
+   "Antonio Alzamendi",
+   "Bebeto",
+   "Gabi Zanotti",
+   "Linda Caicedo",
+   "Oscar Ruggeri",
+   "Priscila (footballer, born 2004)",
+   "Raí",
+   "Raúl Vicente Amarilla",
+   "Tamires"
+  ],
+  "quelle_b": "Südamerikas Fußballer des Jahres",
+  "nur_b": [
+   "Gabriel Batistuta"
+  ]
+ },
+ {
+  "frage": "em-gastgeber",
+  "quelle_a": "UEFA European Championship",
+  "nur_a": [
+   "Scotland",
+   "Socialist Federal Republic of Yugoslavia",
+   "Wales",
+   "West Germany"
+  ],
+  "quelle_b": "Fußball-Europameisterschaft",
+  "nur_b": [
+   "Dänische Fußballnationalmannschaft",
+   "Jugoslawien",
+   "Vereinigtes Königreich"
+  ]
+ },
+ {
+  "frage": "wm2018-frankreich",
+  "quelle_a": "2018 FIFA World Cup squads#France",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2018/Frankreich",
+  "nur_b": [
+   "Didier Deschamps",
+   "Guy Stéphan"
+  ]
+ },
+ {
+  "frage": "wm2022-argentinien",
+  "quelle_a": "2022 FIFA World Cup squads#Argentina",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022/Argentinien",
+  "nur_b": [
+   "Lionel Scaloni",
+   "Pablo Aimar",
+   "Roberto Ayala",
+   "Walter Samuel"
+  ]
+ },
+ {
+  "frage": "em2016-portugal",
+  "quelle_a": "UEFA Euro 2016 squads#Portugal",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2016/Portugal",
+  "nur_b": [
+   "Fernando Santos (Fußballtrainer)"
+  ]
  }
 ]

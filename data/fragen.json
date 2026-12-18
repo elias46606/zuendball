@@ -18663,5 +18663,9136 @@
     "etwa_1_von": 3
    }
   ]
+ },
+ {
+  "id": "libertadores-sieger",
+  "text": "Nenn einen Verein, der die Copa Libertadores gewonnen hat",
+  "stufe": "kenner",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Copa Libertadores finals",
+    "revision": 1388987558
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Copa Libertadores",
+    "revision": 272738054
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q15799",
+    "name": "River Plate",
+    "varianten": [
+     "Club Atlético River Plate",
+     "River",
+     "CA River Plate",
+     "River Plate Buenos Aires",
+     "C.A. River Plate",
+     "RiverPlate",
+     "CARP",
+     "C.A.R.P."
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.755,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q170703",
+    "name": "Boca Juniors",
+    "varianten": [
+     "Xeneizes",
+     "Boca Juniors Buenos Aires",
+     "CABJ",
+     "Club Atlético Boca Juniors",
+     "Club Atletico Boca Juniors",
+     "CA Boca Juniors"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.827,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q17479",
+    "name": "Flamengo Rio de Janeiro",
+    "varianten": [
+     "Clube de Regatas do Flamengo",
+     "Flamengo",
+     "CR Flamengo",
+     "C.R. Flamengo"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.898,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q207373",
+    "name": "CSD Colo-Colo",
+    "varianten": [
+     "Club Social y Deportivo Colo-Colo",
+     "Club Social y Deportivo Colo Colo",
+     "Colo Colo Santiago",
+     "Colo Colo de Santiago",
+     "CSD Colo Colo Santiago",
+     "CSD Colo-Colo Santiago",
+     "CSD Colo Colo"
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 0.929,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q35933",
+    "name": "Corinthians São Paulo",
+    "varianten": [
+     "S.C. Corinthians Paulista",
+     "Sport Club Corinthians Paulista",
+     "Corinthians Sao Paulo",
+     "SC Corinthians",
+     "SC Corinthians Paulista",
+     "Corinthians Paulista",
+     "SCCP",
+     "Corinthians"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q38568",
+    "name": "FC São Paulo",
+    "varianten": [
+     "São Paulo FC",
+     "São Paulo Futebol Clube"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.908,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q499616",
+    "name": "Nacional Montevideo",
+    "varianten": [
+     "Club Nacional de Football",
+     "Club Nacional de Fútbol",
+     "Club Nacional de Football Montevideo",
+     "Bolsos",
+     "Club Nacional de Futbol",
+     "Nacional",
+     "Club Nacional",
+     "Club Nacional de F.",
+     "Nacional de Football",
+     "C.N. de F.",
+     "C. Nacional de F.",
+     "Nacional of Montevideo",
+     "National Club of Football"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.755,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q80955",
+    "name": "FC Santos",
+    "varianten": [
+     "Santos F.C.",
+     "Santos FC",
+     "Santos Futebol Clube"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.745,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q80964",
+    "name": "Palmeiras São Paulo",
+    "varianten": [
+     "Sociedade Esportiva Palmeiras",
+     "SE Palmeiras",
+     "Società Palestra Italia",
+     "Palmeiras"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.735,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q16320",
+    "name": "Peñarol Montevideo",
+    "varianten": [
+     "Club Atlético Peñarol",
+     "CA Peñarol",
+     "C.A. Peñarol",
+     "Peñarol",
+     "Club Atletico Peñarol",
+     "Peñarol de Montevideo"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.622,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q214978",
+    "name": "CA Independiente",
+    "varianten": [
+     "Club Atlético Independiente",
+     "Independiente Buenos Aires",
+     "Independiente",
+     "Independiente de Avellaneda"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.592,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q221695",
+    "name": "Grêmio Porto Alegre",
+    "varianten": [
+     "Grêmio FBPA",
+     "Gremio FBPA",
+     "Gremio Foot-Ball Porto Alegrense",
+     "Grêmio Foot-Ball Porto Alegrense",
+     "FBPA",
+     "Grêmio",
+     "Grêmio FB Porto Alegrense",
+     "Gremio Porto Alegre",
+     "Grêmio FB Porto Alegre",
+     "Gremio",
+     "Grêmio Football Porto Alegrense",
+     "Grêmio F.B.P.A.",
+     "Gremio F.B.P.A.",
+     "G.F.B.P.A.",
+     "GFBPA"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.602,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80845",
+    "name": "Sport Club Internacional",
+    "varianten": [
+     "S.C. Internacional",
+     "Internacional",
+     "Internacional Porto Alegre",
+     "SC Internacional",
+     "S.C.I",
+     "SCI 1909",
+     "S.C.I 1909",
+     "SC Internacional Porto Alegre",
+     "SCI"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.602,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80958",
+    "name": "Botafogo FR",
+    "varianten": [
+     "Botafogo F.R.",
+     "Botafogo Rio de Janeiro",
+     "Botafogo FC",
+     "Botafogo de Futebol e Regatas"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.612,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80987",
+    "name": "Fluminense FC",
+    "varianten": [
+     "Fluminense F.C.",
+     "Fluminense Futebol Clube",
+     "Fluminense Football Club",
+     "Fluminense",
+     "Fluminense Rio de Janeiro"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.694,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q188277",
+    "name": "Cruzeiro Belo Horizonte",
+    "varianten": [
+     "Cruzeiro E.C.",
+     "Cruzeiro Esporte Clube",
+     "Cruzeiro EC"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.571,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q214940",
+    "name": "Estudiantes de La Plata",
+    "varianten": [
+     "Club Estudiantes de La Plata",
+     "Estudiantes",
+     "Estudiantes LP"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.531,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q215163",
+    "name": "CA Vélez Sársfield",
+    "varianten": [
+     "Club Atlético Vélez Sarsfield",
+     "Club Atlético Vélez Sársfield",
+     "CA Velez Sarsfield",
+     "Club Atletico Velez Sarsfield",
+     "Velez Sarsfield"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.52,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q218282",
+    "name": "Club Atlético San Lorenzo de Almagro",
+    "varianten": [
+     "San Lorenzo de Almagro",
+     "CA San Lorenzo",
+     "CA San Lorenzo de Almagro",
+     "San Lorenzo",
+     "CASLA"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.571,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q270995",
+    "name": "Atlético Mineiro",
+    "varianten": [
+     "Clube Atlético Mineiro",
+     "Atlético-MG",
+     "Atletico-MG",
+     "Clube Atletico Mineiro",
+     "Atletico Mineiro",
+     "Galo",
+     "CA Mineiro"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.582,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q276533",
+    "name": "Racing Club de Avellaneda",
+    "varianten": [
+     "Racing Club",
+     "Racing Club Avellaneda",
+     "RC Avellaneda",
+     "Racing Club Asociación Civil",
+     "Racing",
+     "Racing Avellaneda"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.561,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q5014111",
+    "name": "CR Vasco da Gama",
+    "varianten": [
+     "Club de Regatas Vasco da Gama",
+     "Clube de Regatas Vasco da Gama",
+     "Vasco da Gama",
+     "Vasco",
+     "CRVG",
+     "C.R. Vasco da Gama"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.531,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q220621",
+    "name": "Argentinos Juniors",
+    "varianten": [
+     "AA Argentinos Juniors",
+     "Argentinos Juniors Buenos Aires",
+     "Asociacion Atletica Argentinos Juniors"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q332605",
+    "name": "Atlético Nacional",
+    "varianten": [
+     "Nacional Medellin",
+     "Atletico Nacional",
+     "CD Atlético Nacional",
+     "Atlético Nacional Medellin"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q604589",
+    "name": "Club Olimpia",
+    "varianten": [
+     "Olimpia Asunción",
+     "Olimpia Asuncion",
+     "Club Olimpia Asunción"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q249643",
+    "name": "LDU Quito",
+    "varianten": [
+     "Liga Deportiva Universitaria de Quito",
+     "Liga de Quito",
+     "Liga Deportiva Universitaria",
+     "LDU",
+     "Rey de Copas Ecuatoriano"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.418,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q47533",
+    "name": "CD Once Caldas",
+    "varianten": [
+     "Once Caldas"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.367,
+    "etwa_1_von": 7
+   }
+  ]
+ },
+ {
+  "id": "sudamericana-sieger",
+  "text": "Nenn einen Verein, der die Copa Sudamericana gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "seit 2002",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "Copa Sudamericana",
+    "revision": 1389141097
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Copa Sudamericana",
+    "revision": 273008326
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q15799",
+    "name": "River Plate",
+    "varianten": [
+     "Club Atlético River Plate",
+     "River",
+     "CA River Plate",
+     "River Plate Buenos Aires",
+     "C.A. River Plate",
+     "RiverPlate",
+     "CARP",
+     "C.A.R.P."
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.831,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q170703",
+    "name": "Boca Juniors",
+    "varianten": [
+     "Xeneizes",
+     "Boca Juniors Buenos Aires",
+     "CABJ",
+     "Club Atlético Boca Juniors",
+     "Club Atletico Boca Juniors",
+     "CA Boca Juniors"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.91,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q38568",
+    "name": "FC São Paulo",
+    "varianten": [
+     "São Paulo FC",
+     "São Paulo Futebol Clube"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q214978",
+    "name": "CA Independiente",
+    "varianten": [
+     "Club Atlético Independiente",
+     "Independiente Buenos Aires",
+     "Independiente",
+     "Independiente de Avellaneda"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.652,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q218282",
+    "name": "Club Atlético San Lorenzo de Almagro",
+    "varianten": [
+     "San Lorenzo de Almagro",
+     "CA San Lorenzo",
+     "CA San Lorenzo de Almagro",
+     "San Lorenzo",
+     "CASLA"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.629,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q276533",
+    "name": "Racing Club de Avellaneda",
+    "varianten": [
+     "Racing Club",
+     "Racing Club Avellaneda",
+     "RC Avellaneda",
+     "Racing Club Asociación Civil",
+     "Racing",
+     "Racing Avellaneda"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.618,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80845",
+    "name": "Sport Club Internacional",
+    "varianten": [
+     "S.C. Internacional",
+     "Internacional",
+     "Internacional Porto Alegre",
+     "SC Internacional",
+     "S.C.I",
+     "SCI 1909",
+     "S.C.I 1909",
+     "SC Internacional Porto Alegre",
+     "SCI"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.663,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q506832",
+    "name": "Athletico Paranaense",
+    "varianten": [
+     "Club Athletico Paranaense",
+     "Club Atlético Paranaense"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.562,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q736937",
+    "name": "CF Pachuca",
+    "varianten": [
+     "Tuzas locas"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.528,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q249643",
+    "name": "LDU Quito",
+    "varianten": [
+     "Liga Deportiva Universitaria de Quito",
+     "Liga de Quito",
+     "Liga Deportiva Universitaria",
+     "LDU",
+     "Rey de Copas Ecuatoriano"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.461,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q2536715",
+    "name": "Chapecoense",
+    "varianten": [
+     "Associação Chapecoense de Futebol",
+     "ACF",
+     "Chape"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.472,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q324589",
+    "name": "CA Lanús",
+    "varianten": [
+     "Club Atlético Lanús",
+     "CA Lanus",
+     "Club Atletico Lanus",
+     "Club Lanus"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.472,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q737753",
+    "name": "Club Universidad de Chile",
+    "varianten": [
+     "CF Universidad de Chile",
+     "U de Chile"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q476836",
+    "name": "Arsenal Fútbol Club",
+    "varianten": [
+     "Arsenal de Sarandi",
+     "Arsenal da Sarandí",
+     "Arsenal F.C.",
+     "Arsenal Futbol Club"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1424072",
+    "name": "Independiente Santa Fe",
+    "varianten": [
+     "Club Independiente Santa Fe",
+     "Los Leones",
+     "El León",
+     "Rojo Bogotano",
+     "Albirojo",
+     "Albirojos",
+     "Rojiblanco",
+     "El Albirojo",
+     "Rojo Capitalino",
+     "Santa Fe",
+     "Rojiblancos"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.382,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q1024338",
+    "name": "CSD Defensa y Justicia",
+    "varianten": [
+     "Defensa y Justicia"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.326,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q249648",
+    "name": "Independiente del Valle",
+    "varianten": [
+     "Independiente",
+     "Independiente José Terán",
+     "C.S.D. Independiente del Valle",
+     "CSD Independiente del Valle"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.337,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q602482",
+    "name": "Club Sportivo Cienciano",
+    "varianten": [
+     "Cienciano",
+     "Cienciano del Cuzco"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   }
+  ]
+ },
+ {
+  "id": "pokalsieger-cup",
+  "text": "Nenn einen Sieger des Europapokals der Pokalsieger",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "1960/61 bis 1998/99",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of UEFA Cup Winners' Cup finals",
+    "revision": 1378911468
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Europapokal der Pokalsieger (Fußball)",
+    "revision": 272014873
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1422",
+    "name": "Juventus Turin",
+    "varianten": [
+     "Juventus FC",
+     "Juventus Football Club",
+     "JFC",
+     "Juve",
+     "Juventus",
+     "Juventus of Turin",
+     "Juventus F.C.",
+     "JuventusFC",
+     "J.F.C.",
+     "JuventusF.C.",
+     "JuventusFootballClub"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1543",
+    "name": "AC Milan",
+    "varianten": [
+     "A.C. Milan",
+     "Milan",
+     "Associazione Calcio Milan",
+     "A.C.M.",
+     "ACMilan",
+     "ACM",
+     "AC Mailand",
+     "Association Football Milan",
+     "A.C.Milan"
+    ],
+    "sprachversionen": 118,
+    "bekanntheit": 0.808,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q15789",
+    "name": "FC Bayern München",
+    "varianten": [
+     "FC Bayern Munich",
+     "FCB",
+     "Bayern München",
+     "FC Bayern",
+     "Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Munich",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich"
+    ],
+    "sprachversionen": 116,
+    "bekanntheit": 0.795,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q18656",
+    "name": "Manchester United",
+    "varianten": [
+     "Manchester United F.C.",
+     "Manchester United Football Club",
+     "Man United",
+     "United",
+     "Red Devils",
+     "ManU",
+     "Manchester United FC",
+     "Newton Heath FC",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "MUFC",
+     "Manchester Utd.",
+     "Man Utd",
+     "Man U"
+    ],
+    "sprachversionen": 138,
+    "bekanntheit": 0.945,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q50602",
+    "name": "Manchester City",
+    "varianten": [
+     "Manchester City F.C.",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ],
+    "sprachversionen": 110,
+    "bekanntheit": 0.753,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q7156",
+    "name": "FC Barcelona",
+    "varianten": [
+     "Barça",
+     "Barcelona",
+     "FCB",
+     "Futbol Club Barcelona",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona"
+    ],
+    "sprachversionen": 146,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9616",
+    "name": "FC Chelsea",
+    "varianten": [
+     "Chelsea F.C.",
+     "Chelsea Football Club",
+     "Chelsea London",
+     "The Blues",
+     "Chelsea FC",
+     "Chelsea",
+     "The Pensioners",
+     "CFC"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9617",
+    "name": "FC Arsenal",
+    "varianten": [
+     "Arsenal F.C.",
+     "Arsenal London",
+     "Arsenal Football Club",
+     "Arsenal",
+     "Arsenal FC",
+     "AFC",
+     "The Arsenal",
+     "The Ars",
+     "The Arsenal F.C.",
+     "The Arsenal FC",
+     "A.F.C."
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q10333",
+    "name": "FC Valencia",
+    "varianten": [
+     "Valencia CF",
+     "Valencia C.F.",
+     "Valencia Club de Fútbol",
+     "VCF",
+     "Valencia",
+     "Valencia Club de Futbol",
+     "Valencia Club de Fútbol team",
+     "Valencia Football Club",
+     "Valencia Club of Football",
+     "ValenciaCF",
+     "ValenciaC.F.",
+     "V.C.F."
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 0.623,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18741",
+    "name": "Tottenham Hotspur",
+    "varianten": [
+     "Tottenham Hotspur F.C.",
+     "Tottenham Hotspur Football Club",
+     "Tottenham Hotspur FC",
+     "Spurs",
+     "THFC",
+     "The Lilywhites",
+     "Tottenham",
+     "Hotspur"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.671,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2052",
+    "name": "AC Florenz",
+    "varianten": [
+     "ACF Fiorentina",
+     "Fiorentina",
+     "Associazione Calcio Fiorentina",
+     "A.C. Fiorentina",
+     "AC Fiorentina",
+     "A.C.F.",
+     "ACF",
+     "A.C.F. Fiorentina",
+     "A.C.F.Fiorentina",
+     "Florentia Viola"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.637,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2609",
+    "name": "Lazio Rom",
+    "varianten": [
+     "SS Lazio",
+     "Società Sportiva Lazio",
+     "Societa Sportiva Lazio",
+     "SSLazio",
+     "Lazio Sports Society",
+     "Sport Society Lazio",
+     "Sports Society Lazio",
+     "Lazio Sport Society",
+     "SSL",
+     "S.S.L.",
+     "S.S. Lazio",
+     "Lazio Calcio",
+     "S.S.Lazio"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.664,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q41420",
+    "name": "Borussia Dortmund",
+    "varianten": [
+     "Ballspielverein Borussia 09 Dortmund",
+     "BV 09 Borussia Dortmund",
+     "Ballspielverein Borussia Dortmund",
+     "BV Borussia 09 Dortmund",
+     "BVB 09",
+     "BVB Dortmund",
+     "BVB 09 Dortmund",
+     "Ballspiel-Verein Borussia 1909",
+     "BV Borussia Dortmund",
+     "BVB09",
+     "Borussia 09",
+     "BVB",
+     "Borussia Dortmund GmbH & Co. KGaA",
+     "Dortmund",
+     "Die Borussen",
+     "Die Schwarzgelben",
+     "The Black and Yellows"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.658,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q483020",
+    "name": "Paris Saint-Germain",
+    "varianten": [
+     "Paris Saint-Germain FC",
+     "FC Paris St. Germain",
+     "Paris St. Germain",
+     "Paris St.-Germain",
+     "PSG",
+     "Paris SG",
+     "Paris Saint Germain",
+     "Paris Saint-Germain Football Club",
+     "Paris Saint-Germain F.C.",
+     "PSGFC",
+     "Paris"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.685,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q5794",
+    "name": "FC Everton",
+    "varianten": [
+     "Everton F.C.",
+     "Everton Football Club",
+     "The Blues",
+     "Everton",
+     "Everton FC",
+     "The Toffees",
+     "EFC"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 0.678,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q81888",
+    "name": "Ajax Amsterdam",
+    "varianten": [
+     "AFC Ajax",
+     "Amsterdamsche Football Club Ajax",
+     "Ajax"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q8701",
+    "name": "Atlético Madrid",
+    "varianten": [
+     "Atletico Madrid",
+     "Atlético de Madrid",
+     "Atletico de Madrid",
+     "Club Atlético de Madrid S.A.D.",
+     "Club Atletico de Madrid S.A.D.",
+     "Club Atlético de Madrid, SAD",
+     "Club Atlético de Madrid",
+     "Atletico",
+     "El Atleti",
+     "ATM Football Club",
+     "Atletico of Madrid",
+     "Atleti de Madrid",
+     "ATM",
+     "Atl. de Madrid",
+     "The Atletico",
+     "Atlético",
+     "AtléticoDeMadrid"
+    ],
+    "sprachversionen": 104,
+    "bekanntheit": 0.712,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1457",
+    "name": "Sampdoria Genua",
+    "varianten": [
+     "U.C. Sampdoria",
+     "Sampdoria Unione Calcio",
+     "Sampdoria UC",
+     "Sampdoria",
+     "UC Sampdoria",
+     "UC Sampdoria Genua",
+     "Samp",
+     "Sampdoria of Genoa",
+     "UCS 1946",
+     "UCS",
+     "Sampdoria Football Union"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.562,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q179075",
+    "name": "Dynamo Kiew",
+    "varianten": [
+     "FC Dynamo Kyiv",
+     "FK Dynamo Kiew",
+     "Dynamo Kyiv",
+     "Dynamo Kiev",
+     "Dinamo Kiew",
+     "Football Club Dynamo Kyiv"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.555,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18747",
+    "name": "West Ham United",
+    "varianten": [
+     "West Ham United F.C.",
+     "West Ham United Football Club",
+     "West Ham United FC",
+     "West Ham",
+     "The Irons",
+     "The Hammers",
+     "WHUFC",
+     "United",
+     "WHU"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.568,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19597",
+    "name": "Glasgow Rangers",
+    "varianten": [
+     "Rangers F.C.",
+     "Glasgow Rangers F.C.",
+     "Billy Boys",
+     "Rangers FC",
+     "Rangers Football Club",
+     "Rangers",
+     "RFC",
+     "The Gers"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.534,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q2693",
+    "name": "Parma Calcio 1913",
+    "varianten": [
+     "Parma Foot Ball Club",
+     "FC Parma",
+     "Parma Associazione Calcio",
+     "AC Parma",
+     "Parma Calcio",
+     "Parma FC",
+     "Parma F.C.",
+     "Parma",
+     "Parma Football Club",
+     "Parma A.C.",
+     "Parma Associazione Sportiva",
+     "Crociati"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.548,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q51974",
+    "name": "Hamburger SV",
+    "varianten": [
+     "Hamburger Sport-Verein e. V.",
+     "HSV",
+     "Hamburger Sport-Verein",
+     "HSV Hamburg",
+     "Hamburger",
+     "Hamburg SV",
+     "Hamburg Sport Club",
+     "Hamburg",
+     "H.S.V.",
+     "Hamburger S.V.",
+     "HamburgerSV"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.527,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q51976",
+    "name": "Werder Bremen",
+    "varianten": [
+     "SV Werder Bremen",
+     "Sportverein Werder Bremen",
+     "Werder",
+     "Die Werderaner",
+     "Die Grün-Weißen",
+     "The Green-Whites"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.548,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q10308",
+    "name": "Real Saragossa",
+    "varianten": [
+     "Real Zaragoza",
+     "Real Zaragoza S.A.D.",
+     "Real Zaragoza SAD",
+     "R. Zaragoza"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.452,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q187528",
+    "name": "RSC Anderlecht",
+    "varianten": [
+     "R.S.C. Anderlecht",
+     "Royal Sporting Club Anderlecht",
+     "RSCA",
+     "Anderlecht"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.486,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q187326",
+    "name": "FC Aberdeen",
+    "varianten": [
+     "Aberdeen F.C.",
+     "Aberdeen FC",
+     "Aberdeen Football Club",
+     "Aberdeen",
+     "AFC",
+     "The Dons"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.425,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q192253",
+    "name": "ŠK Slovan Bratislava",
+    "varianten": [
+     "SK Slovan Bratislava",
+     "ČsŠk Bratislava",
+     "Slovan Preßburg",
+     "ŠK Bratislava",
+     "Športový klub Slovan Bratislava"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.384,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q201006",
+    "name": "Dinamo Tiflis",
+    "varianten": [
+     "FC Dinamo Tbilisi",
+     "Dynamo Tbilisi",
+     "Dynamo Tiflis",
+     "Iberia Tiflis",
+     "Dynamo Tbilissi",
+     "FC Dinamo Tiflis",
+     "Dinamo Tbilisi"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.39,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q113000",
+    "name": "KV Mechelen",
+    "varianten": [
+     "FC Malines",
+     "Y.R. K.V. Mechelen",
+     "K.V. Mechelen",
+     "YR KV Mechelen"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.336,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q155730",
+    "name": "1. FC Magdeburg",
+    "varianten": [
+     "Motor-Mitte Magdeburg",
+     "1. FCM",
+     "Eintracht Sudenburg",
+     "Stahl Magdeburg",
+     "FC Magdeburg",
+     "1. FC Magdeburg e. V.",
+     "F.C. Magdeburg",
+     "Die Blau-Weißen",
+     "Der Club"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.315,
+    "etwa_1_von": 10
+   }
+  ]
+ },
+ {
+  "id": "super-cup-sieger",
+  "text": "Nenn einen Verein, der den UEFA Super Cup gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "UEFA Super Cup",
+    "revision": 1390659149
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA Super Cup",
+    "revision": 272784236
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1130849",
+    "name": "FC Liverpool",
+    "varianten": [
+     "Liverpool F.C.",
+     "F.C. Liverpool",
+     "The Reds",
+     "Liverpool FC",
+     "Liverpool Football Club",
+     "LFC",
+     "Liverpool",
+     "LiverpoolFC",
+     "LiverpoolF.C.",
+     "L.F.C.",
+     "The Kop"
+    ],
+    "sprachversionen": 125,
+    "bekanntheit": 0.856,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1422",
+    "name": "Juventus Turin",
+    "varianten": [
+     "Juventus FC",
+     "Juventus Football Club",
+     "JFC",
+     "Juve",
+     "Juventus",
+     "Juventus of Turin",
+     "Juventus F.C.",
+     "JuventusFC",
+     "J.F.C.",
+     "JuventusF.C.",
+     "JuventusFootballClub"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1543",
+    "name": "AC Milan",
+    "varianten": [
+     "A.C. Milan",
+     "Milan",
+     "Associazione Calcio Milan",
+     "A.C.M.",
+     "ACMilan",
+     "ACM",
+     "AC Mailand",
+     "Association Football Milan",
+     "A.C.Milan"
+    ],
+    "sprachversionen": 118,
+    "bekanntheit": 0.808,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q15789",
+    "name": "FC Bayern München",
+    "varianten": [
+     "FC Bayern Munich",
+     "FCB",
+     "Bayern München",
+     "FC Bayern",
+     "Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Munich",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich"
+    ],
+    "sprachversionen": 116,
+    "bekanntheit": 0.795,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q18656",
+    "name": "Manchester United",
+    "varianten": [
+     "Manchester United F.C.",
+     "Manchester United Football Club",
+     "Man United",
+     "United",
+     "Red Devils",
+     "ManU",
+     "Manchester United FC",
+     "Newton Heath FC",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "MUFC",
+     "Manchester Utd.",
+     "Man Utd",
+     "Man U"
+    ],
+    "sprachversionen": 138,
+    "bekanntheit": 0.945,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q50602",
+    "name": "Manchester City",
+    "varianten": [
+     "Manchester City F.C.",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ],
+    "sprachversionen": 110,
+    "bekanntheit": 0.753,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q7156",
+    "name": "FC Barcelona",
+    "varianten": [
+     "Barça",
+     "Barcelona",
+     "FCB",
+     "Futbol Club Barcelona",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona"
+    ],
+    "sprachversionen": 146,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q8682",
+    "name": "Real Madrid",
+    "varianten": [
+     "Real Madrid Club de Fútbol",
+     "Real",
+     "Real Madrid CF",
+     "Real Madrid Football Club",
+     "Real Madrid C.F.",
+     "RMCF",
+     "Real FC",
+     "Royal Madrid Football Club",
+     "Real Madrid Club of Football",
+     "Real Football Club",
+     "Royal Madrid",
+     "Madrid Football Club",
+     "Madrid FC"
+    ],
+    "sprachversionen": 137,
+    "bekanntheit": 0.938,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9616",
+    "name": "FC Chelsea",
+    "varianten": [
+     "Chelsea F.C.",
+     "Chelsea Football Club",
+     "Chelsea London",
+     "The Blues",
+     "Chelsea FC",
+     "Chelsea",
+     "The Pensioners",
+     "CFC"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q10329",
+    "name": "FC Sevilla",
+    "varianten": [
+     "Sevilla FC",
+     "Sevilla Futbol Club",
+     "Sevilla Fútbol Club",
+     "Sevilla",
+     "Sevilla F.C.",
+     "Sevilla Football Club",
+     "SevillaFC",
+     "SevillaF.C.",
+     "SFC",
+     "S.F.C."
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.589,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q10333",
+    "name": "FC Valencia",
+    "varianten": [
+     "Valencia CF",
+     "Valencia C.F.",
+     "Valencia Club de Fútbol",
+     "VCF",
+     "Valencia",
+     "Valencia Club de Futbol",
+     "Valencia Club de Fútbol team",
+     "Valencia Football Club",
+     "Valencia Club of Football",
+     "ValenciaCF",
+     "ValenciaC.F.",
+     "V.C.F."
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 0.623,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q128446",
+    "name": "FC Porto",
+    "varianten": [
+     "FC Porto B",
+     "Futebol Clube do Porto",
+     "FCP",
+     "FCPorto",
+     "F.C.Porto",
+     "F.C.P.",
+     "F.C. Porto",
+     "Porto"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.61,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18711",
+    "name": "Aston Villa",
+    "varianten": [
+     "Aston Villa F.C.",
+     "Aston Villa Football Club",
+     "Aston Villa FC",
+     "Villa",
+     "The Villans",
+     "The Villa",
+     "AVFC"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.685,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2609",
+    "name": "Lazio Rom",
+    "varianten": [
+     "SS Lazio",
+     "Società Sportiva Lazio",
+     "Societa Sportiva Lazio",
+     "SSLazio",
+     "Lazio Sports Society",
+     "Sport Society Lazio",
+     "Sports Society Lazio",
+     "Lazio Sport Society",
+     "SSL",
+     "S.S.L.",
+     "S.S. Lazio",
+     "Lazio Calcio",
+     "S.S.Lazio"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.664,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q483020",
+    "name": "Paris Saint-Germain",
+    "varianten": [
+     "Paris Saint-Germain FC",
+     "FC Paris St. Germain",
+     "Paris St. Germain",
+     "Paris St.-Germain",
+     "PSG",
+     "Paris SG",
+     "Paris Saint Germain",
+     "Paris Saint-Germain Football Club",
+     "Paris Saint-Germain F.C.",
+     "PSGFC",
+     "Paris"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.685,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q495299",
+    "name": "Galatasaray Istanbul",
+    "varianten": [
+     "Galatasaray S.K.",
+     "Galatasaray Spor Kulübü",
+     "Galatasaray AŞ",
+     "Galatasaray",
+     "Galatasaray Sports Club"
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 0.623,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q81888",
+    "name": "Ajax Amsterdam",
+    "varianten": [
+     "AFC Ajax",
+     "Amsterdamsche Football Club Ajax",
+     "Ajax"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q8701",
+    "name": "Atlético Madrid",
+    "varianten": [
+     "Atletico Madrid",
+     "Atlético de Madrid",
+     "Atletico de Madrid",
+     "Club Atlético de Madrid S.A.D.",
+     "Club Atletico de Madrid S.A.D.",
+     "Club Atlético de Madrid, SAD",
+     "Club Atlético de Madrid",
+     "Atletico",
+     "El Atleti",
+     "ATM Football Club",
+     "Atletico of Madrid",
+     "Atleti de Madrid",
+     "ATM",
+     "Atl. de Madrid",
+     "The Atletico",
+     "Atlético",
+     "AtléticoDeMadrid"
+    ],
+    "sprachversionen": 104,
+    "bekanntheit": 0.712,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q179075",
+    "name": "Dynamo Kiew",
+    "varianten": [
+     "FC Dynamo Kyiv",
+     "FK Dynamo Kiew",
+     "Dynamo Kyiv",
+     "Dynamo Kiev",
+     "Dinamo Kiew",
+     "Football Club Dynamo Kyiv"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.555,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19490",
+    "name": "Nottingham Forest",
+    "varianten": [
+     "Nottingham Forest F.C.",
+     "Nottingham Forest Football Club",
+     "Nottingham Forest FC",
+     "Forest",
+     "The Reds",
+     "Tricky Trees",
+     "NFFC",
+     "Nottm Forest"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.541,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q2693",
+    "name": "Parma Calcio 1913",
+    "varianten": [
+     "Parma Foot Ball Club",
+     "FC Parma",
+     "Parma Associazione Calcio",
+     "AC Parma",
+     "Parma Calcio",
+     "Parma FC",
+     "Parma F.C.",
+     "Parma",
+     "Parma Football Club",
+     "Parma A.C.",
+     "Parma Associazione Sportiva",
+     "Crociati"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.548,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q29108",
+    "name": "Zenit St. Petersburg",
+    "varianten": [
+     "FC Zenit Saint Petersburg",
+     "Stalinez Leningrad",
+     "Zenit Leningrad",
+     "Stalinets Leningrad",
+     "Senit St. Petersburg",
+     "Zenit Sankt Petersburg",
+     "FC Zenit",
+     "Zenit Saint Petersburg",
+     "Football Club Zenit",
+     "VC Zenit Saint Petersburg"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.534,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q187528",
+    "name": "RSC Anderlecht",
+    "varianten": [
+     "R.S.C. Anderlecht",
+     "Royal Sporting Club Anderlecht",
+     "RSCA",
+     "Anderlecht"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.486,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q187326",
+    "name": "FC Aberdeen",
+    "varianten": [
+     "Aberdeen F.C.",
+     "Aberdeen FC",
+     "Aberdeen Football Club",
+     "Aberdeen",
+     "AFC",
+     "The Dons"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.425,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q113000",
+    "name": "KV Mechelen",
+    "varianten": [
+     "FC Malines",
+     "Y.R. K.V. Mechelen",
+     "K.V. Mechelen",
+     "YR KV Mechelen"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.336,
+    "etwa_1_von": 9
+   }
+  ]
+ },
+ {
+  "id": "klub-wm-sieger",
+  "text": "Nenn einen Sieger der FIFA-Klub-WM",
+  "stufe": "kenner",
+  "art": "verein",
+  "hinweis": "seit 2000, ohne den alten Weltpokal",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "FIFA Club World Cup",
+    "revision": 1389070936
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "FIFA-Klub-Weltmeisterschaft",
+    "revision": 272845289
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1130849",
+    "name": "FC Liverpool",
+    "varianten": [
+     "Liverpool F.C.",
+     "F.C. Liverpool",
+     "The Reds",
+     "Liverpool FC",
+     "Liverpool Football Club",
+     "LFC",
+     "Liverpool",
+     "LiverpoolFC",
+     "LiverpoolF.C.",
+     "L.F.C.",
+     "The Kop"
+    ],
+    "sprachversionen": 125,
+    "bekanntheit": 0.856,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1543",
+    "name": "AC Milan",
+    "varianten": [
+     "A.C. Milan",
+     "Milan",
+     "Associazione Calcio Milan",
+     "A.C.M.",
+     "ACMilan",
+     "ACM",
+     "AC Mailand",
+     "Association Football Milan",
+     "A.C.Milan"
+    ],
+    "sprachversionen": 118,
+    "bekanntheit": 0.808,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q15789",
+    "name": "FC Bayern München",
+    "varianten": [
+     "FC Bayern Munich",
+     "FCB",
+     "Bayern München",
+     "FC Bayern",
+     "Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Munich",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich"
+    ],
+    "sprachversionen": 116,
+    "bekanntheit": 0.795,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q18656",
+    "name": "Manchester United",
+    "varianten": [
+     "Manchester United F.C.",
+     "Manchester United Football Club",
+     "Man United",
+     "United",
+     "Red Devils",
+     "ManU",
+     "Manchester United FC",
+     "Newton Heath FC",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "MUFC",
+     "Manchester Utd.",
+     "Man Utd",
+     "Man U"
+    ],
+    "sprachversionen": 138,
+    "bekanntheit": 0.945,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q50602",
+    "name": "Manchester City",
+    "varianten": [
+     "Manchester City F.C.",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ],
+    "sprachversionen": 110,
+    "bekanntheit": 0.753,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q631",
+    "name": "Inter Mailand",
+    "varianten": [
+     "Inter Milan",
+     "Inter",
+     "Internazionale",
+     "FCIM",
+     "Internazionale Mailand",
+     "FC Internazionale Mailand",
+     "Fußball-Club Inter Mailand",
+     "Fußball-Club Internazionale Mailand",
+     "Fußball-Club Inter",
+     "Inter Milano",
+     "FC Internazionale Milano",
+     "FC Internazionale",
+     "Internazionale Milano",
+     "The Inter",
+     "Football Club Inter Milan",
+     "I M",
+     "F.C. Inter Milan",
+     "F.C. Inter",
+     "Football Club Inter",
+     "Inter of Milan",
+     "Football Club Internazionale Milano",
+     "FCInter",
+     "FC Inter",
+     "Inter soccer club",
+     "F.C.I.M.",
+     "Inter Club",
+     "Inter FC",
+     "Inter Football Club"
+    ],
+    "sprachversionen": 117,
+    "bekanntheit": 0.801,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q7156",
+    "name": "FC Barcelona",
+    "varianten": [
+     "Barça",
+     "Barcelona",
+     "FCB",
+     "Futbol Club Barcelona",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona"
+    ],
+    "sprachversionen": 146,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q8682",
+    "name": "Real Madrid",
+    "varianten": [
+     "Real Madrid Club de Fútbol",
+     "Real",
+     "Real Madrid CF",
+     "Real Madrid Football Club",
+     "Real Madrid C.F.",
+     "RMCF",
+     "Real FC",
+     "Royal Madrid Football Club",
+     "Real Madrid Club of Football",
+     "Real Football Club",
+     "Royal Madrid",
+     "Madrid Football Club",
+     "Madrid FC"
+    ],
+    "sprachversionen": 137,
+    "bekanntheit": 0.938,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9616",
+    "name": "FC Chelsea",
+    "varianten": [
+     "Chelsea F.C.",
+     "Chelsea Football Club",
+     "Chelsea London",
+     "The Blues",
+     "Chelsea FC",
+     "Chelsea",
+     "The Pensioners",
+     "CFC"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.829,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q35933",
+    "name": "Corinthians São Paulo",
+    "varianten": [
+     "S.C. Corinthians Paulista",
+     "Sport Club Corinthians Paulista",
+     "Corinthians Sao Paulo",
+     "SC Corinthians",
+     "SC Corinthians Paulista",
+     "Corinthians Paulista",
+     "SCCP",
+     "Corinthians"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.671,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q38568",
+    "name": "FC São Paulo",
+    "varianten": [
+     "São Paulo FC",
+     "São Paulo Futebol Clube"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.61,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80845",
+    "name": "Sport Club Internacional",
+    "varianten": [
+     "S.C. Internacional",
+     "Internacional",
+     "Internacional Porto Alegre",
+     "SC Internacional",
+     "S.C.I",
+     "SCI 1909",
+     "S.C.I 1909",
+     "SC Internacional Porto Alegre",
+     "SCI"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   }
+  ]
+ },
+ {
+  "id": "pl-vereine",
+  "text": "Nenn einen Verein, der schon mal in der Premier League gespielt hat",
+  "stufe": "kenner",
+  "art": "verein",
+  "hinweis": "seit 1992/93",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "All-time Premier League table",
+    "revision": 1390150696
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Ewige Tabelle der Premier League",
+    "revision": 267402409
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1130849",
+    "name": "FC Liverpool",
+    "varianten": [
+     "Liverpool F.C.",
+     "F.C. Liverpool",
+     "The Reds",
+     "Liverpool FC",
+     "Liverpool Football Club",
+     "LFC",
+     "Liverpool",
+     "LiverpoolFC",
+     "LiverpoolF.C.",
+     "L.F.C.",
+     "The Kop"
+    ],
+    "sprachversionen": 125,
+    "bekanntheit": 0.906,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q18656",
+    "name": "Manchester United",
+    "varianten": [
+     "Manchester United F.C.",
+     "Manchester United Football Club",
+     "Man United",
+     "United",
+     "Red Devils",
+     "ManU",
+     "Manchester United FC",
+     "Newton Heath FC",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "MUFC",
+     "Manchester Utd.",
+     "Man Utd",
+     "Man U"
+    ],
+    "sprachversionen": 138,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q50602",
+    "name": "Manchester City",
+    "varianten": [
+     "Manchester City F.C.",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ],
+    "sprachversionen": 110,
+    "bekanntheit": 0.797,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9616",
+    "name": "FC Chelsea",
+    "varianten": [
+     "Chelsea F.C.",
+     "Chelsea Football Club",
+     "Chelsea London",
+     "The Blues",
+     "Chelsea FC",
+     "Chelsea",
+     "The Pensioners",
+     "CFC"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.877,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q9617",
+    "name": "FC Arsenal",
+    "varianten": [
+     "Arsenal F.C.",
+     "Arsenal London",
+     "Arsenal Football Club",
+     "Arsenal",
+     "Arsenal FC",
+     "AFC",
+     "The Arsenal",
+     "The Ars",
+     "The Arsenal F.C.",
+     "The Arsenal FC",
+     "A.F.C."
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 0.877,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1128631",
+    "name": "Leeds United",
+    "varianten": [
+     "Leeds United F.C.",
+     "Leeds United A.F.C.",
+     "Leeds United LFC",
+     "Leeds United Football Club",
+     "Leeds United FC",
+     "Leeds United Association Football Club",
+     "Leeds United AFC",
+     "Leeds",
+     "United",
+     "The Peacocks",
+     "LUFC",
+     "L.U.F.C.",
+     "Leeds Utd",
+     "LeedsUnited"
+    ],
+    "sprachversionen": 84,
+    "bekanntheit": 0.609,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18711",
+    "name": "Aston Villa",
+    "varianten": [
+     "Aston Villa F.C.",
+     "Aston Villa Football Club",
+     "Aston Villa FC",
+     "Villa",
+     "The Villans",
+     "The Villa",
+     "AVFC"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.725,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18716",
+    "name": "Newcastle United",
+    "varianten": [
+     "Newcastle United F.C.",
+     "Newcastle",
+     "Newcastle United Football Club",
+     "Newcastle United FC",
+     "The Magpies",
+     "NUFC"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.674,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18732",
+    "name": "FC Southampton",
+    "varianten": [
+     "Southampton F.C.",
+     "Southampton Football Club",
+     "Southampton FC",
+     "Southampton",
+     "SFC",
+     "SouthamptonFC",
+     "S.F.C."
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.594,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18741",
+    "name": "Tottenham Hotspur",
+    "varianten": [
+     "Tottenham Hotspur F.C.",
+     "Tottenham Hotspur Football Club",
+     "Tottenham Hotspur FC",
+     "Spurs",
+     "THFC",
+     "The Lilywhites",
+     "Tottenham",
+     "Hotspur"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.71,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18744",
+    "name": "West Bromwich Albion",
+    "varianten": [
+     "West Bromwich Albion F.C.",
+     "West Bromwich Albion Football Club",
+     "West Bromwich Albion FC",
+     "West Brom",
+     "The Baggies",
+     "The Throstles",
+     "The Albion",
+     "WBAFC"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18747",
+    "name": "West Ham United",
+    "varianten": [
+     "West Ham United F.C.",
+     "West Ham United Football Club",
+     "West Ham United FC",
+     "West Ham",
+     "The Irons",
+     "The Hammers",
+     "WHUFC",
+     "United",
+     "WHU"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19481",
+    "name": "Leicester City",
+    "varianten": [
+     "Leicester City F.C.",
+     "The Foxes",
+     "Leicester City FC",
+     "Leicester City Football Club",
+     "Leicester",
+     "Leicester Fosse Football Club",
+     "Leicester Fosse FC",
+     "Leicester Fosse",
+     "LCFC",
+     "City",
+     "L.C.F.C."
+    ],
+    "sprachversionen": 94,
+    "bekanntheit": 0.681,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19500",
+    "name": "Wolverhampton Wanderers",
+    "varianten": [
+     "Wolverhampton Wanderers F.C.",
+     "Wolverhampton Wanderers FC",
+     "Wolverhampton Wanderers Football Club",
+     "Wolverhampton",
+     "Wanderers",
+     "Wolves",
+     "WWFC",
+     "Wolverhampton Wolves",
+     "Wolverhampton Wolves FC",
+     "Wolverhampton FC Wolves"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q5794",
+    "name": "FC Everton",
+    "varianten": [
+     "Everton F.C.",
+     "Everton Football Club",
+     "The Blues",
+     "Everton",
+     "Everton FC",
+     "The Toffees",
+     "EFC"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 0.717,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q18659",
+    "name": "Swansea City",
+    "varianten": [
+     "Swansea City A.F.C.",
+     "Swansea City AFC",
+     "Swansea City Association Football Club",
+     "Swansea",
+     "The Jacks",
+     "The Swans",
+     "SCAFC",
+     "City"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.572,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18661",
+    "name": "FC Middlesbrough",
+    "varianten": [
+     "Middlesbrough F.C.",
+     "Middlesbrough Football Club",
+     "Middlesbrough FC",
+     "Middlesbrough",
+     "The Boro",
+     "MFC"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.507,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18662",
+    "name": "Cardiff City",
+    "varianten": [
+     "Cardiff City F.C.",
+     "Cardiff City FC",
+     "Cardiff City Football Club",
+     "Cardiff",
+     "City",
+     "The Bluebirds",
+     "CCFC"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.507,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18708",
+    "name": "FC Fulham",
+    "varianten": [
+     "Fulham F.C.",
+     "Fulham Football Club",
+     "Fulham FC",
+     "Fulham",
+     "The Cottagers",
+     "FFC"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.587,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18721",
+    "name": "Norwich City",
+    "varianten": [
+     "Norwich City F.C.",
+     "Norwich City Football Club",
+     "Norwich City FC",
+     "Norwich",
+     "The Canaries",
+     "City",
+     "NCFC"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.514,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18723",
+    "name": "Queens Park Rangers",
+    "varianten": [
+     "Queens Park Rangers F.C.",
+     "Queens Park Rangers Football Club",
+     "Queens Park Rangers FC",
+     "The Hoops",
+     "The Rs",
+     "QPRFC"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.507,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18736",
+    "name": "Stoke City",
+    "varianten": [
+     "Stoke City F.C.",
+     "Stoke City Football Club",
+     "Stoke City FC",
+     "Stoke",
+     "The Potters",
+     "City",
+     "SCFC"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.536,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18739",
+    "name": "AFC Sunderland",
+    "varianten": [
+     "Sunderland A.F.C.",
+     "Sunderland Association Football Club",
+     "The Black Cats",
+     "Sunderland AFC",
+     "Sunderland",
+     "SAFC"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.572,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19444",
+    "name": "Birmingham City",
+    "varianten": [
+     "Birmingham City F.C.",
+     "Birmingham City Football Club",
+     "Birmingham City FC",
+     "Birmingham",
+     "Blues",
+     "City",
+     "BCFC"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.543,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19446",
+    "name": "Blackburn Rovers",
+    "varianten": [
+     "Blackburn Rovers F.C.",
+     "Rovers",
+     "Blackburn Rovers FC",
+     "Blackburn Rovers Football Club",
+     "Blackburn",
+     "BRFC"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.565,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19451",
+    "name": "Bolton Wanderers",
+    "varianten": [
+     "Bolton Wanderers F.C.",
+     "Bolton Wanderers Football Club",
+     "Bolton Wanderers FC",
+     "Bolton",
+     "BWFC",
+     "Wanderers",
+     "The Trotters"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.514,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19453",
+    "name": "Brighton & Hove Albion",
+    "varianten": [
+     "Brighton & Hove Albion F.C.",
+     "The Seagulls",
+     "Brighton and Hove Albion F.C.",
+     "Brighton & Hove Albion Football Club",
+     "Brighton and Hove Albion",
+     "Brighton and Hove Albion Football Club",
+     "Brighton & Hove",
+     "Brighton and Hove Albion FC",
+     "Brighton & Hove Albion FC",
+     "Brighton",
+     "Brighton and Hove",
+     "Albion",
+     "BHAFC",
+     "Brighton F.C.",
+     "Brighton FC",
+     "BHA"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.536,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19458",
+    "name": "FC Burnley",
+    "varianten": [
+     "Burnley F.C.",
+     "Burnley Football Club",
+     "Burnley FC",
+     "Burnley",
+     "The Clarets",
+     "BFC"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.565,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19467",
+    "name": "Crystal Palace",
+    "varianten": [
+     "Crystal Palace F.C.",
+     "Crystal Palace FC",
+     "Crystal Palace Football Club",
+     "Palace",
+     "The Eagles",
+     "The Glaziers",
+     "CPFC"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.587,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19477",
+    "name": "Hull City",
+    "varianten": [
+     "Hull City A.F.C.",
+     "Hull",
+     "Hull City Association Football Club",
+     "Hull City AFC",
+     "The Tigers",
+     "City",
+     "HCAFC"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.507,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19490",
+    "name": "Nottingham Forest",
+    "varianten": [
+     "Nottingham Forest F.C.",
+     "Nottingham Forest Football Club",
+     "Nottingham Forest FC",
+     "Forest",
+     "The Reds",
+     "Tricky Trees",
+     "NFFC",
+     "Nottm Forest"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.572,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19568",
+    "name": "AFC Bournemouth",
+    "varianten": [
+     "Bournemouth",
+     "Bournemouth and Boscombe Athletic F.C.",
+     "Boscombe F.C.",
+     "Boscombe Football Club",
+     "Boscombe FC",
+     "Boscombe",
+     "Bournemouth and Boscombe Athletic FC",
+     "Bournemouth and Boscombe Athletic",
+     "The Cherries",
+     "A.F.C. Bournemouth",
+     "AFCB"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.565,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q2714",
+    "name": "FC Watford",
+    "varianten": [
+     "Watford F.C.",
+     "Watford FC",
+     "Watford Football Club",
+     "The Hornets",
+     "Watford",
+     "WFC",
+     "WatfordFootballClub",
+     "W.F.C.",
+     "WatfordFC"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.543,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18729",
+    "name": "FC Reading",
+    "varianten": [
+     "Reading F.C.",
+     "Reading Football Club",
+     "Reading FC",
+     "Reading",
+     "The Royals",
+     "RFC"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.493,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q18750",
+    "name": "Wigan Athletic",
+    "varianten": [
+     "Wigan Athletic F.C.",
+     "Wigan Athletic FC",
+     "Wigan Athletic Football Club",
+     "Wigan",
+     "The Latics",
+     "Athletic",
+     "WAFC"
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q19470",
+    "name": "Derby County",
+    "varianten": [
+     "Derby County F.C.",
+     "Derby County FC",
+     "The Rams",
+     "County",
+     "DCFC",
+     "Derby"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.464,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q19571",
+    "name": "FC Brentford",
+    "varianten": [
+     "Brentford F.C.",
+     "Brentford Football Club",
+     "Brentford FC",
+     "Brentford",
+     "The Bees",
+     "BFC"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.478,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q19607",
+    "name": "Sheffield United",
+    "varianten": [
+     "Sheffield United F.C.",
+     "The Blades",
+     "Sheffield United FC",
+     "Sheffield United Football Club",
+     "SUFC",
+     "United",
+     "Sheff Utd",
+     "Sheff. Utd."
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.486,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q9653",
+    "name": "Ipswich Town",
+    "varianten": [
+     "Ipswich Town F.C.",
+     "Ipswich Town Football Club",
+     "Ipswich Town FC",
+     "Ipswich",
+     "The Blues",
+     "The Tractor Boys",
+     "Town",
+     "ITFC"
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q18520",
+    "name": "Luton Town",
+    "varianten": [
+     "Luton Town F.C.",
+     "Luton Town Football Club",
+     "Luton Town FC",
+     "The Hatters",
+     "Luton",
+     "Town",
+     "LTFC"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.406,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19442",
+    "name": "FC Barnsley",
+    "varianten": [
+     "Barnsley F.C.",
+     "Barnsley St. Peter's",
+     "Barnsley FC",
+     "The Tykes",
+     "The Reds",
+     "Barnsley Football Club",
+     "Barnsley",
+     "BFC"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.413,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19449",
+    "name": "FC Blackpool",
+    "varianten": [
+     "Blackpool F.C.",
+     "Blackpool Football Club",
+     "Blackpool FC",
+     "Blackpool",
+     "The Seasiders",
+     "The Pool",
+     "The Tangerines",
+     "BFC"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.42,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19462",
+    "name": "Charlton Athletic",
+    "varianten": [
+     "Charlton Athletic F.C.",
+     "Charlton Athletic Football Club",
+     "Charlton Athletic FC",
+     "Charlton",
+     "The Addicks",
+     "Athletic",
+     "CAFC"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.42,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19473",
+    "name": "Huddersfield Town",
+    "varianten": [
+     "Huddersfield Town A.F.C.",
+     "Huddersfield Town AFC",
+     "Huddersfield",
+     "The Terriers",
+     "Huddersfield Town Football Club",
+     "Huddersfield Town FC",
+     "Town",
+     "HTAFC",
+     "HTFC"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.442,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19580",
+    "name": "Coventry City",
+    "varianten": [
+     "Coventry City F.C.",
+     "Coventry City Football Club",
+     "Coventry City FC",
+     "Coventry",
+     "City",
+     "CCFC",
+     "Sky Blues"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.428,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19604",
+    "name": "FC Portsmouth",
+    "varianten": [
+     "Portsmouth F.C.",
+     "Portsmouth Football Club",
+     "Portsmouth FC",
+     "Portsmouth",
+     "PFC",
+     "Pompey"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.442,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q19498",
+    "name": "Sheffield Wednesday",
+    "varianten": [
+     "Sheffield Wednesday F.C.",
+     "Sheffield Wednesday Football Club",
+     "Sheffield Wednesday FC",
+     "The Owls",
+     "Sheff Wed",
+     "SWFC",
+     "Wednesday"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.391,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q48879",
+    "name": "Bradford City",
+    "varianten": [
+     "Bradford City A.F.C.",
+     "The Bantams",
+     "The Paraders",
+     "The Citizens",
+     "Bradford City Association Football Club",
+     "Bradford City AFC",
+     "Bradford",
+     "City",
+     "BCAFC"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.341,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q19601",
+    "name": "Oldham Athletic",
+    "varianten": [
+     "Oldham Athletic A.F.C.",
+     "Oldham Athletic AFC",
+     "Oldham",
+     "Latics",
+     "Athletic",
+     "OAAFC"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q19634",
+    "name": "Swindon Town",
+    "varianten": [
+     "Swindon Town F.C.",
+     "Swindon Town Football Club",
+     "Swindon Town FC",
+     "Swindon",
+     "Town",
+     "The Robins",
+     "STFC"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q19482",
+    "name": "FC Wimbledon",
+    "varianten": [
+     "Wimbledon F.C.",
+     "Wimbledon Football Club",
+     "Wimbledon"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.312,
+    "etwa_1_von": 10
+   }
+  ]
+ },
+ {
+  "id": "copa-del-rey-sieger",
+  "text": "Nenn einen Verein, der die Copa del Rey gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Copa del Rey finals",
+    "revision": 1380931687
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Copa del Rey",
+    "revision": 272121645
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q7156",
+    "name": "FC Barcelona",
+    "varianten": [
+     "Barça",
+     "Barcelona",
+     "FCB",
+     "Futbol Club Barcelona",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona"
+    ],
+    "sprachversionen": 146,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q8682",
+    "name": "Real Madrid",
+    "varianten": [
+     "Real Madrid Club de Fútbol",
+     "Real",
+     "Real Madrid CF",
+     "Real Madrid Football Club",
+     "Real Madrid C.F.",
+     "RMCF",
+     "Real FC",
+     "Royal Madrid Football Club",
+     "Real Madrid Club of Football",
+     "Real Football Club",
+     "Royal Madrid",
+     "Madrid Football Club",
+     "Madrid FC"
+    ],
+    "sprachversionen": 137,
+    "bekanntheit": 0.938,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q10329",
+    "name": "FC Sevilla",
+    "varianten": [
+     "Sevilla FC",
+     "Sevilla Futbol Club",
+     "Sevilla Fútbol Club",
+     "Sevilla",
+     "Sevilla F.C.",
+     "Sevilla Football Club",
+     "SevillaFC",
+     "SevillaF.C.",
+     "SFC",
+     "S.F.C."
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.589,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q10333",
+    "name": "FC Valencia",
+    "varianten": [
+     "Valencia CF",
+     "Valencia C.F.",
+     "Valencia Club de Fútbol",
+     "VCF",
+     "Valencia",
+     "Valencia Club de Futbol",
+     "Valencia Club de Fútbol team",
+     "Valencia Football Club",
+     "Valencia Club of Football",
+     "ValenciaCF",
+     "ValenciaC.F.",
+     "V.C.F."
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 0.623,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q8687",
+    "name": "Athletic Bilbao",
+    "varianten": [
+     "Athletic Club",
+     "Vizcaya de Bilbao",
+     "Athletic Club de Bilbao",
+     "Athletic"
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.589,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q8701",
+    "name": "Atlético Madrid",
+    "varianten": [
+     "Atletico Madrid",
+     "Atlético de Madrid",
+     "Atletico de Madrid",
+     "Club Atlético de Madrid S.A.D.",
+     "Club Atletico de Madrid S.A.D.",
+     "Club Atlético de Madrid, SAD",
+     "Club Atlético de Madrid",
+     "Atletico",
+     "El Atleti",
+     "ATM Football Club",
+     "Atletico of Madrid",
+     "Atleti de Madrid",
+     "ATM",
+     "Atl. de Madrid",
+     "The Atletico",
+     "Atlético",
+     "AtléticoDeMadrid"
+    ],
+    "sprachversionen": 104,
+    "bekanntheit": 0.712,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q10315",
+    "name": "Real Sociedad",
+    "varianten": [
+     "Real Sociedad de Futbol",
+     "Real Sociedad San Sebastian",
+     "Real Sociedad de Fútbol",
+     "Real Sociedad San Sebastián",
+     "Real Sociedad de Fútbol, S.A.D.",
+     "Donostia Football Club",
+     "San Sebastián Foot-Ball Club",
+     "San Sebastian Foot-Ball Club"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.534,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q8723",
+    "name": "Betis Sevilla",
+    "varianten": [
+     "Real Betis Balompié",
+     "Real Betis Sevilla",
+     "Real Betis Balompie",
+     "Real Betis",
+     "Betis",
+     "balompédicos",
+     "Real Betis football",
+     "Real Betis Soccer",
+     "Beticos, verdiblancos",
+     "Real Betis Balompié S.A.D."
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.521,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q8780",
+    "name": "Espanyol Barcelona",
+    "varianten": [
+     "RCD Espanyol de Barcelona",
+     "RCD Espanyol",
+     "RCDE",
+     "Espanyol",
+     "R.C.D. Espanyol de Barcelona",
+     "R.C.D. Espanyol of Barcelona",
+     "R.C.D. Espanyol",
+     "RCD Espanyol of Barcelona",
+     "Espanyol of Barcelona"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.548,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q10308",
+    "name": "Real Saragossa",
+    "varianten": [
+     "Real Zaragoza",
+     "Real Zaragoza S.A.D.",
+     "Real Zaragoza SAD",
+     "R. Zaragoza"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.452,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q8760",
+    "name": "Deportivo A Coruña",
+    "varianten": [
+     "Deportivo de A Coruña",
+     "Deportivo de La Coruña",
+     "Real Club Deportivo de La Coruña",
+     "Depor",
+     "Real Club Deportivo de A Coruña",
+     "Deportivo da Coruña",
+     "Deportivo La Coruña",
+     "RC Deportivo",
+     "Dépor",
+     "Deportivo",
+     "Real Club Deportivo de La Coruña S.A.D.",
+     "R.C. Deportivo de La Coruña"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.479,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q8835",
+    "name": "RCD Mallorca",
+    "varianten": [
+     "Real Mallorca",
+     "Real Club Deportivo Mallorca",
+     "Reial Club Deportiu Mallorca",
+     "Mallorca",
+     "R.C.D. Mallorca"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.466,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q641649",
+    "name": "Arenas Club de Getxo",
+    "varianten": [
+     "Arenas Club",
+     "Arenas de Getxo"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.233,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q726810",
+    "name": "Real Unión Irún",
+    "varianten": [
+     "Real Unión",
+     "Real Unión de Irún",
+     "Sporting de Irún",
+     "Racing de Irún",
+     "Rácing de Irún",
+     "Real Union"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.233,
+    "etwa_1_von": 15
+   }
+  ]
+ },
+ {
+  "id": "coppa-italia-sieger",
+  "text": "Nenn einen Verein, der die Coppa Italia gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Coppa Italia finals",
+    "revision": 1370160847
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Coppa Italia",
+    "revision": 270145618
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1422",
+    "name": "Juventus Turin",
+    "varianten": [
+     "Juventus FC",
+     "Juventus Football Club",
+     "JFC",
+     "Juve",
+     "Juventus",
+     "Juventus of Turin",
+     "Juventus F.C.",
+     "JuventusFC",
+     "J.F.C.",
+     "JuventusF.C.",
+     "JuventusFootballClub"
+    ],
+    "sprachversionen": 121,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1543",
+    "name": "AC Milan",
+    "varianten": [
+     "A.C. Milan",
+     "Milan",
+     "Associazione Calcio Milan",
+     "A.C.M.",
+     "ACMilan",
+     "ACM",
+     "AC Mailand",
+     "Association Football Milan",
+     "A.C.Milan"
+    ],
+    "sprachversionen": 118,
+    "bekanntheit": 0.975,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q2052",
+    "name": "AC Florenz",
+    "varianten": [
+     "ACF Fiorentina",
+     "Fiorentina",
+     "Associazione Calcio Fiorentina",
+     "A.C. Fiorentina",
+     "AC Fiorentina",
+     "A.C.F.",
+     "ACF",
+     "A.C.F. Fiorentina",
+     "A.C.F.Fiorentina",
+     "Florentia Viola"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.769,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q2609",
+    "name": "Lazio Rom",
+    "varianten": [
+     "SS Lazio",
+     "Società Sportiva Lazio",
+     "Societa Sportiva Lazio",
+     "SSLazio",
+     "Lazio Sports Society",
+     "Sport Society Lazio",
+     "Sports Society Lazio",
+     "Lazio Sport Society",
+     "SSL",
+     "S.S.L.",
+     "S.S. Lazio",
+     "Lazio Calcio",
+     "S.S.Lazio"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.802,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q2641",
+    "name": "SSC Neapel",
+    "varianten": [
+     "SSC Napoli",
+     "Società Sportiva Calcio Napoli",
+     "Societa Sportiva Calcio Napoli",
+     "Napoli",
+     "SSCN",
+     "SSC Naples",
+     "S.S.C. Napoli",
+     "S.S.C.N."
+    ],
+    "sprachversionen": 110,
+    "bekanntheit": 0.909,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q2739",
+    "name": "AS Rom",
+    "varianten": [
+     "AS Roma",
+     "La Roma",
+     "Associazione Sportiva Roma",
+     "A.S.R",
+     "ASR",
+     "ASRoma",
+     "A.S.Roma",
+     "ASR 1927",
+     "A.S.R 1927",
+     "The Wolfs",
+     "Rome Sport Association",
+     "A.S. Rome",
+     "A.S.Rome",
+     "A.S. Roma"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 0.818,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q631",
+    "name": "Inter Mailand",
+    "varianten": [
+     "Inter Milan",
+     "Inter",
+     "Internazionale",
+     "FCIM",
+     "Internazionale Mailand",
+     "FC Internazionale Mailand",
+     "Fußball-Club Inter Mailand",
+     "Fußball-Club Internazionale Mailand",
+     "Fußball-Club Inter",
+     "Inter Milano",
+     "FC Internazionale Milano",
+     "FC Internazionale",
+     "Internazionale Milano",
+     "The Inter",
+     "Football Club Inter Milan",
+     "I M",
+     "F.C. Inter Milan",
+     "F.C. Inter",
+     "Football Club Inter",
+     "Inter of Milan",
+     "Football Club Internazionale Milano",
+     "FCInter",
+     "FC Inter",
+     "Inter soccer club",
+     "F.C.I.M.",
+     "Inter Club",
+     "Inter FC",
+     "Inter Football Club"
+    ],
+    "sprachversionen": 117,
+    "bekanntheit": 0.967,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1457",
+    "name": "Sampdoria Genua",
+    "varianten": [
+     "U.C. Sampdoria",
+     "Sampdoria Unione Calcio",
+     "Sampdoria UC",
+     "Sampdoria",
+     "UC Sampdoria",
+     "UC Sampdoria Genua",
+     "Samp",
+     "Sampdoria of Genoa",
+     "UCS 1946",
+     "UCS",
+     "Sampdoria Football Union"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.678,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1886",
+    "name": "Atalanta Bergamo",
+    "varianten": [
+     "Atalanta BC",
+     "Atalanta Bergamasca Calcio",
+     "Atalanta",
+     "Atalanta B.C.",
+     "AtalantaBC",
+     "AtalantaB.C."
+    ],
+    "sprachversionen": 86,
+    "bekanntheit": 0.711,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1893",
+    "name": "FC Bologna",
+    "varianten": [
+     "Bologna F.C. 1909",
+     "Bologna Football Club 1909",
+     "Bologna Football Club",
+     "BFC1909",
+     "Bologna FC 1909",
+     "BolognaFC1909",
+     "Bologna"
+    ],
+    "sprachversionen": 84,
+    "bekanntheit": 0.694,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2074",
+    "name": "CFC Genua",
+    "varianten": [
+     "Genoa CFC",
+     "Genoa",
+     "Genoa Cricket and Football Club s.p.a",
+     "Genoa C.F.C."
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.686,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2693",
+    "name": "Parma Calcio 1913",
+    "varianten": [
+     "Parma Foot Ball Club",
+     "FC Parma",
+     "Parma Associazione Calcio",
+     "AC Parma",
+     "Parma Calcio",
+     "Parma FC",
+     "Parma F.C.",
+     "Parma",
+     "Parma Football Club",
+     "Parma A.C.",
+     "Parma Associazione Sportiva",
+     "Crociati"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.661,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q2768",
+    "name": "FC Turin",
+    "varianten": [
+     "Torino FC",
+     "Torino Football Club 1906 S.p.A.",
+     "A.C. Torino",
+     "Torino Calcio",
+     "Torino Football Club",
+     "Torino F.C.",
+     "Turin FC",
+     "Turin F.C.",
+     "Torino",
+     "Turin Football Club",
+     "TorinoF.C.",
+     "TorinoFC"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.653,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q501245",
+    "name": "FC Venedig",
+    "varianten": [
+     "Venezia F.C.",
+     "SSC Venedig",
+     "Venedig FC",
+     "Venezia FC",
+     "Venezia Football Club",
+     "Venice Football Club",
+     "Venice FC",
+     "VFC",
+     "VeneziaMestre FC",
+     "VeneziaMestre",
+     "Arancioneroverdi"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.455,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q56542463",
+    "name": "L.R. Vicenza",
+    "varianten": [
+     "LR Vicenza",
+     "Lanerossi Vicenza Virtus",
+     "L.R. Vicenza Virtus",
+     "LR Vicenza Virtus",
+     "Vicenza",
+     "Lanerossi Vicenza"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.38,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q949799",
+    "name": "FC Vado",
+    "varianten": [
+     "F.C. Vado",
+     "Vado Calcio"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.182,
+    "etwa_1_von": 23
+   }
+  ]
+ },
+ {
+  "id": "coupe-de-france-sieger",
+  "text": "Nenn einen Verein, der die Coupe de France gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Coupe de France finals",
+    "revision": 1385052271
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Französischer Fußballpokal",
+    "revision": 273087691
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q132885",
+    "name": "Olympique Marseille",
+    "varianten": [
+     "Olympique de Marseille",
+     "Olympique Marsilien",
+     "Marseille",
+     "Olympic of Marseille",
+     "Olympic Marseille",
+     "O Marseille"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.81,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q180305",
+    "name": "AS Monaco",
+    "varianten": [
+     "AS Monaco FC",
+     "Monaco",
+     "ASMFC",
+     "AS Monaco F.C.",
+     "A.S. Monaco F.C.",
+     "AS Monaco Football Club",
+     "ASMonaco",
+     "A.S.M.F.C.",
+     "A.S. Monaco"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.81,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q483020",
+    "name": "Paris Saint-Germain",
+    "varianten": [
+     "Paris Saint-Germain FC",
+     "FC Paris St. Germain",
+     "Paris St. Germain",
+     "Paris St.-Germain",
+     "PSG",
+     "Paris SG",
+     "Paris Saint Germain",
+     "Paris Saint-Germain Football Club",
+     "Paris Saint-Germain F.C.",
+     "PSGFC",
+     "Paris"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q704",
+    "name": "Olympique Lyon",
+    "varianten": [
+     "Olympique Lyonnais",
+     "Lyon",
+     "Olympique lyonnais",
+     "O. Lyon",
+     "O. Lyonnais",
+     "O.L."
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.78,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q172476",
+    "name": "Girondins Bordeaux",
+    "varianten": [
+     "FC Girondins de Bordeaux",
+     "Girondins de Bordeaux",
+     "Football Club des Girondins de Bordeaux",
+     "F.C. Girondins de Bordeaux",
+     "Bordeaux FC",
+     "Bordeaux Girondins F.C."
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.69,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q185163",
+    "name": "OGC Nizza",
+    "varianten": [
+     "OGC Nice",
+     "OGC Nice Côte d'Azur"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.64,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q191843",
+    "name": "RC Lens",
+    "varianten": [
+     "R.C. Lens",
+     "Racing Lens",
+     "Racing Club de Lens",
+     "Lens"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.62,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q192071",
+    "name": "FC Nantes",
+    "varianten": [
+     "FC Nantes Atlantique",
+     "F.C. Nantes",
+     "Football Club of Nantes",
+     "FCNantes",
+     "F.C.Nantes"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.62,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19509",
+    "name": "Stade Rennes",
+    "varianten": [
+     "Stade Rennais F.C.",
+     "Stade Rennais Football Club",
+     "Stade Rennais UC",
+     "Stade Rennais FC",
+     "Stade Rennais",
+     "Rennes",
+     "Rennais",
+     "SRFC"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.6,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19516",
+    "name": "OSC Lille",
+    "varianten": [
+     "Lille OSC",
+     "LOSC",
+     "Olympique Lillois",
+     "Lille Olympique Sporting Club",
+     "Olympique Lille",
+     "Lille"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.7,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19521",
+    "name": "AS Saint-Étienne",
+    "varianten": [
+     "AS St. Etienne",
+     "AS Saint-Etienne",
+     "AS St. Étienne",
+     "AS Saint-Étienne Loire",
+     "AS St.-Étienne",
+     "Saint-Étienne",
+     "A.S. Saint-Etienne",
+     "Saint-Etienne",
+     "ASSE",
+     "A.S. Saint Étienne",
+     "A.S. Saint Etienne",
+     "AS Saint Etienne",
+     "A.S. Saint-Étienne"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.66,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q126334",
+    "name": "Racing Straßburg",
+    "varianten": [
+     "RC Strasbourg Alsace",
+     "RC Strasbourg",
+     "RCSA",
+     "Racing Strassburg",
+     "Racing Club Strassburg",
+     "Racing Club de Strasbourg",
+     "Racing Club de Strasbourg Alsace",
+     "Racing Strasbourg",
+     "Racing",
+     "Strasbourg"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.58,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q182876",
+    "name": "AJ Auxerre",
+    "varianten": [
+     "Association de la Jeunesse Auxerroise",
+     "Association de la Jeunesse auxerroise",
+     "Auxerre",
+     "AJA",
+     "Les Icaunais"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.55,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19513",
+    "name": "HSC Montpellier",
+    "varianten": [
+     "Montpellier Hérault Sport Club",
+     "Montpellier HSC",
+     "MHSC",
+     "Montpellier Hérault SC",
+     "SC Montpellier",
+     "Montpellier Herault Sport Club",
+     "MPSC",
+     "MPSCL",
+     "SOM",
+     "MLSC"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.56,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19518",
+    "name": "FC Toulouse",
+    "varianten": [
+     "Toulouse FC",
+     "Toulouse Football Club",
+     "Toulouse F.C.",
+     "Toulouse",
+     "TFC"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.55,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q208228",
+    "name": "Stade Reims",
+    "varianten": [
+     "Stade de Reims",
+     "Stade de Reims Champagne",
+     "club creado por coquelin"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.58,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q221525",
+    "name": "FC Metz",
+    "varianten": [
+     "FV Metz",
+     "Football Club de Metz",
+     "FCM",
+     "Football Club of Metz",
+     "Metz Football Club",
+     "Fc Metz",
+     "F.C. Metz",
+     "FcMetz"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.58,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q48911",
+    "name": "FC Lorient",
+    "varianten": [
+     "F.C. Lorient",
+     "FC Lorient Bretagne-Sud",
+     "Football Club Lorient-Bretagne Sud"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.57,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19512",
+    "name": "FC Sochaux",
+    "varianten": [
+     "FC Sochaux-Montbéliard",
+     "Sochaux",
+     "F.C. Sochaux-Montbeliard",
+     "FC Sochaux-Montbeliard",
+     "FCSM"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q19523",
+    "name": "AS Nancy",
+    "varianten": [
+     "A.S. Nancy-Lorraine",
+     "Association Sportive Nancy Lorraine",
+     "ASNL",
+     "AS Nancy-Lorraine",
+     "AS Nancy Lorraine",
+     "Association sportive Nancy-Lorraine"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q208399",
+    "name": "SC Bastia",
+    "varianten": [
+     "SEC Bastia",
+     "Sporting Club de Bastia",
+     "Sporting Club Bastiais",
+     "Bastia"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q328658",
+    "name": "Le Havre AC",
+    "varianten": [
+     "AC Le Havre",
+     "Le Havre Athletic Club",
+     "Le Havre",
+     "HAC",
+     "Les Ciel et Marine"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q459148",
+    "name": "EA Guingamp",
+    "varianten": [
+     "En Avant de Guingamp",
+     "EAG",
+     "Guingamp"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q298267",
+    "name": "AS Cannes",
+    "varianten": [
+     "Association Sportive de Cannes Football",
+     "Association Sportive de Cannes"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.33,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q522283",
+    "name": "Red Star Paris",
+    "varianten": [
+     "Red Star F.C."
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.32,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q608988",
+    "name": "CS Sedan",
+    "varianten": [
+     "CS Sedan Ardennes",
+     "Club Sportif Sedan Ardennes"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.33,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q982889",
+    "name": "Racing Club de France",
+    "varianten": [
+     "Racing Club de France Football",
+     "Racing Paris",
+     "Racing Club de France 92",
+     "RC Paris",
+     "Racing Club de Paris",
+     "R.C. France Football 92",
+     "Racing Club de France Colombes 92",
+     "RCF Paris"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.31,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q940001",
+    "name": "FC Sète",
+    "varianten": [
+     "FC Sète 34",
+     "FC Sete",
+     "F.C. Sète 34",
+     "SC Sétois"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.29,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q1022931",
+    "name": "CA Paris",
+    "varianten": [
+     "CA Paris-Charenton"
+    ],
+    "sprachversionen": 17,
+    "bekanntheit": 0.17,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q959103",
+    "name": "Club Français Paris",
+    "varianten": [
+     "Club Français",
+     "Club Francais"
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.14,
+    "etwa_1_von": 35
+   },
+   {
+    "qid": "Q1383478",
+    "name": "Excelsior AC Roubaix",
+    "varianten": [],
+    "sprachversionen": 13,
+    "bekanntheit": 0.13,
+    "etwa_1_von": 39
+   },
+   {
+    "qid": "Q1968245",
+    "name": "Olympique Paris",
+    "varianten": [
+     "Olympique de Paris"
+    ],
+    "sprachversionen": 10,
+    "bekanntheit": 0.1,
+    "etwa_1_von": 60
+   },
+   {
+    "qid": "Q462677",
+    "name": "CASG Paris",
+    "varianten": [
+     "CASG"
+    ],
+    "sprachversionen": 7,
+    "bekanntheit": 0.07,
+    "etwa_1_von": 106
+   }
+  ]
+ },
+ {
+  "id": "knvb-pokal-sieger",
+  "text": "Nenn einen Verein, der den niederländischen Pokal (KNVB-Beker) gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "KNVB Cup",
+    "revision": 1389358158
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "KNVB-Pokal",
+    "revision": 271745392
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q11938",
+    "name": "PSV Eindhoven",
+    "varianten": [
+     "PSV",
+     "Philips Sport Vereniging",
+     "Eindhoven Football Club"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.812,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q134241",
+    "name": "Feyenoord Rotterdam",
+    "varianten": [
+     "Feyenoord",
+     "Feijenoord Rotterdam",
+     "FeyenoordRotterdam"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.812,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q81888",
+    "name": "Ajax Amsterdam",
+    "varianten": [
+     "AFC Ajax",
+     "Amsterdamsche Football Club Ajax",
+     "Ajax"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q191264",
+    "name": "AZ Alkmaar",
+    "varianten": [
+     "Alkmaar Zaanstreek",
+     "AZ '67",
+     "The Cheese Farmers"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.634,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19603",
+    "name": "FC Twente Enschede",
+    "varianten": [
+     "FC Twente",
+     "Twente Enschede",
+     "Football Club Twente"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.703,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q200321",
+    "name": "SC Heerenveen",
+    "varianten": [
+     "sc Heerenveen",
+     "Sportclub Heerenveen"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.545,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q209895",
+    "name": "Sparta Rotterdam",
+    "varianten": [
+     "Sparta"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.545,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q219233",
+    "name": "Vitesse Arnheim",
+    "varianten": [
+     "SBV Vitesse",
+     "Stichting Betaald Voetbal Vitesse",
+     "Vitesse Arnhem",
+     "SBV Vitesse Arnhem",
+     "Vitesse"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.535,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q24680",
+    "name": "FC Utrecht",
+    "varianten": [
+     "Football Club Utrecht"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.535,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q24711",
+    "name": "FC Groningen",
+    "varianten": [
+     "Football Club Groningen"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.574,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q24904",
+    "name": "ADO Den Haag",
+    "varianten": [],
+    "sprachversionen": 50,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q269151",
+    "name": "PEC Zwolle",
+    "varianten": [
+     "FC Zwolle",
+     "PEC",
+     "PEC Zwolle '82"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.446,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q332664",
+    "name": "Willem II Tilburg",
+    "varianten": [
+     "Willem II",
+     "Willem II. Tilburg"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.465,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q749589",
+    "name": "Go Ahead Eagles",
+    "varianten": [],
+    "sprachversionen": 46,
+    "bekanntheit": 0.455,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q24689",
+    "name": "VVV-Venlo",
+    "varianten": [
+     "Venlose Voetbal Vereniging Venlo"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.426,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q24719",
+    "name": "Roda JC Kerkrade",
+    "varianten": [],
+    "sprachversionen": 42,
+    "bekanntheit": 0.416,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q332642",
+    "name": "NAC Breda",
+    "varianten": [
+     "NOAD ADVENDO Combinatie",
+     "NAC",
+     "NACB"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.416,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q854167",
+    "name": "Fortuna Sittard",
+    "varianten": [
+     "Fortuna Geleen"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.436,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1045811",
+    "name": "FC Dordrecht",
+    "varianten": [
+     "Dordrecht'90",
+     "SVV/Dordrecht'90",
+     "Football Club Dordrecht"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.317,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q876699",
+    "name": "FC Eindhoven",
+    "varianten": [
+     "Football Club Eindhoven"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.317,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q854141",
+    "name": "HFC Haarlem",
+    "varianten": [
+     "Haarlemsche Football Club"
+    ],
+    "sprachversionen": 27,
+    "bekanntheit": 0.267,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q138655",
+    "name": "HVV Den Haag",
+    "varianten": [],
+    "sprachversionen": 21,
+    "bekanntheit": 0.208,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q914527",
+    "name": "RAP Amsterdam",
+    "varianten": [
+     "AVV RAP"
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.139,
+    "etwa_1_von": 35
+   },
+   {
+    "qid": "Q1781676",
+    "name": "Koninklijke HFC",
+    "varianten": [
+     "Koninklijke Haarlemsche Football Club"
+    ],
+    "sprachversionen": 12,
+    "bekanntheit": 0.119,
+    "etwa_1_von": 45
+   },
+   {
+    "qid": "Q516795",
+    "name": "FC Wageningen",
+    "varianten": [],
+    "sprachversionen": 10,
+    "bekanntheit": 0.099,
+    "etwa_1_von": 61
+   },
+   {
+    "qid": "Q2713355",
+    "name": "Houdt Braef Stant Craeyenhout",
+    "varianten": [
+     "HBS-Craeyenhout"
+    ],
+    "sprachversionen": 9,
+    "bekanntheit": 0.089,
+    "etwa_1_von": 72
+   },
+   {
+    "qid": "Q519999",
+    "name": "Quick Den Haag",
+    "varianten": [],
+    "sprachversionen": 9,
+    "bekanntheit": 0.089,
+    "etwa_1_von": 72
+   },
+   {
+    "qid": "Q2266247",
+    "name": "VOC Rotterdam",
+    "varianten": [
+     "VOC",
+     "Volharding Olympia Combinatie"
+    ],
+    "sprachversionen": 7,
+    "bekanntheit": 0.069,
+    "etwa_1_von": 107
+   }
+  ]
+ },
+ {
+  "id": "schottischer-pokal",
+  "text": "Nenn einen Verein, der den schottischen Pokal gewonnen hat",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Scottish Cup finals",
+    "revision": 1379085674
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Scottish FA Cup",
+    "revision": 270154557
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q187326",
+    "name": "FC Aberdeen",
+    "varianten": [
+     "Aberdeen F.C.",
+     "Aberdeen FC",
+     "Aberdeen Football Club",
+     "Aberdeen",
+     "AFC",
+     "The Dons"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.795,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q19593",
+    "name": "Celtic Glasgow",
+    "varianten": [
+     "Celtic F.C.",
+     "Celtic FC",
+     "The Tic",
+     "The Hoops",
+     "Celtic",
+     "CelticFC",
+     "The Bhoys",
+     "Celtic Glasgow F.C.",
+     "Bhoys",
+     "The Celtic Football Club",
+     "Glasgow Celtic",
+     "Celtic Football Club",
+     "Celtic plc",
+     "The Celts",
+     "CFC"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.987,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q19597",
+    "name": "Glasgow Rangers",
+    "varianten": [
+     "Rangers F.C.",
+     "Glasgow Rangers F.C.",
+     "Billy Boys",
+     "Rangers FC",
+     "Rangers Football Club",
+     "Rangers",
+     "RFC",
+     "The Gers"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q202093",
+    "name": "Heart of Midlothian",
+    "varianten": [
+     "Heart of Midlothian F.C.",
+     "Heart of Midlothian FC",
+     "Heart of Midlothian Football Club",
+     "FC Heart of Midlothian",
+     "Hearts"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.731,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q192597",
+    "name": "Hibernian Edinburgh",
+    "varianten": [
+     "Hibernian F.C.",
+     "Hibernian FC",
+     "Hi-bees",
+     "The Hibs",
+     "FC Hibernian",
+     "Hibs",
+     "Hibernian Football Club",
+     "Hibees",
+     "Hibernian",
+     "HFC"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q192873",
+    "name": "Dundee United",
+    "varianten": [
+     "Dundee United F.C.",
+     "Dundee Utd.",
+     "Dundee Utd",
+     "FC Dundee United",
+     "Dundee United Football Club",
+     "Dundee United FC",
+     "United",
+     "DUFC",
+     "The Terrors",
+     "The Tangerines",
+     "Dundee Hibernian"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.705,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q210961",
+    "name": "FC Kilmarnock",
+    "varianten": [
+     "Kilmarnock F.C.",
+     "Kilmarnock Football Club",
+     "Killie",
+     "Kilmarnock FC",
+     "Kilmarnock",
+     "KFC"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.641,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q216523",
+    "name": "FC Motherwell",
+    "varianten": [
+     "Motherwell F.C.",
+     "The Steelmen",
+     "The Well",
+     "Motherwell FC",
+     "Motherwell Football Club",
+     "Motherwell",
+     "Well",
+     "MFC"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.654,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q319136",
+    "name": "FC St. Mirren",
+    "varianten": [
+     "St. Mirren F.C.",
+     "Saint Mirren Football Club",
+     "St. Mirren Football Club",
+     "St Mirren Football Club",
+     "The Buddies",
+     "St. Mirren FC",
+     "St Mirren F.C.",
+     "St Mirren FC",
+     "St. Mirren",
+     "St Mirren"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.603,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q335483",
+    "name": "FC Dundee",
+    "varianten": [
+     "Dundee F.C.",
+     "Dundee FC",
+     "Dundee Football Club",
+     "Dundee",
+     "The Dee",
+     "DFC"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.603,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q219241",
+    "name": "FC Falkirk",
+    "varianten": [
+     "Falkirk F.C.",
+     "The Bairns",
+     "Falkirk Football Club",
+     "Falkirk FC",
+     "Falkirk",
+     "FFC"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.551,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q268776",
+    "name": "FC St. Johnstone",
+    "varianten": [
+     "St Johnstone F.C.",
+     "St Johnstone Football Club",
+     "St Johnstone",
+     "SJFC",
+     "The Saints"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.564,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q309059",
+    "name": "Inverness Caledonian Thistle",
+    "varianten": [
+     "Inverness Caledonian Thistle F.C.",
+     "Inverness Caledonian Thistle FC",
+     "Caley Jags",
+     "Inverness",
+     "ICTFC",
+     "Caley Thistle"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.551,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q1059399",
+    "name": "FC Dumbarton",
+    "varianten": [
+     "Dumbarton F.C.",
+     "The sons of the rock",
+     "Sons of the rock",
+     "Dumbarton Football Club",
+     "Dumbarton FC"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q390256",
+    "name": "Dunfermline Athletic",
+    "varianten": [
+     "Dunfermline Athletic F.C.",
+     "Dunfermline Athletic FC",
+     "Dunfermline Athletic Football Club",
+     "The Pars",
+     "Dunfermline",
+     "Athletic",
+     "DAFC"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q822722",
+    "name": "Partick Thistle",
+    "varianten": [
+     "Partick Thistle F.C.",
+     "The Jags",
+     "Partick Thistle Football Club",
+     "Partick Thistle FC"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q852753",
+    "name": "FC Queen’s Park",
+    "varianten": [
+     "Queen's Park F.C.",
+     "Queens Park F.C.",
+     "Queen's Park Football Club",
+     "Queen's Park FC",
+     "FC Queen's Park",
+     "Queen's Park",
+     "The Spiders",
+     "QPFC"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.436,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1059415",
+    "name": "FC Clyde",
+    "varianten": [
+     "Clyde F.C.",
+     "Clyde Football Club",
+     "The Bully Wee",
+     "Clyde FC"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.385,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q867876",
+    "name": "Greenock Morton",
+    "varianten": [
+     "Greenock Morton F.C.",
+     "FC Morton",
+     "Greenock Morton Football Club",
+     "Greenock Morton FC",
+     "Morton Football Club",
+     "Morton FC",
+     "Morton F.C.",
+     "The Ton",
+     "F.C. Morton"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.372,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q1059430",
+    "name": "FC East Fife",
+    "varianten": [
+     "East Fife F.C.",
+     "East Fife",
+     "East Fife Football Club",
+     "The Fifers",
+     "East Fife FC"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.282,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q531108",
+    "name": "Third Lanark",
+    "varianten": [
+     "Third Lanark A.C.",
+     "3rd Lanark RV",
+     "Third Lanark RV A.C.",
+     "Third Lanark RV"
+    ],
+    "sprachversionen": 21,
+    "bekanntheit": 0.269,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q1387817",
+    "name": "FC Vale of Leven",
+    "varianten": [
+     "Vale of Leven F.C.",
+     "Vale of Leven FC",
+     "Vale of Leven Football Club"
+    ],
+    "sprachversionen": 15,
+    "bekanntheit": 0.192,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q1387562",
+    "name": "FC Renton",
+    "varianten": [
+     "Renton F.C."
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.179,
+    "etwa_1_von": 23
+   },
+   {
+    "qid": "Q2032836",
+    "name": "FC St. Bernard’s",
+    "varianten": [
+     "St. Bernard's F.C.",
+     "St Bernard's F.C."
+    ],
+    "sprachversionen": 10,
+    "bekanntheit": 0.128,
+    "etwa_1_von": 40
+   }
+  ]
+ },
+ {
+  "id": "schottische-meister",
+  "text": "Nenn einen Verein, der Schottischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Scottish football champions",
+    "revision": 1379661420
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der schottischen Fußballmeister",
+    "revision": 267121152
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q187326",
+    "name": "FC Aberdeen",
+    "varianten": [
+     "Aberdeen F.C.",
+     "Aberdeen FC",
+     "Aberdeen Football Club",
+     "Aberdeen",
+     "AFC",
+     "The Dons"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.795,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q19593",
+    "name": "Celtic Glasgow",
+    "varianten": [
+     "Celtic F.C.",
+     "Celtic FC",
+     "The Tic",
+     "The Hoops",
+     "Celtic",
+     "CelticFC",
+     "The Bhoys",
+     "Celtic Glasgow F.C.",
+     "Bhoys",
+     "The Celtic Football Club",
+     "Glasgow Celtic",
+     "Celtic Football Club",
+     "Celtic plc",
+     "The Celts",
+     "CFC"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.987,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q19597",
+    "name": "Glasgow Rangers",
+    "varianten": [
+     "Rangers F.C.",
+     "Glasgow Rangers F.C.",
+     "Billy Boys",
+     "Rangers FC",
+     "Rangers Football Club",
+     "Rangers",
+     "RFC",
+     "The Gers"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q202093",
+    "name": "Heart of Midlothian",
+    "varianten": [
+     "Heart of Midlothian F.C.",
+     "Heart of Midlothian FC",
+     "Heart of Midlothian Football Club",
+     "FC Heart of Midlothian",
+     "Hearts"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.731,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q192597",
+    "name": "Hibernian Edinburgh",
+    "varianten": [
+     "Hibernian F.C.",
+     "Hibernian FC",
+     "Hi-bees",
+     "The Hibs",
+     "FC Hibernian",
+     "Hibs",
+     "Hibernian Football Club",
+     "Hibees",
+     "Hibernian",
+     "HFC"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.692,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q192873",
+    "name": "Dundee United",
+    "varianten": [
+     "Dundee United F.C.",
+     "Dundee Utd.",
+     "Dundee Utd",
+     "FC Dundee United",
+     "Dundee United Football Club",
+     "Dundee United FC",
+     "United",
+     "DUFC",
+     "The Terrors",
+     "The Tangerines",
+     "Dundee Hibernian"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.705,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q210961",
+    "name": "FC Kilmarnock",
+    "varianten": [
+     "Kilmarnock F.C.",
+     "Kilmarnock Football Club",
+     "Killie",
+     "Kilmarnock FC",
+     "Kilmarnock",
+     "KFC"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.641,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q216523",
+    "name": "FC Motherwell",
+    "varianten": [
+     "Motherwell F.C.",
+     "The Steelmen",
+     "The Well",
+     "Motherwell FC",
+     "Motherwell Football Club",
+     "Motherwell",
+     "Well",
+     "MFC"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.654,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q335483",
+    "name": "FC Dundee",
+    "varianten": [
+     "Dundee F.C.",
+     "Dundee FC",
+     "Dundee Football Club",
+     "Dundee",
+     "The Dee",
+     "DFC"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.603,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1059399",
+    "name": "FC Dumbarton",
+    "varianten": [
+     "Dumbarton F.C.",
+     "The sons of the rock",
+     "Sons of the rock",
+     "Dumbarton Football Club",
+     "Dumbarton FC"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q531108",
+    "name": "Third Lanark",
+    "varianten": [
+     "Third Lanark A.C.",
+     "3rd Lanark RV",
+     "Third Lanark RV A.C.",
+     "Third Lanark RV"
+    ],
+    "sprachversionen": 21,
+    "bekanntheit": 0.269,
+    "etwa_1_von": 12
+   }
+  ]
+ },
+ {
+  "id": "belgische-meister",
+  "text": "Nenn einen Verein, der Belgischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Belgian football champions",
+    "revision": 1364055774
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Belgische Fußballmeisterschaft",
+    "revision": 272900319
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q18232",
+    "name": "KAA Gent",
+    "varianten": [
+     "Koninklijke Atletiek Associatie Gent",
+     "K.A.A. Gent",
+     "Gent",
+     "Ghent"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.817,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q187528",
+    "name": "RSC Anderlecht",
+    "varianten": [
+     "R.S.C. Anderlecht",
+     "Royal Sporting Club Anderlecht",
+     "RSCA",
+     "Anderlecht"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q190561",
+    "name": "Standard Lüttich",
+    "varianten": [
+     "Standard Liège",
+     "Royal Standard Club de Liège",
+     "Standard Liege",
+     "Royal Standard Club de Liege"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.915,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q190916",
+    "name": "FC Brügge",
+    "varianten": [
+     "Club Brugge K.V.",
+     "Club Brugge KV",
+     "Club Brügge",
+     "Club Brugge",
+     "Club Brügge KV",
+     "Club Bruges",
+     "Club Bruges KV"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.93,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q216032",
+    "name": "KRC Genk",
+    "varianten": [
+     "K.R.C. Genk",
+     "THOR Waterschei",
+     "Racing Genk",
+     "Koninklijke Racing Club Genk"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.803,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q113000",
+    "name": "KV Mechelen",
+    "varianten": [
+     "FC Malines",
+     "Y.R. K.V. Mechelen",
+     "K.V. Mechelen",
+     "YR KV Mechelen"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.69,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q196160",
+    "name": "Royale Union Saint-Gilloise",
+    "varianten": [
+     "Union Saint-Gilloise",
+     "USG",
+     "RUSG",
+     "R. Union Saint-Gilloise",
+     "Union St.-Gilloise",
+     "Royale Union St.-Gilloise",
+     "R. Union St.-Gilloise"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.634,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q364698",
+    "name": "Cercle Brügge",
+    "varianten": [
+     "Cercle Brugge K.S.V.",
+     "Cercle Brugge",
+     "Cercle Brugge KSV"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.648,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q732002",
+    "name": "Royal Antwerpen",
+    "varianten": [
+     "Royal Antwerp F.C.",
+     "FC Antwerpen",
+     "Royal Antwerp",
+     "Royal Antwerpen FC",
+     "Royal Anvers FC",
+     "Royal Antwerp FC",
+     "Antwerp FC",
+     "Antwerp F.C."
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.676,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q725018",
+    "name": "Lierse SK",
+    "varianten": [
+     "Lierse S.K.",
+     "SK Lierse",
+     "K. Lierse S.K."
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.507,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q1347229",
+    "name": "RFC Lüttich",
+    "varianten": [
+     "R.F.C. de Liège",
+     "RFC Liegeois",
+     "FC Lüttich",
+     "RFC Liege",
+     "Royal Football Club de Liège",
+     "R.F.C. de Liege",
+     "Royal Football Club de Liege"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.408,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q849139",
+    "name": "KSK Beveren",
+    "varianten": [
+     "K.S.K. Beveren"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.423,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q2312558",
+    "name": "Racing White Daring Molenbeek",
+    "varianten": [
+     "RWDM",
+     "White Star Club (de Bruxelles)",
+     "White Star Athletic Club",
+     "White Star Woluwe AC",
+     "Royal White Star AC",
+     "Royal Racing White",
+     "Football Club Molenbeek Brussels Strombeek",
+     "Strombeek Football Club",
+     "Football Club Strombeek",
+     "Koninklijke Football Club Strombeek",
+     "Football Club Molenbeek Brussels",
+     "FC Brussels",
+     "RWDM Brussels FC"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.324,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q685182",
+    "name": "K. Beerschot V.A.C.",
+    "varianten": [
+     "Beerschot AC",
+     "Beerschot A.C.",
+     "Germinal Beerschot",
+     "Germinal Beerschot Antwerpen",
+     "Germinal Ekeren",
+     "GB Antwerpen",
+     "KFC Germinal Beerschot"
+    ],
+    "sprachversionen": 20,
+    "bekanntheit": 0.282,
+    "etwa_1_von": 11
+   }
+  ]
+ },
+ {
+  "id": "oesterreichische-meister",
+  "text": "Nenn einen Verein, der Österreichischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Austrian football champions",
+    "revision": 1371306863
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Österreichische Fußballmeisterschaft",
+    "revision": 271269094
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q124007617",
+    "name": "SK Sturm Graz",
+    "varianten": [
+     "Sportklub Puntigamer Sturm Graz",
+     "SK Sturm",
+     "SK Puntigamer Sturm Graz",
+     "SK Raika Sturm Graz",
+     "Puntigamer Sturm Graz",
+     "SK Stabil Fenster Sturm Graz",
+     "SK Sturm Graz 1909",
+     "Sturm Graz",
+     "SK Sturm Durisol Graz"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.839,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q131209",
+    "name": "FK Austria Wien",
+    "varianten": [
+     "Prater SV",
+     "Austria Magna",
+     "Fußballklub Austria Wien",
+     "Wiener Amateur SV",
+     "FK Austria Magna",
+     "Austria Wien",
+     "Austria Vienna"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.935,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q131215",
+    "name": "SK Rapid Wien",
+    "varianten": [
+     "Sportklub Rapid Wien",
+     "Rapid Wien",
+     "Ultras Rapid",
+     "Sportclub Rapid",
+     "SK Rapid",
+     "Sportklub Rapid",
+     "Erster Wiener Arbeiter-Fußball-Club",
+     "Rapid Vienna"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.968,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q392310",
+    "name": "LASK",
+    "varianten": [
+     "LASK Linz",
+     "Linzer Athletik-Sport-Klub",
+     "Linzer ASK",
+     "FC LASK Linz",
+     "L.A.S.K. Linz"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.79,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q994811",
+    "name": "FC Red Bull Salzburg",
+    "varianten": [
+     "SV Wüstenrot Salzburg",
+     "Casino Salzburg",
+     "SV Casino Salzburg",
+     "FC Rapid Salzburg",
+     "FC Hertha Salzburg",
+     "RB Salzburg",
+     "TSV Austria Salzburg",
+     "Red Bull Salzburg II",
+     "FC Red Bull Salzburg II",
+     "Red Bull Salzburg",
+     "Football Club Red Bull Salzburg",
+     "Red Bull",
+     "Salzburg",
+     "FCRBS"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q659780",
+    "name": "Grazer AK",
+    "varianten": [
+     "Liebherr GAK",
+     "Grazer Athletiksport Klub",
+     "Grazer Athletik-Klub",
+     "Grazer A.K.",
+     "GAK",
+     "GAK 1902",
+     "Grazer AK FuÃŸball",
+     "Grazer AK 1902"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.613,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q698702",
+    "name": "Admira Wacker",
+    "varianten": [
+     "VfB Admira Wacker Mödling",
+     "Admira/Wacker Mödling",
+     "Admira-Wacker",
+     "Nordea Admira",
+     "FC Trenkwalder Admira",
+     "FC Trenkwalder Admira Wacker Mödling",
+     "Admira Wacker Mödling",
+     "FC Admira Wacker",
+     "VfB Nordea Admira Wacker Mödling",
+     "FC Admira/Wacker",
+     "VfB Admira Mödling",
+     "Admira Mödling",
+     "Trenkwalder Admira",
+     "VfB Trenkwalder Admira Wacker",
+     "FC Admira Wacker Mödling",
+     "SK Admira Wien",
+     "AdmiraWacker"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.677,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q686826",
+    "name": "First Vienna FC 1894",
+    "varianten": [
+     "First Vienna FC",
+     "First Vienna",
+     "Vienna Wien",
+     "Vienna FC",
+     "First Vienna FC 1894 Wien",
+     "Fernwärme First Vienna FC 1894",
+     "FC Vienna",
+     "Vienna FC 1894",
+     "First Vienna FC 94 Wien",
+     "Fernwärme Vienna",
+     "First Vienna F.C. 1894",
+     "First Vienna Football Club 1894"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.468,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q266962",
+    "name": "Wiener Sport-Club",
+    "varianten": [],
+    "sprachversionen": 26,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q2291116",
+    "name": "FC Wacker Innsbruck",
+    "varianten": [
+     "SSW Innsbruck",
+     "FC Sturm Innsbruck"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.371,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q595792",
+    "name": "FC Stahl Linz",
+    "varianten": [
+     "FC Linz"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.371,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q255270",
+    "name": "SC Hakoah Wien",
+    "varianten": [
+     "Hakoah Vienna",
+     "Sport Club Hakoah Wien"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.355,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q696474",
+    "name": "Floridsdorfer AC",
+    "varianten": [
+     "FAC Wien",
+     "Floridsdorfer AC Wien",
+     "Floridsdorfer Athletiksport-Club",
+     "Floridsdorfer A.C."
+    ],
+    "sprachversionen": 20,
+    "bekanntheit": 0.323,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q581990",
+    "name": "Wiener AC",
+    "varianten": [
+     "Wiener Athletiksport Club"
+    ],
+    "sprachversionen": 18,
+    "bekanntheit": 0.29,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q696468",
+    "name": "Wiener AF",
+    "varianten": [
+     "Wiener A.F.",
+     "Wiener Association FC",
+     "Wiener Associationfootball-Club",
+     "Wiener Associations-Football-Club",
+     "WAF Vorwärts Brigittenau",
+     "Wiener Athletik Fussball",
+     "Wr. Athletik Fußball pinova Telekom",
+     "WAF"
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.226,
+    "etwa_1_von": 16
+   }
+  ]
+ },
+ {
+  "id": "tuerkische-meister",
+  "text": "Nenn einen Verein, der Türkischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "inklusive der Landesmeisterschaften vor der Süper Lig",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Turkish football champions",
+    "revision": 1383833258
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der türkischen Fußballmeister",
+    "revision": 271675032
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q172567",
+    "name": "Beşiktaş Istanbul",
+    "varianten": [
+     "Beşiktaş J.K.",
+     "Beşiktaş Jimnastik Kulübü",
+     "Beşiktaş JK",
+     "Besiktas JK",
+     "Besiktas Jimnastik Kulübü",
+     "Besiktas Istanbul",
+     "Beşiktaş JK (Fußball)",
+     "BJK",
+     "Besiktas",
+     "Besiktas J.K.",
+     "Beşiktaş",
+     "Besiktas Jimnastik Kulubu",
+     "B.J.K.",
+     "Beşiktaş J.K. (Football)"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.901,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q495299",
+    "name": "Galatasaray Istanbul",
+    "varianten": [
+     "Galatasaray S.K.",
+     "Galatasaray Spor Kulübü",
+     "Galatasaray AŞ",
+     "Galatasaray",
+     "Galatasaray Sports Club"
+    ],
+    "sprachversionen": 91,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q6601875",
+    "name": "Fenerbahçe Istanbul",
+    "varianten": [
+     "Fenerbahçe Futbol A.Ş.",
+     "Fenerbahçe",
+     "Fener",
+     "Fenerbahçe SK",
+     "Fenerbahçe Spor Kulübü",
+     "Fenerbahçe Sport Klub",
+     "Fenerbahçe Sports Club",
+     "Fenerbahce",
+     "Fenerbahce S.K.",
+     "Fenerbahce SK",
+     "Fenerbahce Spor Kulubu",
+     "Fenerbahce Sports Club",
+     "Fenerbahçe SK Football"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.967,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q192641",
+    "name": "Trabzonspor",
+    "varianten": [
+     "Trabzonspor Kulübü"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.67,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q857938",
+    "name": "Başakşehir FK",
+    "varianten": [
+     "İstanbul Başakşehir F.K.",
+     "Istanbul BB",
+     "Istanbul Büyüksehir Belediyespor",
+     "Istanbul Başakşehir FK",
+     "Medipol Başakşehir Futbol Kulübü",
+     "Medipol Başakşehir",
+     "Medipol Başakşehir FK",
+     "RAMS Başakşehir FK",
+     "İBFK",
+     "ibfk",
+     "İstanbul Başakşehir",
+     "Başakşehir F.K."
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.615,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q203573",
+    "name": "Bursaspor",
+    "varianten": [],
+    "sprachversionen": 53,
+    "bekanntheit": 0.582,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q492826",
+    "name": "MKE Ankaragücü",
+    "varianten": [
+     "Ankaragücü",
+     "Ankaragücü SK"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.473,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q641373",
+    "name": "Gençlerbirliği Ankara",
+    "varianten": [
+     "Gençlerbirliği S.K.",
+     "Genclerbirligi Ankara",
+     "Gençlerbirligi",
+     "Gençlerbirliği",
+     "Gençlerbirligi Ankara",
+     "Genclerbirligi",
+     "Gençlerbirliği Spor Kulübü"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.462,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1423118",
+    "name": "Göztepe Izmir",
+    "varianten": [
+     "Göztepe S.K.",
+     "Göztepe SK",
+     "Göztepe A.Ş.",
+     "Göztepe Sportif Yatırımlar A.Ş.",
+     "Goztepe Izmir"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.418,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q344328",
+    "name": "İstanbulspor",
+    "varianten": [
+     "İstanbulspor A.Ş.",
+     "Istanbulspor",
+     "İstanbulspor Anonim Şirketi",
+     "Istanbulspor Anonim Sirketi",
+     "Istanbulspor AS",
+     "İstanbulspor AŞ"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.319,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q556437",
+    "name": "Ankara Demirspor",
+    "varianten": [],
+    "sprachversionen": 11,
+    "bekanntheit": 0.121,
+    "etwa_1_von": 44
+   },
+   {
+    "qid": "Q5398173",
+    "name": "Eskişehir Demirspor",
+    "varianten": [],
+    "sprachversionen": 4,
+    "bekanntheit": 0.044,
+    "etwa_1_von": 222
+   },
+   {
+    "qid": "Q5626968",
+    "name": "Güneş SK",
+    "varianten": [],
+    "sprachversionen": 4,
+    "bekanntheit": 0.044,
+    "etwa_1_von": 222
+   },
+   {
+    "qid": "Q6932255",
+    "name": "Muhafızgücü Ankara",
+    "varianten": [
+     "Muhafızgücü"
+    ],
+    "sprachversionen": 4,
+    "bekanntheit": 0.044,
+    "etwa_1_von": 222
+   }
+  ]
+ },
+ {
+  "id": "brasilianische-meister",
+  "text": "Nenn einen Verein, der Brasilianischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "Männer, seit 1959 (Taça Brasil, Robertão, Série A)",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Brazilian football champions",
+    "revision": 1389335785
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der brasilianischen Fußballmeister",
+    "revision": 272819940
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q35933",
+    "name": "Corinthians São Paulo",
+    "varianten": [
+     "S.C. Corinthians Paulista",
+     "Sport Club Corinthians Paulista",
+     "Corinthians Sao Paulo",
+     "SC Corinthians",
+     "SC Corinthians Paulista",
+     "Corinthians Paulista",
+     "SCCP",
+     "Corinthians"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.778,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q478317",
+    "name": "Coritiba FC",
+    "varianten": [
+     "Coritiba F.C.",
+     "Coritiba Foot Ball Club",
+     "Coritiba"
+    ],
+    "sprachversionen": 126,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q17479",
+    "name": "Flamengo Rio de Janeiro",
+    "varianten": [
+     "Clube de Regatas do Flamengo",
+     "Flamengo",
+     "CR Flamengo",
+     "C.R. Flamengo"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.698,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q38568",
+    "name": "FC São Paulo",
+    "varianten": [
+     "São Paulo FC",
+     "São Paulo Futebol Clube"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.706,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q80955",
+    "name": "FC Santos",
+    "varianten": [
+     "Santos F.C.",
+     "Santos FC",
+     "Santos Futebol Clube"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.579,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q80964",
+    "name": "Palmeiras São Paulo",
+    "varianten": [
+     "Sociedade Esportiva Palmeiras",
+     "SE Palmeiras",
+     "Società Palestra Italia",
+     "Palmeiras"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.571,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q80987",
+    "name": "Fluminense FC",
+    "varianten": [
+     "Fluminense F.C.",
+     "Fluminense Futebol Clube",
+     "Fluminense Football Club",
+     "Fluminense",
+     "Fluminense Rio de Janeiro"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.54,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q188277",
+    "name": "Cruzeiro Belo Horizonte",
+    "varianten": [
+     "Cruzeiro E.C.",
+     "Cruzeiro Esporte Clube",
+     "Cruzeiro EC"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q221695",
+    "name": "Grêmio Porto Alegre",
+    "varianten": [
+     "Grêmio FBPA",
+     "Gremio FBPA",
+     "Gremio Foot-Ball Porto Alegrense",
+     "Grêmio Foot-Ball Porto Alegrense",
+     "FBPA",
+     "Grêmio",
+     "Grêmio FB Porto Alegrense",
+     "Gremio Porto Alegre",
+     "Grêmio FB Porto Alegre",
+     "Gremio",
+     "Grêmio Football Porto Alegrense",
+     "Grêmio F.B.P.A.",
+     "Gremio F.B.P.A.",
+     "G.F.B.P.A.",
+     "GFBPA"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.468,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q270995",
+    "name": "Atlético Mineiro",
+    "varianten": [
+     "Clube Atlético Mineiro",
+     "Atlético-MG",
+     "Atletico-MG",
+     "Clube Atletico Mineiro",
+     "Atletico Mineiro",
+     "Galo",
+     "CA Mineiro"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.452,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q80845",
+    "name": "Sport Club Internacional",
+    "varianten": [
+     "S.C. Internacional",
+     "Internacional",
+     "Internacional Porto Alegre",
+     "SC Internacional",
+     "S.C.I",
+     "SCI 1909",
+     "S.C.I 1909",
+     "SC Internacional Porto Alegre",
+     "SCI"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.468,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q80958",
+    "name": "Botafogo FR",
+    "varianten": [
+     "Botafogo F.R.",
+     "Botafogo Rio de Janeiro",
+     "Botafogo FC",
+     "Botafogo de Futebol e Regatas"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.476,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q5014111",
+    "name": "CR Vasco da Gama",
+    "varianten": [
+     "Club de Regatas Vasco da Gama",
+     "Clube de Regatas Vasco da Gama",
+     "Vasco da Gama",
+     "Vasco",
+     "CRVG",
+     "C.R. Vasco da Gama"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.413,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q506832",
+    "name": "Athletico Paranaense",
+    "varianten": [
+     "Club Athletico Paranaense",
+     "Club Atlético Paranaense"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.397,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q198032",
+    "name": "EC Bahia",
+    "varianten": [
+     "Esporte Clube Bahia",
+     "E.C. Bahia"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.31,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q219098",
+    "name": "Sport Recife",
+    "varianten": [
+     "Sport Club do Recife",
+     "SCR",
+     "Sport"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.294,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q1133475",
+    "name": "Guarani FC",
+    "varianten": [
+     "Guarani Futebol Clube",
+     "Guarani FC Campinas",
+     "Guarani F.C."
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.238,
+    "etwa_1_von": 15
+   }
+  ]
+ },
+ {
+  "id": "argentinische-meister",
+  "text": "Nenn einen Verein, der Argentinischer Meister war",
+  "stufe": "nerd",
+  "art": "verein",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of Argentine football champions",
+    "revision": 1391351858
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Liste der argentinischen Fußballmeister",
+    "revision": 273019162
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q15799",
+    "name": "River Plate",
+    "varianten": [
+     "Club Atlético River Plate",
+     "River",
+     "CA River Plate",
+     "River Plate Buenos Aires",
+     "C.A. River Plate",
+     "RiverPlate",
+     "CARP",
+     "C.A.R.P."
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.914,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q170703",
+    "name": "Boca Juniors",
+    "varianten": [
+     "Xeneizes",
+     "Boca Juniors Buenos Aires",
+     "CABJ",
+     "Club Atlético Boca Juniors",
+     "Club Atletico Boca Juniors",
+     "CA Boca Juniors"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q18640",
+    "name": "Gimnasia y Esgrima La Plata",
+    "varianten": [
+     "Club de Gimnasia y Esgrima La Plata",
+     "Gimnasia y Esgrima",
+     "Gimnasia y Esgrima de La Plata",
+     "Gimnasia y Esgrima LP",
+     "GyE La Plata",
+     "GELP",
+     "G.E.L.P."
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.864,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q214940",
+    "name": "Estudiantes de La Plata",
+    "varianten": [
+     "Club Estudiantes de La Plata",
+     "Estudiantes",
+     "Estudiantes LP"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.642,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q214978",
+    "name": "CA Independiente",
+    "varianten": [
+     "Club Atlético Independiente",
+     "Independiente Buenos Aires",
+     "Independiente",
+     "Independiente de Avellaneda"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.716,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q215163",
+    "name": "CA Vélez Sársfield",
+    "varianten": [
+     "Club Atlético Vélez Sarsfield",
+     "Club Atlético Vélez Sársfield",
+     "CA Velez Sarsfield",
+     "Club Atletico Velez Sarsfield",
+     "Velez Sarsfield"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.63,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q218282",
+    "name": "Club Atlético San Lorenzo de Almagro",
+    "varianten": [
+     "San Lorenzo de Almagro",
+     "CA San Lorenzo",
+     "CA San Lorenzo de Almagro",
+     "San Lorenzo",
+     "CASLA"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.691,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q221882",
+    "name": "Newell’s Old Boys",
+    "varianten": [
+     "Newell's Old Boys",
+     "Newells Old Boys"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.654,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q276533",
+    "name": "Racing Club de Avellaneda",
+    "varianten": [
+     "Racing Club",
+     "Racing Club Avellaneda",
+     "RC Avellaneda",
+     "Racing Club Asociación Civil",
+     "Racing",
+     "Racing Avellaneda"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.679,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q220621",
+    "name": "Argentinos Juniors",
+    "varianten": [
+     "AA Argentinos Juniors",
+     "Argentinos Juniors Buenos Aires",
+     "Asociacion Atletica Argentinos Juniors"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.58,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q318307",
+    "name": "Rosario Central",
+    "varianten": [
+     "Club Atlético Rosario Central",
+     "CA Rosario Central",
+     "Club Atletico Rosario Central"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.519,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q324589",
+    "name": "CA Lanús",
+    "varianten": [
+     "Club Atlético Lanús",
+     "CA Lanus",
+     "Club Atletico Lanus",
+     "Club Lanus"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.519,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q327172",
+    "name": "Club Atlético Huracán",
+    "varianten": [
+     "CA Huracán",
+     "CA Huracan",
+     "Huracan de Parque Patricios",
+     "Club Atletico Huracan"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.481,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q476836",
+    "name": "Arsenal Fútbol Club",
+    "varianten": [
+     "Arsenal de Sarandi",
+     "Arsenal da Sarandí",
+     "Arsenal F.C.",
+     "Arsenal Futbol Club"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q692646",
+    "name": "CA Banfield",
+    "varianten": [
+     "Club Atlético Banfield",
+     "Club Atletico Banfield"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.481,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q59962",
+    "name": "CA Belgrano",
+    "varianten": [
+     "Club Atlético Belgrano",
+     "Club Atletico Belgrano"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.37,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q775966",
+    "name": "Quilmes AC",
+    "varianten": [
+     "Quilmes Atlético Club",
+     "Quilmes Atletico Club",
+     "Quilmes Athletic Club"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.383,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q853053",
+    "name": "Chacarita Juniors",
+    "varianten": [
+     "CA Chacarita Juniors",
+     "Club Atlético Chacarita Juniors",
+     "Club Atletico Chacarita Juniors"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.383,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q910444",
+    "name": "Ferro Carril Oeste",
+    "varianten": [
+     "Club Ferro Carril Oeste"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.321,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q151907",
+    "name": "Club Atlético Platense",
+    "varianten": [
+     "Club Atletico Platense",
+     "Club Platense",
+     "CA Platense"
+    ],
+    "sprachversionen": 23,
+    "bekanntheit": 0.284,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q585480",
+    "name": "Club Sportivo Barracas Bolívar",
+    "varianten": [
+     "Sportivo Barracas",
+     "Club Sportivo Barracas"
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.173,
+    "etwa_1_von": 25
+   }
+  ]
+ },
+ {
+  "id": "goldener-schuh",
+  "text": "Nenn einen Gewinner des Goldenen Schuhs (bester Torjäger Europas)",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "seit 1968, ohne 1992–1996",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "European Golden Shoe",
+    "revision": 1392201210
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Goldener Schuh (UEFA)",
+    "revision": 271033113
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "varianten": [
+     "Cristiano Ronaldo dos Santos Aveiro",
+     "Ronaldo",
+     "El Bicho",
+     "CR7"
+    ],
+    "sprachversionen": 186,
+    "bekanntheit": 0.939,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q20110",
+    "name": "Francesco Totti",
+    "varianten": [
+     "Er Pupone",
+     "Totti"
+    ],
+    "sprachversionen": 117,
+    "bekanntheit": 0.591,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé",
+    "varianten": [
+     "Kylian Mbappé Lottin",
+     "Mbappé",
+     "Kylian Mbappe",
+     "Kylian Mbappe Lottin",
+     "Mbappe"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q26517",
+    "name": "Luis Suárez",
+    "varianten": [
+     "Luis Alberto Suárez Díaz",
+     "Luis Alberto Suárez"
+    ],
+    "sprachversionen": 105,
+    "bekanntheit": 0.53,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q529207",
+    "name": "Ronaldo",
+    "varianten": [
+     "O Fenômeno",
+     "Ronaldo Fenômeno",
+     "Il Fenomeno",
+     "Ronaldo Luís Nazário de Lima",
+     "Ronaldo Luis Nazário de Lima",
+     "Ronaldo Nazário",
+     "Ronaldinho"
+    ],
+    "sprachversionen": 107,
+    "bekanntheit": 0.54,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q151269",
+    "name": "Robert Lewandowski",
+    "varianten": [
+     "Lewy"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q162043",
+    "name": "Eusébio",
+    "varianten": [
+     "Eusébio da Silva Ferreira",
+     "Eusebio",
+     "Eusebio da Silva Ferreira",
+     "Euséddbio da Silva Ferreira",
+     "Eusebueno"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q28967995",
+    "name": "Erling Haaland",
+    "varianten": [
+     "Erling Braut Håland",
+     "Erling Braut Haaland",
+     "Erling Håland"
+    ],
+    "sprachversionen": 94,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q45901",
+    "name": "Thierry Henry",
+    "varianten": [
+     "Thierry Daniel Henry"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q969725",
+    "name": "Harry Kane",
+    "varianten": [
+     "Harry Edward Kane"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q261534",
+    "name": "Diego Forlán",
+    "varianten": [
+     "Diego Forlan",
+     "Diego Forlán Corazo",
+     "Diego Forlan Corazo"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q43744",
+    "name": "Gerd Müller",
+    "varianten": [
+     "Bomber der Nation",
+     "Kleines dickes Müller",
+     "Gerd Muller",
+     "Gerd Mueller",
+     "Gerhard Müller",
+     "Gerhard Muller",
+     "Gerhard Mueller"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q483629",
+    "name": "Marco van Basten",
+    "varianten": [
+     "Van Basten",
+     "Marcel van Basten"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q187125",
+    "name": "Christo Stoitschkow",
+    "varianten": [
+     "Hristo Stoichkov",
+     "Hristo Stoitchkov",
+     "Stoichkov",
+     "Christo Stoitschkow Stoitschkow",
+     "Христо Стоичков",
+     "Christo Stoičkov",
+     "Xristo Stoiçkov",
+     "Hristo Stoichkov Stoichkov"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.328,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q458101",
+    "name": "Ciro Immobile",
+    "varianten": [
+     "Immobile"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q179334",
+    "name": "Henrik Larsson",
+    "varianten": [
+     "Henke Larsson",
+     "Edward Henrik Larsson"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q186478",
+    "name": "Luca Toni",
+    "varianten": [],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q219354",
+    "name": "Ian Rush",
+    "varianten": [
+     "Ian James Rush"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.247,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q487155",
+    "name": "Hugo Sánchez",
+    "varianten": [
+     "Hugo Sánchez Márquez",
+     "Hugo Sanchez",
+     "El Huguito",
+     "Él Huguito"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.247,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q131529",
+    "name": "Hans Krankl",
+    "varianten": [
+     "Johann K.",
+     "Johann Krankl",
+     "Onkel Hans"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.232,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q152725",
+    "name": "Roy Makaay",
+    "varianten": [
+     "Makaay",
+     "Rudolphus Anton Makaay",
+     "Roy Rudolphus Antonius Makaay"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.222,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q256875",
+    "name": "Kevin Phillips",
+    "varianten": [
+     "Kevin Mark Phillips"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.187,
+    "etwa_1_von": 22
+   },
+   {
+    "qid": "Q311362",
+    "name": "Darko Pančev",
+    "varianten": [
+     "Darko Pancev",
+     "Pančev"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.187,
+    "etwa_1_von": 22
+   },
+   {
+    "qid": "Q311520",
+    "name": "Toni Polster",
+    "varianten": [
+     "Anton Polster",
+     "Anton Toni Polster"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.187,
+    "etwa_1_von": 22
+   },
+   {
+    "qid": "Q317863",
+    "name": "Mário Jardel",
+    "varianten": [
+     "Mario Jardel",
+     "Mário Jardel de Almeida Ribeiro",
+     "Mário Jardel Almeida Ribeiro"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.182,
+    "etwa_1_von": 23
+   },
+   {
+    "qid": "Q342424",
+    "name": "Petar Schekow",
+    "varianten": [
+     "Petar Zhekov",
+     "Petar Jekow",
+     "Jekov",
+     "Petar Jekov",
+     "Petar Petrow Schekow",
+     "Petar Petrov Zhekov"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.172,
+    "etwa_1_von": 25
+   },
+   {
+    "qid": "Q350625",
+    "name": "Wim Kieft",
+    "varianten": [
+     "Willem Cornelius Kieft",
+     "Willem Cornelis Nicolaas Kieft"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.172,
+    "etwa_1_von": 25
+   },
+   {
+    "qid": "Q315114",
+    "name": "Josip Skoblar",
+    "varianten": [
+     "Skoblar"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.167,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q361418",
+    "name": "Fernando Gomes",
+    "varianten": [
+     "Fernando Mendes Soares Gomes"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.157,
+    "etwa_1_von": 29
+   },
+   {
+    "qid": "Q375280",
+    "name": "Héctor Yazalde",
+    "varianten": [
+     "Yazalde",
+     "Hector Yazalde",
+     "Hector Casimiro Yazalde"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.157,
+    "etwa_1_von": 29
+   },
+   {
+    "qid": "Q353059",
+    "name": "Nikolaos Machlas",
+    "varianten": [
+     "Nikos Machlas",
+     "Machlas"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.152,
+    "etwa_1_von": 31
+   },
+   {
+    "qid": "Q222675",
+    "name": "Erwin Vandenbergh",
+    "varianten": [],
+    "sprachversionen": 29,
+    "bekanntheit": 0.146,
+    "etwa_1_von": 32
+   },
+   {
+    "qid": "Q351862",
+    "name": "Sotiris Kaiafas",
+    "varianten": [],
+    "sprachversionen": 29,
+    "bekanntheit": 0.146,
+    "etwa_1_von": 32
+   },
+   {
+    "qid": "Q50807",
+    "name": "Dudu Georgescu",
+    "varianten": [],
+    "sprachversionen": 29,
+    "bekanntheit": 0.146,
+    "etwa_1_von": 32
+   },
+   {
+    "qid": "Q539734",
+    "name": "Tanju Çolak",
+    "varianten": [
+     "Tanju Colak"
+    ],
+    "sprachversionen": 28,
+    "bekanntheit": 0.141,
+    "etwa_1_von": 34
+   },
+   {
+    "qid": "Q440417",
+    "name": "Kees Kist",
+    "varianten": [],
+    "sprachversionen": 25,
+    "bekanntheit": 0.126,
+    "etwa_1_von": 41
+   },
+   {
+    "qid": "Q440797",
+    "name": "Dorin Mateuț",
+    "varianten": [
+     "Dorin Mateut",
+     "Mateut",
+     "Mateuț"
+    ],
+    "sprachversionen": 25,
+    "bekanntheit": 0.126,
+    "etwa_1_von": 41
+   },
+   {
+    "qid": "Q518790",
+    "name": "Georgi Slawkow",
+    "varianten": [
+     "Georgi Slavkov"
+    ],
+    "sprachversionen": 24,
+    "bekanntheit": 0.121,
+    "etwa_1_von": 44
+   }
+  ]
+ },
+ {
+  "id": "cl-30-tore",
+  "text": "Nenn einen Spieler mit mindestens 30 Toren in der Champions League",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "List of UEFA Champions League top scorers",
+    "revision": 1390546102
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA Champions League",
+    "revision": 272238550
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "varianten": [
+     "Cristiano Ronaldo dos Santos Aveiro",
+     "Ronaldo",
+     "El Bicho",
+     "CR7"
+    ],
+    "sprachversionen": 186,
+    "bekanntheit": 0.939,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q142794",
+    "name": "Neymar",
+    "varianten": [
+     "Neymar Jr.",
+     "Neymar Junior",
+     "Neymar da Silva Santos Júnior",
+     "Neymar Júnior",
+     "Neymar da Silva Santos Junior"
+    ],
+    "sprachversionen": 144,
+    "bekanntheit": 0.727,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé",
+    "varianten": [
+     "Kylian Mbappé Lottin",
+     "Mbappé",
+     "Kylian Mbappe",
+     "Kylian Mbappe Lottin",
+     "Mbappe"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1354960",
+    "name": "Mohamed Salah",
+    "varianten": [
+     "Mo Salah",
+     "Mohamed Salah Hamed Mahrous Ghaly"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 0.505,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q46896",
+    "name": "Zlatan Ibrahimović",
+    "varianten": [
+     "Zlatan Ibrahimovic"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q151269",
+    "name": "Robert Lewandowski",
+    "varianten": [
+     "Lewy"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q162043",
+    "name": "Eusébio",
+    "varianten": [
+     "Eusébio da Silva Ferreira",
+     "Eusebio",
+     "Eusebio da Silva Ferreira",
+     "Euséddbio da Silva Ferreira",
+     "Eusebueno"
+    ],
+    "sprachversionen": 89,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1912",
+    "name": "Karim Benzema",
+    "varianten": [
+     "Karim Mostafa Benzema"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q266613",
+    "name": "Wayne Rooney",
+    "varianten": [
+     "Wayne Mark Rooney"
+    ],
+    "sprachversionen": 94,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q28967995",
+    "name": "Erling Haaland",
+    "varianten": [
+     "Erling Braut Håland",
+     "Erling Braut Haaland",
+     "Erling Håland"
+    ],
+    "sprachversionen": 94,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.465,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q43913",
+    "name": "Arjen Robben",
+    "varianten": [],
+    "sprachversionen": 90,
+    "bekanntheit": 0.455,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q455462",
+    "name": "Antoine Griezmann",
+    "varianten": [],
+    "sprachversionen": 95,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q45901",
+    "name": "Thierry Henry",
+    "varianten": [
+     "Thierry Daniel Henry"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q531814",
+    "name": "Kaká",
+    "varianten": [
+     "Ricardo Kaká",
+     "Ricardo Izecson dos Santos Leite"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q969725",
+    "name": "Harry Kane",
+    "varianten": [
+     "Harry Edward Kane"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 0.47,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q119562",
+    "name": "Sergio Agüero",
+    "varianten": [
+     "Kun Agüero",
+     "Sergio Leonel Agüero del Castillo"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1255625",
+    "name": "Samuel Eto’o",
+    "varianten": [
+     "Samuel Eto'o",
+     "Samuel Etoo",
+     "Samuel Eto'o Fils",
+     "Samuel Eto’o Fils"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q167790",
+    "name": "Edinson Cavani",
+    "varianten": [
+     "Edinson Roberto Cavani Gómez"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q20851003",
+    "name": "Ousmane Dembélé",
+    "varianten": [
+     "Masour Ousmane Dembélé",
+     "Dembélé",
+     "Ousmane Dembele",
+     "Masour Ousmane Dembele"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q41244",
+    "name": "Andrij Schewtschenko",
+    "varianten": [
+     "Andriy Shevchenko",
+     "Andrej Schewtschenko",
+     "Andrij Mykolajowytsch Schewtschenko",
+     "Andriy Mykolayovych Shevchenko"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.409,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q43744",
+    "name": "Gerd Müller",
+    "varianten": [
+     "Bomber der Nation",
+     "Kleines dickes Müller",
+     "Gerd Muller",
+     "Gerd Mueller",
+     "Gerhard Müller",
+     "Gerhard Muller",
+     "Gerhard Mueller"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q482931",
+    "name": "Ferenc Puskás",
+    "varianten": [
+     "Puskas Ferenc",
+     "Ferenc Puskas",
+     "Puskás Ferenc",
+     "Puskás Öcsi",
+     "Ferenc Purczeld",
+     "Franz Purzeld",
+     "Ferenc Purczeld Bíró",
+     "Ferenc Purczeld Biró",
+     "Ferenc Purczeld Biro",
+     "Puskas"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q48892",
+    "name": "Didier Drogba",
+    "varianten": [
+     "Didier Yves Drogba Tébily",
+     "Didier Yves Drogba Tebily",
+     "Dahizoko",
+     "Gbagbadè"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q11576",
+    "name": "Raúl",
+    "varianten": [
+     "González Blanco",
+     "Raul Gonzalez Blanco",
+     "Raúl Gonzalez Blanco",
+     "Raúl González Blanco"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.389,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q164546",
+    "name": "Alfredo Di Stéfano",
+    "varianten": [
+     "Alfredo Di Stefano",
+     "Alfredo Di Stéfano Laulhe",
+     "Stéfano",
+     "Alfredo Stéfano Di Stéfano Laulhé",
+     "Alfredo Stefano di Stefano Laulhe"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.399,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q28973866",
+    "name": "Vinícius Júnior",
+    "varianten": [
+     "Vinícius José Paixão de Oliveira Júnior",
+     "Vini Jr."
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q45626",
+    "name": "Ruud van Nistelrooy",
+    "varianten": [
+     "Van Nistelrooy",
+     "Nistelrooy",
+     "Ruud van Nistelrooij"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.369,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q624",
+    "name": "Alessandro Del Piero",
+    "varianten": [
+     "Alex Del Piero",
+     "Pinturicchio"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.394,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q126503",
+    "name": "Filippo Inzaghi",
+    "varianten": [
+     "Pippo Inzaghi"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.323,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q493081",
+    "name": "Francisco Gento",
+    "varianten": [
+     "Paco Gento",
+     "Francisco Gento López",
+     "Francisco Gento Lopez"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.253,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q45567",
+    "name": "Fernando Morientes",
+    "varianten": [
+     "Morientes",
+     "Fernando Morientes Sánchez"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   }
+  ]
+ },
+ {
+  "id": "afrikas-fussballer",
+  "text": "Nenn einen Afrikanischen Fußballer des Jahres",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "seit 1970",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "African Footballer of the Year",
+    "revision": 1389827551
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Afrikas Fußballer des Jahres",
+    "revision": 263820487
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1255625",
+    "name": "Samuel Eto’o",
+    "varianten": [
+     "Samuel Eto'o",
+     "Samuel Etoo",
+     "Samuel Eto'o Fils",
+     "Samuel Eto’o Fils"
+    ],
+    "sprachversionen": 80,
+    "bekanntheit": 0.8,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1354960",
+    "name": "Mohamed Salah",
+    "varianten": [
+     "Mo Salah",
+     "Mohamed Salah Hamed Mahrous Ghaly"
+    ],
+    "sprachversionen": 100,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q173139",
+    "name": "George Weah",
+    "varianten": [
+     "Weah",
+     "George Manneh Oppong Ousman Weah",
+     "Oppong",
+     "George Tawlon Manneh Oppong Ousman Weah",
+     "George Manneh Oppong Weah"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.88,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q209942",
+    "name": "Sadio Mané",
+    "varianten": [
+     "Sadio Mane"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.88,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q48892",
+    "name": "Didier Drogba",
+    "varianten": [
+     "Didier Yves Drogba Tébily",
+     "Didier Yves Drogba Tebily",
+     "Dahizoko",
+     "Gbagbadè"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.87,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q8338725",
+    "name": "Riyad Mahrez",
+    "varianten": [
+     "Riyad Karim Mahrez"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.76,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q184277",
+    "name": "Yaya Touré",
+    "varianten": [
+     "Yaya Toure",
+     "Gnégnéri Yaya Touré"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.72,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q26932598",
+    "name": "Achraf Hakimi",
+    "varianten": [
+     "Achraf Hakimi Mouh"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.71,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q386876",
+    "name": "Emmanuel Adebayor",
+    "varianten": [
+     "Sheyi Emmanuel Adebayor"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.64,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q44977",
+    "name": "Pierre-Emerick Aubameyang",
+    "varianten": [],
+    "sprachversionen": 71,
+    "bekanntheit": 0.71,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q168540",
+    "name": "Roger Milla",
+    "varianten": [
+     "Albert Roger Mooh Miller",
+     "Albert Roger Miller",
+     "Roger Miller"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.56,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q25253293",
+    "name": "Victor Osimhen",
+    "varianten": [
+     "Victor James Osimhen"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.56,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q981355",
+    "name": "Patrick Mboma",
+    "varianten": [
+     "Henri Patrick M’Boma Dem"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q21484766",
+    "name": "Ademola Lookman",
+    "varianten": [
+     "Olajade Alade Aylola Lookman",
+     "Ademola Olajade Alade Aylola Lookman"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q336916",
+    "name": "Abédi Pelé",
+    "varianten": [
+     "Abedi Pele",
+     "Abedi Ayew Pelè",
+     "Abedi Ayew Pelé",
+     "Abedi Ayew",
+     "Abedi Ayew Pele"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.45,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q599675",
+    "name": "Nwankwo Kanu",
+    "varianten": [
+     "Nwankwo Christian Nwosu Kanu",
+     "Nwankwo Christian Kanu"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q218394",
+    "name": "Frédéric Kanouté",
+    "varianten": [
+     "Frederic Kanouté",
+     "Kanouté",
+     "Frédéric Kanoute",
+     "Frederic Kanoute",
+     "Frédéric Oumar Kanouté",
+     "Frederic Oumar Kanoute"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.41,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q988626",
+    "name": "El Hadji Diouf",
+    "varianten": [
+     "El-Hadji Diouf",
+     "El Hadji Ousseynou Diouf",
+     "El-Hadji Ousseynou Diouf"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.42,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q311344",
+    "name": "Mustapha Hadji",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.39,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q166844",
+    "name": "Thomas N’Kono",
+    "varianten": [
+     "Thomas N'Kono",
+     "Thomas NKono",
+     "N’Kono",
+     "N'Kono",
+     "Tommy N'Kono",
+     "Thomas 'Tommy' N'Kono"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.35,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q320194",
+    "name": "Rashidi Yekini",
+    "varianten": [
+     "Yekini",
+     "Rasheed Yekini"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.34,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q365175",
+    "name": "Victor Ikpeba",
+    "varianten": [
+     "Ikpeba"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.36,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q431343",
+    "name": "Rabah Madjer",
+    "varianten": [
+     "Madjer",
+     "Mustapha Rabah Madjer"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.35,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q264657",
+    "name": "Badou Zaki",
+    "varianten": [
+     "Ezzaki Badou",
+     "Zaki"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.32,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q431526",
+    "name": "Emmanuel Amuneke",
+    "varianten": [
+     "Emmanuel Amunike",
+     "Amunike"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.33,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q176426",
+    "name": "Lakhdar Belloumi",
+    "varianten": [],
+    "sprachversionen": 30,
+    "bekanntheit": 0.3,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q401238",
+    "name": "Ahmed Faras",
+    "varianten": [],
+    "sprachversionen": 28,
+    "bekanntheit": 0.28,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q964530",
+    "name": "Salif Keïta",
+    "varianten": [
+     "Domingo",
+     "Salif Keita"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.26,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q981253",
+    "name": "Mohammed Timoumi",
+    "varianten": [
+     "Mohamed Timoumi",
+     "Timoumi"
+    ],
+    "sprachversionen": 25,
+    "bekanntheit": 0.25,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q456158",
+    "name": "Kalusha Bwalya",
+    "varianten": [
+     "Bwalya"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.22,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q2095451",
+    "name": "Tshimimu Bwanga",
+    "varianten": [
+     "Bwanga Tshimen",
+     "Bwanga",
+     "Tshimen Buhanga",
+     "Tshimemu Bwanga",
+     "Raymond Bwanga Tshimen"
+    ],
+    "sprachversionen": 21,
+    "bekanntheit": 0.21,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q2168012",
+    "name": "Théophile Abega",
+    "varianten": [
+     "Theophile Abega"
+    ],
+    "sprachversionen": 20,
+    "bekanntheit": 0.2,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q958968",
+    "name": "Tarak Dhiab",
+    "varianten": [
+     "Dhiab"
+    ],
+    "sprachversionen": 19,
+    "bekanntheit": 0.19,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q981909",
+    "name": "Mahmoud El-Khatib",
+    "varianten": [
+     "Mahmoud El Khatib",
+     "Mahmoud Ibrahim El-Khatib",
+     "Bibo",
+     "Mahmoud Ibrahim Ibrahim El Khatib"
+    ],
+    "sprachversionen": 18,
+    "bekanntheit": 0.18,
+    "etwa_1_von": 23
+   },
+   {
+    "qid": "Q1656024",
+    "name": "Ibrahim Sunday",
+    "varianten": [
+     "Ibi Sunday"
+    ],
+    "sprachversionen": 17,
+    "bekanntheit": 0.17,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q317439",
+    "name": "Abdul Razak",
+    "varianten": [
+     "Karim Abdul Razak",
+     "Karim Abdul Razak Tanko"
+    ],
+    "sprachversionen": 16,
+    "bekanntheit": 0.16,
+    "etwa_1_von": 28
+   },
+   {
+    "qid": "Q672684",
+    "name": "Chérif Souleymane",
+    "varianten": [
+     "Soulegmane Cherif",
+     "Souleymane Cherif",
+     "Cherif Souleymane",
+     "Chérif Soulegmane"
+    ],
+    "sprachversionen": 15,
+    "bekanntheit": 0.15,
+    "etwa_1_von": 31
+   },
+   {
+    "qid": "Q1424566",
+    "name": "Jean Manga-Onguéné",
+    "varianten": [
+     "Jean Manga-Onguene"
+    ],
+    "sprachversionen": 14,
+    "bekanntheit": 0.14,
+    "etwa_1_von": 35
+   },
+   {
+    "qid": "Q1397945",
+    "name": "Paul Moukila",
+    "varianten": [
+     "Moukila",
+     "Paul Sayal Moukila"
+    ],
+    "sprachversionen": 12,
+    "bekanntheit": 0.12,
+    "etwa_1_von": 45
+   }
+  ]
+ },
+ {
+  "id": "suedamerikas-fussballer",
+  "text": "Nenn einen Südamerikanischen Fußballer des Jahres",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "seit 1971",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "South American Footballer of the Year + South American Footballer of the Year",
+    "revision": 1376287127
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Südamerikas Fußballer des Jahres",
+    "revision": 268553081
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q12897",
+    "name": "Pelé",
+    "varianten": [
+     "Edson Arantes do Nascimento",
+     "Pele",
+     "O Rei"
+    ],
+    "sprachversionen": 151,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q142794",
+    "name": "Neymar",
+    "varianten": [
+     "Neymar Jr.",
+     "Neymar Junior",
+     "Neymar da Silva Santos Júnior",
+     "Neymar Júnior",
+     "Neymar da Silva Santos Junior"
+    ],
+    "sprachversionen": 144,
+    "bekanntheit": 0.954,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q17515",
+    "name": "Diego Maradona",
+    "varianten": [
+     "Diego Armando Maradona",
+     "Diego Armando Maradona Franco",
+     "D10S",
+     "Maradona"
+    ],
+    "sprachversionen": 149,
+    "bekanntheit": 0.987,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q39444",
+    "name": "Ronaldinho",
+    "varianten": [
+     "Ronaldo de Assis Moreira",
+     "Ronaldinho Gaucho",
+     "Ronaldinho Gaúcho",
+     "ronaldinho:Touch of Gold"
+    ],
+    "sprachversionen": 101,
+    "bekanntheit": 0.669,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q178649",
+    "name": "Romário",
+    "varianten": [
+     "Romário de Souza Faria",
+     "Romario",
+     "Romario de Souza Faria",
+     "Carlos Baixinho"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.477,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q47526",
+    "name": "Zico",
+    "varianten": [
+     "Arthur Antunes Coimbra"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.483,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q50600",
+    "name": "Carlos Tévez",
+    "varianten": [
+     "Carlos Tevez",
+     "Carlos Alberto Tévez",
+     "Carlos Alberto Tevez"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.477,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q102331",
+    "name": "Sócrates",
+    "varianten": [
+     "Socrates"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q178683",
+    "name": "Cafu",
+    "varianten": [
+     "Marcos Evangelista de Moraes",
+     "Marcos Cafu"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.417,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q180649",
+    "name": "Mario Kempes",
+    "varianten": [
+     "Kempes",
+     "Mario Alberto Kempes",
+     "Mario Alberto Kempes Chiodi"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q59381180",
+    "name": "Julián Álvarez",
+    "varianten": [
+     "Julián Alvarez",
+     "Julian Alvarez"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.417,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q192965",
+    "name": "Juan Román Riquelme",
+    "varianten": [
+     "Juan Riquelme",
+     "Juan Roman Riquelme"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.371,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q204089",
+    "name": "Carlos Valderrama",
+    "varianten": [
+     "Carlos Alberto Valderrama Palacio",
+     "El Pibe Valderrama",
+     "Pibe Valderrama"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.391,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q186071",
+    "name": "Javier Saviola",
+    "varianten": [
+     "Javier Pedro Saviola Fernández",
+     "Javier Pedro Saviola Fernandez",
+     "Saviola",
+     "Javier Pedro Saviola"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q46502",
+    "name": "Juan Sebastián Verón",
+    "varianten": [
+     "Juan Sebastian Veron",
+     "Juan Verón",
+     "Juan Veron",
+     "La Brujita Veron"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.358,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q216312",
+    "name": "José Luis Chilavert",
+    "varianten": [
+     "Luis Chilavert",
+     "José Luis Félix Chilavert",
+     "Jose Luis Chilavert",
+     "Jose Luis Chila",
+     "José Luis Félix Chilavert González"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.325,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q210083",
+    "name": "Enzo Francescoli",
+    "varianten": [
+     "Francescoli",
+     "Enzo Francescoli Uriarte"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.311,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q295438",
+    "name": "Marcelo Salas",
+    "varianten": [
+     "José Marcelo Salas Melinao",
+     "Jose Marcelo Salas Melinao"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.298,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q311407",
+    "name": "Tostão",
+    "varianten": [
+     "Tostao",
+     "Eduardo Gonçalves de Andrade",
+     "Eduardo Goncalves de Andrade",
+     "Eduardo Gonçalves Andrade",
+     "Eduardo Goncalves Andrade",
+     "Gonçalves de Andrade, Eduardo",
+     "Gonçalves Andrade, Eduardo"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.298,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q13578003",
+    "name": "Giorgian De Arrascaeta",
+    "varianten": [
+     "Giorgian de Arrascaeta",
+     "Giorgian Arrascaeta",
+     "Giorgian Daniel De Arrascaeta Benedetti",
+     "De Arrascaeta"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.285,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q311403",
+    "name": "Teófilo Cubillas",
+    "varianten": [
+     "Teofilo Cubillas"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.291,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q208436",
+    "name": "Martín Palermo",
+    "varianten": [
+     "Martín Palermo Dacquino"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.272,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q369056",
+    "name": "Teófilo Gutiérrez",
+    "varianten": [
+     "Teófilo Antonio Gutiérrez Roncancio",
+     "el mono"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.272,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q13646572",
+    "name": "Gabriel Barbosa",
+    "varianten": [
+     "Gabriel Barbosa Almeida",
+     "Gabigol"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.265,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q310657",
+    "name": "Matías Fernández",
+    "varianten": [
+     "Matías Fernandez",
+     "Matias Fernandez",
+     "Matias Fernández",
+     "Mati"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q310981",
+    "name": "Elías Figueroa",
+    "varianten": [
+     "Elias Figueroa",
+     "Don Elias Figueroa",
+     "Elías Ricardo Figueroa Brander"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.245,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q332006",
+    "name": "Julio César Romero",
+    "varianten": [
+     "Romerito",
+     "don romero"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.245,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q313741",
+    "name": "Andrés D’Alessandro",
+    "varianten": [
+     "Andrés D'Alessandro",
+     "Andres Nicolas D'Alessandro",
+     "Andrés d'Alessandro",
+     "Andres D'Alessandro",
+     "Andrés Nicolás D'Alessandro"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.212,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q377971",
+    "name": "José Saturnino Cardozo",
+    "varianten": [
+     "José Cardozo",
+     "José Saturnino Cardozo Otazú",
+     "José Saturnino Cardozo Otazu",
+     "Jose Cardozo"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.212,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q5041766",
+    "name": "Carlos Andrés Sánchez",
+    "varianten": [
+     "Carlos Sánchez",
+     "Carlos Andrés Sánchez Arcosa",
+     "Carlos Andres Sanchez",
+     "Carlos Andres Sanchez Arcosa"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.205,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q343080",
+    "name": "Salvador Cabañas",
+    "varianten": [
+     "Salvador Cabanas",
+     "Salvador Cabañas Ortega"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.199,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q4094820",
+    "name": "Miguel Borja",
+    "varianten": [
+     "Miguel Ángel Borja Hernández",
+     "Borjameyang"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.192,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q47491410",
+    "name": "Pedro (Fußballspieler, 1997)",
+    "varianten": [
+     "Pedro Guilherme Abreu dos Santos",
+     "Pedro (footballer, born 1997)",
+     "Miembro activo del Rayachat"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.192,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q16919481",
+    "name": "Luan Vieira",
+    "varianten": [
+     "Luan Guilherme de Jesus Vieira"
+    ],
+    "sprachversionen": 28,
+    "bekanntheit": 0.185,
+    "etwa_1_von": 22
+   },
+   {
+    "qid": "Q101764291",
+    "name": "Luiz Henrique",
+    "varianten": [
+     "Luiz Henrique André Rosa da Silva",
+     "Luiz Henrique Andre Rosa da Silva"
+    ],
+    "sprachversionen": 27,
+    "bekanntheit": 0.179,
+    "etwa_1_von": 24
+   },
+   {
+    "qid": "Q5883075",
+    "name": "Gonzalo Martínez",
+    "varianten": [
+     "Pity Martínez",
+     "Gonzalo Nicolás Martínez",
+     "Gonzalo Nicolas Martinez",
+     "Gonzalo Martinez"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.146,
+    "etwa_1_von": 33
+   },
+   {
+    "qid": "Q555593",
+    "name": "Rubén Paz",
+    "varianten": [
+     "Ruben Paz",
+     "Rubén Walter Paz Márquez"
+    ],
+    "sprachversionen": 21,
+    "bekanntheit": 0.139,
+    "etwa_1_von": 35
+   },
+   {
+    "qid": "Q3761170",
+    "name": "Germán Cano",
+    "varianten": [
+     "Germán Ezequiel Cano Recalde"
+    ],
+    "sprachversionen": 20,
+    "bekanntheit": 0.132,
+    "etwa_1_von": 38
+   },
+   {
+    "qid": "Q3869209",
+    "name": "Mário Sérgio Santos Costa",
+    "varianten": [
+     "Mario Sergio Santos Costa"
+    ],
+    "sprachversionen": 16,
+    "bekanntheit": 0.106,
+    "etwa_1_von": 54
+   }
+  ]
+ },
+ {
+  "id": "em-gastgeber",
+  "text": "Nenn ein Gastgeberland einer Männer-EM (bis 2032)",
+  "stufe": "kenner",
+  "art": "land",
+  "hinweis": "inklusive der vergebenen Turniere 2028 und 2032",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "UEFA European Championship",
+    "revision": 1388675110
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Europameisterschaft",
+    "revision": 269312511
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q21",
+    "name": "England",
+    "varianten": [
+     "ENG",
+     "England, United Kingdom",
+     "England, UK"
+    ],
+    "sprachversionen": 258,
+    "bekanntheit": 0.822,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q212",
+    "name": "Ukraine",
+    "varianten": [
+     "UKR",
+     "Ukraina",
+     "Ukrainia",
+     "Ukr.",
+     "Ukraïna"
+    ],
+    "sprachversionen": 312,
+    "bekanntheit": 0.994,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q27",
+    "name": "Irland",
+    "varianten": [
+     "Republic of Ireland",
+     "Republik Irland",
+     "IRL",
+     "Ireland",
+     "Éire",
+     "Irlanda",
+     "Hibernia",
+     "Irlandia",
+     "Southern Ireland",
+     "Irish Republic"
+    ],
+    "sprachversionen": 282,
+    "bekanntheit": 0.898,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q29",
+    "name": "Spanien",
+    "varianten": [
+     "Spain",
+     "Königreich Spanien",
+     "ESP",
+     "Kingdom of Spain"
+    ],
+    "sprachversionen": 313,
+    "bekanntheit": 0.997,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q31",
+    "name": "Belgien",
+    "varianten": [
+     "Belgium",
+     "Königreich Belgien",
+     "BEL",
+     "Kingdom of Belgium"
+    ],
+    "sprachversionen": 308,
+    "bekanntheit": 0.981,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q36",
+    "name": "Polen",
+    "varianten": [
+     "Poland",
+     "Republik Polen",
+     "POL",
+     "Polonia",
+     "Republic of Poland"
+    ],
+    "sprachversionen": 310,
+    "bekanntheit": 0.987,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q39",
+    "name": "Schweiz",
+    "varianten": [
+     "Switzerland",
+     "Eidgenossenschaft",
+     "Confoederatio Helvetica",
+     "Confœderatio Helvetica",
+     "CHE",
+     "SUI",
+     "Schweizerische Eidgenossenschaft",
+     "Swiss Confederation",
+     "Swiss"
+    ],
+    "sprachversionen": 306,
+    "bekanntheit": 0.975,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q40",
+    "name": "Österreich",
+    "varianten": [
+     "Austria",
+     "Republik Österreich",
+     "Zweite Republik",
+     "AUT",
+     "Republic of Austria"
+    ],
+    "sprachversionen": 299,
+    "bekanntheit": 0.952,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q45",
+    "name": "Portugal",
+    "varianten": [
+     "Portugiesische Republik",
+     "PRT",
+     "República Portuguesa",
+     "Portuguese Republic",
+     "POR"
+    ],
+    "sprachversionen": 302,
+    "bekanntheit": 0.962,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q46",
+    "name": "Europa",
+    "varianten": [
+     "Europe",
+     "Alter Kontinent",
+     "Die alte Welt",
+     "Europäischer Kontinent",
+     "European continent",
+     "The Old Continent",
+     "European Continent",
+     "European Peninsula",
+     "Old Continent"
+    ],
+    "sprachversionen": 314,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q183",
+    "name": "Deutschland",
+    "varianten": [
+     "Germany",
+     "Bundesrepublik Deutschland",
+     "BR Deutschland",
+     "DEU",
+     "BRD",
+     "GER",
+     "FRG",
+     "Federal Republic of Germany"
+    ],
+    "sprachversionen": 107,
+    "bekanntheit": 0.341,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q142",
+    "name": "Frankreich",
+    "varianten": [
+     "France",
+     "Französische Republik",
+     "FRA",
+     "République française",
+     "Francia",
+     "French Republic"
+    ],
+    "sprachversionen": 102,
+    "bekanntheit": 0.325,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q38",
+    "name": "Italien",
+    "varianten": [
+     "Italy",
+     "Italienische Republik",
+     "ITA",
+     "Italia",
+     "Italian Republic",
+     "Republic of Italy"
+    ],
+    "sprachversionen": 105,
+    "bekanntheit": 0.334,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q55",
+    "name": "Niederlande",
+    "varianten": [
+     "Netherlands",
+     "die Niederlande",
+     "NED",
+     "NLD",
+     "Olanda",
+     "Nederland",
+     "Holland",
+     "the Netherlands",
+     "Nederlanden",
+     "de Nederlanden"
+    ],
+    "sprachversionen": 88,
+    "bekanntheit": 0.28,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q34",
+    "name": "Schweden",
+    "varianten": [
+     "Sweden",
+     "Königreich Schweden",
+     "SWE",
+     "Kingdom of Sweden",
+     "Swedish Kingdom"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.264,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q43",
+    "name": "Türkei",
+    "varianten": [
+     "Turkey",
+     "Republik Türkei",
+     "TUR",
+     "Türkiye",
+     "Republic of Türkiye",
+     "Republic of Turkey"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.252,
+    "etwa_1_von": 14
+   }
+  ]
+ },
+ {
+  "id": "wm2018-frankreich",
+  "text": "Nenn einen Spieler aus dem französischen WM-Kader 2018",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2018 FIFA World Cup squads#France",
+    "revision": 1378874460
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2018/Frankreich",
+    "revision": 271399857
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q129027",
+    "name": "Paul Pogba",
+    "varianten": [
+     "Pogba",
+     "Paul Labile Pogba"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.731,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé",
+    "varianten": [
+     "Kylian Mbappé Lottin",
+     "Mbappé",
+     "Kylian Mbappe",
+     "Kylian Mbappe Lottin",
+     "Mbappe"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q455462",
+    "name": "Antoine Griezmann",
+    "varianten": [],
+    "sprachversionen": 95,
+    "bekanntheit": 0.798,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q16665941",
+    "name": "N’Golo Kanté",
+    "varianten": [
+     "N'Golo Kanté",
+     "N'Golo Kante",
+     "Ngolo Kanté",
+     "Ngolo Kante"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.622,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1907",
+    "name": "Hugo Lloris",
+    "varianten": [
+     "Hugo Hadrien Dominique Lloris"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.681,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1911",
+    "name": "Olivier Giroud",
+    "varianten": [
+     "Olivier Jonathan Giroud"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.689,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q20851003",
+    "name": "Ousmane Dembélé",
+    "varianten": [
+     "Masour Ousmane Dembélé",
+     "Dembélé",
+     "Ousmane Dembele",
+     "Masour Ousmane Dembele"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.689,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q489039",
+    "name": "Raphaël Varane",
+    "varianten": [
+     "Raphael Varane",
+     "Varane",
+     "Raphaël Xavier Varane",
+     "Raphael Xavier Varane"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.613,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q13308",
+    "name": "Samuel Umtiti",
+    "varianten": [
+     "Samuel Yves Um Titi",
+     "Samuel Um Titi",
+     "Samuel Yves Umtiti"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.555,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q19599124",
+    "name": "Benjamin Pavard",
+    "varianten": [
+     "Benjamin Jacques Marcel Pavard"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.504,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18924954",
+    "name": "Lucas Hernández",
+    "varianten": [
+     "Lucas Hernandez",
+     "Lucas François Bernard Hernández",
+     "Lucas Francois Bernard Hernández"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.471,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1909",
+    "name": "Adil Rami",
+    "varianten": [],
+    "sprachversionen": 58,
+    "bekanntheit": 0.487,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1921",
+    "name": "Blaise Matuidi",
+    "varianten": [],
+    "sprachversionen": 58,
+    "bekanntheit": 0.487,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1924",
+    "name": "Steve Mandanda",
+    "varianten": [
+     "Steve Mandanda Mpidi"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.454,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q14778629",
+    "name": "Nabil Fekir",
+    "varianten": [],
+    "sprachversionen": 50,
+    "bekanntheit": 0.42,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q15081905",
+    "name": "Thomas Lemar",
+    "varianten": [
+     "Thomas Benoît Lemar",
+     "Thomas Benoit Lemar"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.42,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q15406583",
+    "name": "Corentin Tolisso",
+    "varianten": [],
+    "sprachversionen": 49,
+    "bekanntheit": 0.412,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q18325379",
+    "name": "Presnel Kimpembe",
+    "varianten": [],
+    "sprachversionen": 51,
+    "bekanntheit": 0.429,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q2839693",
+    "name": "Alphonse Aréola",
+    "varianten": [
+     "Alphonse Areola",
+     "Alphonse Francis Aréola",
+     "Alphonse Francis Areola"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.403,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q27476",
+    "name": "Florian Thauvin",
+    "varianten": [
+     "Florian Tristan Mariano Thauvin"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.387,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q2896171",
+    "name": "Benjamin Mendy",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.395,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q442492",
+    "name": "Steven Nzonzi",
+    "varianten": [
+     "Nzonzi"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.37,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q66737676",
+    "name": "Djibril Sidibé",
+    "varianten": [
+     "Djibril Sidibe"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.387,
+    "etwa_1_von": 7
+   }
+  ]
+ },
+ {
+  "id": "wm2022-argentinien",
+  "text": "Nenn einen Spieler aus dem argentinischen WM-Kader 2022",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2022 FIFA World Cup squads#Argentina",
+    "revision": 1384209849
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2022/Argentinien",
+    "revision": 267147273
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q251683",
+    "name": "Ángel Di María",
+    "varianten": [
+     "Ángel Fabián Di María Hernández",
+     "Ángel Fabián Di María"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q166317",
+    "name": "Paulo Dybala",
+    "varianten": [
+     "Paulo Exequiel Dybala"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q3275904",
+    "name": "Emiliano Martínez",
+    "varianten": [
+     "Damián Emiliano Martínez Romero",
+     "Damián Martínez Romero",
+     "Emiliano Martínez Romero",
+     "Damián Emiliano Martínez",
+     "Emiliano Martinez",
+     "Damian Emiliano Martinez",
+     "Emi Martínez",
+     "Emi Martinez",
+     "Dibu"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q59381180",
+    "name": "Julián Álvarez",
+    "varianten": [
+     "Julián Alvarez",
+     "Julian Alvarez"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q182063",
+    "name": "Nicolás Otamendi",
+    "varianten": [
+     "Nicolás Hernán Gonzalo Otamendi"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q21484126",
+    "name": "Lautaro Martínez",
+    "varianten": [
+     "Lautaro Javier Martínez",
+     "Lautaro Martinez",
+     "Lautaro Javier Martinez"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q96105248",
+    "name": "Enzo Fernández",
+    "varianten": [
+     "Enzo Fernandez",
+     "Enzo Jeremías Fernández",
+     "Enzo Jeremias Fernandez"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q33297140",
+    "name": "Alexis Mac Allister",
+    "varianten": [],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q30881092",
+    "name": "Lisandro Martínez",
+    "varianten": [],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q6110670",
+    "name": "Rodrigo de Paul",
+    "varianten": [
+     "Rodrigo De Paul",
+     "Rodrigo Javier De Paul"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q630170",
+    "name": "Leandro Paredes",
+    "varianten": [
+     "Leandro Daniel Paredes"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q22082590",
+    "name": "Nahuel Molina",
+    "varianten": [
+     "Nahuel Molina Lucero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q28058687",
+    "name": "Cristian Romero",
+    "varianten": [
+     "Cristian Gabriel Romero",
+     "Cuti",
+     "Cuti Romero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q3876530",
+    "name": "Nicolás Tagliafico",
+    "varianten": [
+     "Nicolás Alejandro Tagliafico"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q19345715",
+    "name": "Exequiel Palacios",
+    "varianten": [
+     "Exequiel Alejandro Palacios"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q5879014",
+    "name": "Gerónimo Rulli",
+    "varianten": [
+     "Geronimo Rulli"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q10855654",
+    "name": "Ángel Correa",
+    "varianten": [
+     "Ángel Martín Correa Martínez"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.232,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q26255087",
+    "name": "Gonzalo Montiel",
+    "varianten": [
+     "Gonzalo Ariel Montiel"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.217,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q5484508",
+    "name": "Franco Armani",
+    "varianten": [
+     "El pulpo, el flaco"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.222,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q29841260",
+    "name": "Juan Foyth",
+    "varianten": [
+     "Juan Marcos Foyth"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.212,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q17462635",
+    "name": "Marcos Acuña",
+    "varianten": [
+     "Marcos Javier Acuña"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.207,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q3761173",
+    "name": "Germán Pezzella",
+    "varianten": [
+     "Germán Alejo Pezzella"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q965846",
+    "name": "Papu Gómez",
+    "varianten": [
+     "Alejandro Darío Gómez",
+     "Alejandro Gómez"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q18224850",
+    "name": "Guido Rodríguez",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.197,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q57293140",
+    "name": "Thiago Almada",
+    "varianten": [
+     "Thiago Ezequiel Almada"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.197,
+    "etwa_1_von": 20
+   }
+  ]
+ },
+ {
+  "id": "em2016-portugal",
+  "text": "Nenn einen Spieler aus dem portugiesischen EM-Kader 2016",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "UEFA Euro 2016 squads#Portugal",
+    "revision": 1383845064
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Europameisterschaft 2016/Portugal",
+    "revision": 270815801
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "varianten": [
+     "Cristiano Ronaldo dos Santos Aveiro",
+     "Ronaldo",
+     "El Bicho",
+     "CR7"
+    ],
+    "sprachversionen": 186,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q482947",
+    "name": "Nani",
+    "varianten": [
+     "Luís Carlos Almeida da Cunha",
+     "Luís Carlos Almeida da Cunha ComM"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.387,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q485697",
+    "name": "Pepe",
+    "varianten": [
+     "Képler Laveran Lima Ferreira",
+     "Kepler Laveran de Lima Ferreira",
+     "Kepler Pepe"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.387,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q188241",
+    "name": "Ricardo Quaresma",
+    "varianten": [
+     "Ricardo Andrade Quaresma Bernardo"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.339,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q570811",
+    "name": "Ricardo Carvalho",
+    "varianten": [
+     "Ricardo Alberto Silveira de Carvalho"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.339,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q193000",
+    "name": "Bruno Alves",
+    "varianten": [
+     "Bruno Eduardo Regufe Alves"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q18394009",
+    "name": "Renato Sanches",
+    "varianten": [
+     "Renato Júnior Luz Sanches"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.301,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q222151",
+    "name": "João Moutinho",
+    "varianten": [
+     "Joao Moutinho",
+     "João Filipe Iria Santos Moutinho"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.312,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q294980",
+    "name": "Rui Patrício",
+    "varianten": [
+     "Rui Pedro dos Santos Patrício",
+     "Rui Patricio",
+     "Rui Pedro dos Santos Patricio"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.312,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q4241680",
+    "name": "Raphaël Guerreiro",
+    "varianten": [
+     "Raphaël Adelino José Guerreiro",
+     "Raphael Guerreiro"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.28,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q519008",
+    "name": "André Gomes",
+    "varianten": [
+     "Andre Gomes",
+     "André Filipe Tavares Gomes"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q299768",
+    "name": "Eduardo dos Reis Carvalho",
+    "varianten": [
+     "Eduardo Carvalho",
+     "Reis Carvalho"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.253,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q481330",
+    "name": "Cédric Soares",
+    "varianten": [
+     "Cedric Soares",
+     "Cédric Ricardo Alves Soares",
+     "Cédric",
+     "Cedric Ricardo Alves Soares",
+     "Cedric"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.253,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q304416",
+    "name": "William Carvalho",
+    "varianten": [
+     "William Silva de Carvalho"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q6298271",
+    "name": "João Mário",
+    "varianten": [
+     "João Mário Naval da Costa Eduardo"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q2736254",
+    "name": "José Fonte",
+    "varianten": [
+     "José Miguel da Rocha Fonte"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.226,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q273776",
+    "name": "Éderzito António Macedo Lopes",
+    "varianten": [
+     "Éder",
+     "Macedo Lopes",
+     "Ederzito Antonio Macedo Lopes",
+     "Eder"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.231,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q766289",
+    "name": "Danilo Luís Hélio Pereira",
+    "varianten": [
+     "Danilo Pereira"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.231,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q1392235",
+    "name": "Anthony Lopes",
+    "varianten": [],
+    "sprachversionen": 40,
+    "bekanntheit": 0.215,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q2724855",
+    "name": "Adrien Silva",
+    "varianten": [
+     "Adrien Sébastien Perruchet da Silva"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.215,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q355193",
+    "name": "Adelino André Vieira de Freitas",
+    "varianten": [
+     "Vieirinha",
+     "Adelino Andre Vieira de Freitas",
+     "Adelino André Vieira Freitas"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.215,
+    "etwa_1_von": 18
+   },
+   {
+    "qid": "Q15907851",
+    "name": "Rafael Ferreira Silva",
+    "varianten": [
+     "Rafa Silva",
+     "Rafa"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.199,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q72802",
+    "name": "Eliseu",
+    "varianten": [
+     "Eliseu Pereira dos Santos"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.172,
+    "etwa_1_von": 25
+   }
+  ]
  }
 ]

@@ -161,3 +161,68 @@ def katalog(frage):
           L(DE, 'FIFA-Weltfußballer des Jahres', 1, 'Spieler'))
     frage('ballon-dor-feminin', 'Nenn eine Gewinnerin des Ballon d’Or Féminin', 'nerd', 'person',
           L(EN, "Ballon d'Or Féminin", 1, 'Player', lambda r: zahl(r, 'Winner') > 0), L(DE, 'Ballon d’Or féminin', 1, 'Name'), hinweis='seit 2018')
+
+    # ---------------- International (2026-12-18: mehr Vielfalt, Wunsch des Auftraggebers) ----------------
+    R1 = lambda r: r.get('Rank', ('',))[0].strip().lower().startswith(('1', 'w', 'f'))  # Platz 1 / Winner / First
+    frage('libertadores-sieger', 'Nenn einen Verein, der die Copa Libertadores gewonnen hat', 'kenner', 'verein',
+          L(EN, 'List of Copa Libertadores finals', 2, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'Copa Libertadores', 1, 'Verein'))
+    frage('sudamericana-sieger', 'Nenn einen Verein, der die Copa Sudamericana gewonnen hat', 'nerd', 'verein',
+          L(EN, 'Copa Sudamericana', 2, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'Copa Sudamericana', 1, 'Klub'), hinweis='seit 2002')
+    frage('pokalsieger-cup', 'Nenn einen Sieger des Europapokals der Pokalsieger', 'nerd', 'verein',
+          L(EN, "List of UEFA Cup Winners' Cup finals", 2, 'Club', lambda r: zahl(r, 'Titles') > 0),
+          L(DE, 'Europapokal der Pokalsieger (Fußball)', 1, 'Verein'), hinweis='1960/61 bis 1998/99')
+    frage('super-cup-sieger', 'Nenn einen Verein, der den UEFA Super Cup gewonnen hat', 'nerd', 'verein',
+          L(EN, 'UEFA Super Cup', 1, 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'UEFA Super Cup', 1, 'Verein'))
+    frage('klub-wm-sieger', 'Nenn einen Sieger der FIFA-Klub-WM', 'kenner', 'verein',
+          L(EN, 'FIFA Club World Cup', 1, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'FIFA-Klub-Weltmeisterschaft', 1, 'Klub'),
+          hinweis='seit 2000, ohne den alten Weltpokal')
+    frage('pl-vereine', 'Nenn einen Verein, der schon mal in der Premier League gespielt hat', 'kenner', 'verein',
+          L(EN, 'All-time Premier League table', 8, 'Club'), L(DE, 'Ewige Tabelle der Premier League', 0, 'Verein'), hinweis='seit 1992/93')
+    frage('copa-del-rey-sieger', 'Nenn einen Verein, der die Copa del Rey gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of Copa del Rey finals', 1, 'Club', lambda r: zahl(r, 'Wins') > 0), L(DE, 'Copa del Rey', 1, 'Verein', lambda r: zahl(r, 'Siege') > 0))
+    frage('coppa-italia-sieger', 'Nenn einen Verein, der die Coppa Italia gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of Coppa Italia finals', 2, 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Coppa Italia', 2, 'Verein', lambda r: zahl(r, 'Titel') > 0))
+    frage('coupe-de-france-sieger', 'Nenn einen Verein, der die Coupe de France gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of Coupe de France finals', 1, 'Club', lambda r: zahl(r, 'Winners') > 0),
+          L(DE, 'Französischer Fußballpokal', 3, 'Verein', lambda r: zahl(r, 'Sieger') > 0))
+    frage('knvb-pokal-sieger', 'Nenn einen Verein, der den niederländischen Pokal (KNVB-Beker) gewonnen hat', 'nerd', 'verein',
+          L(EN, 'KNVB Cup', 1, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'KNVB-Pokal', 2, 'Verein'))
+    frage('schottischer-pokal', 'Nenn einen Verein, der den schottischen Pokal gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of Scottish Cup finals', 2, 'Club', lambda r: zahl(r, 'Wins') > 0), L(DE, 'Scottish FA Cup', 1, 'Verein'))
+    frage('schottische-meister', 'Nenn einen Verein, der Schottischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Scottish football champions', 8, 'Club', lambda r: zahl(r, 'Champions') > 0), L(DE, 'Liste der schottischen Fußballmeister', 0, 'Verein'))
+    frage('belgische-meister', 'Nenn einen Verein, der Belgischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Belgian football champions', 1, 'Club'), L(DE, 'Belgische Fußballmeisterschaft', 1, 'Verein'))
+    frage('oesterreichische-meister', 'Nenn einen Verein, der Österreichischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Austrian football champions', 2, 'Club', lambda r: zahl(r, 'Winners') > 0),
+          L(DE, 'Österreichische Fußballmeisterschaft', 7, 'Verein', lambda r: zahl(r, 'Gesamt') > 0))
+    frage('tuerkische-meister', 'Nenn einen Verein, der Türkischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Turkish football champions', [4, 5], 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Liste der türkischen Fußballmeister', 5, 'Verein'),
+          hinweis='inklusive der Landesmeisterschaften vor der Süper Lig')
+    frage('brasilianische-meister', 'Nenn einen Verein, der Brasilianischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Brazilian football champions', 1, 'Club', lambda r: zahl(r, 'Titles') > 0), L(DE, 'Liste der brasilianischen Fußballmeister', 4, 'Verein'),
+          hinweis='Männer, seit 1959 (Taça Brasil, Robertão, Série A)')
+    frage('argentinische-meister', 'Nenn einen Verein, der Argentinischer Meister war', 'nerd', 'verein',
+          L(EN, 'List of Argentine football champions', 1, 'Club'), L(DE, 'Liste der argentinischen Fußballmeister', [8, 15], 'Verein'))
+    # Ballon d’Or (Männer) steht schon in baue_fragen.py (Etappe 2).
+    frage('goldener-schuh', 'Nenn einen Gewinner des Goldenen Schuhs (bester Torjäger Europas)', 'kenner', 'person',
+          L(EN, 'European Golden Shoe', 1, 'Player', alle=True), L(DE, 'Goldener Schuh (UEFA)', [0, 1], 'Name', alle=True), hinweis='seit 1968, ohne 1992–1996')
+    frage('cl-30-tore', 'Nenn einen Spieler mit mindestens 30 Toren in der Champions League', 'kenner', 'person',
+          L(EN, 'List of UEFA Champions League top scorers', 0, 'Player', lambda r: zahl(r, 'Goals') >= 30),
+          L(DE, 'UEFA Champions League', 7, 'Spieler', lambda r: zahl(r, 'Tore') >= 30))
+    frage('afrikas-fussballer', 'Nenn einen Afrikanischen Fußballer des Jahres', 'nerd', 'person',
+          L(EN, 'African Footballer of the Year', [0, 1, 2], 'Player', R1), L(DE, 'Afrikas Fußballer des Jahres', [0, 1], 'Spieler'), hinweis='seit 1970')
+    frage('suedamerikas-fussballer', 'Nenn einen Südamerikanischen Fußballer des Jahres', 'nerd', 'person',
+          U(L(EN, 'South American Footballer of the Year', 4, 'Player', lambda r: zahl(r, '1st') > 0),
+            L(EN, 'South American Footballer of the Year', 8, 'Player', lambda r: zahl(r, '1st') > 0)),
+          L(DE, 'Südamerikas Fußballer des Jahres', 0, 'Spieler'), hinweis='seit 1971')
+    frage('em-gastgeber', 'Nenn ein Gastgeberland einer Männer-EM (bis 2032)', 'kenner', 'land',
+          L(EN, 'UEFA European Championship', 1, 'Hosts', alle=True), L(DE, 'Fußball-Europameisterschaft', 2, 'Gastgeber', alle=True),
+          hinweis='inklusive der vergebenen Turniere 2028 und 2032')
+    for id, text, stufe, de, tab, kopf, en, abschn in [
+        ('wm2018-frankreich', 'Nenn einen Spieler aus dem französischen WM-Kader 2018', 'kenner', 'Fußball-Weltmeisterschaft 2018/Frankreich', 0, 'Name', '2018 FIFA World Cup squads', 'France'),
+        ('wm2022-argentinien', 'Nenn einen Spieler aus dem argentinischen WM-Kader 2022', 'kenner', 'Fußball-Weltmeisterschaft 2022/Argentinien', 3, 'Name', '2022 FIFA World Cup squads', 'Argentina'),
+        ('em2016-portugal', 'Nenn einen Spieler aus dem portugiesischen EM-Kader 2016', 'nerd', 'Fußball-Europameisterschaft 2016/Portugal', 3, 'Name', 'UEFA Euro 2016 squads', 'Portugal'),
+    ]:
+        a, b = kader(de, tab, kopf, en, abschn, False)
+        frage(id, text, stufe, 'person', a, b)

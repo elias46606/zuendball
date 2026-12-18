@@ -16,9 +16,10 @@ describe('Fragenkatalog', () => {
     }
   });
 
-  it('rund 60 % Deutschland-Bezug ist das Ziel: mindestens die Hälfte', () => {
-    const de = FRAGEN.filter((f) => /deutsch|bundesliga|dfb|ddr|bundestrainer|kader|fußballer(in)? des jahres|em 2024|weltmeisterinnen/i.test(f.text + f.id));
-    expect(de.length / FRAGEN.length).toBeGreaterThanOrEqual(0.5);
+  it('Deutschland-Bezug rund ein Drittel bis 45 % (Wunsch 2026-12-18: mehr international)', () => {
+    const de = FRAGEN.filter((f) => /deutsch|bundesliga|dfb|ddr|bundestrainer|fußballer(in)? des jahres in deutschland|em 2024|weltmeisterinnen/i.test(f.text + f.id));
+    expect(de.length / FRAGEN.length).toBeGreaterThanOrEqual(0.3);
+    expect(de.length / FRAGEN.length).toBeLessThanOrEqual(0.45);
   });
 
   for (const f of FRAGEN) {

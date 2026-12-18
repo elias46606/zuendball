@@ -18,7 +18,9 @@ for (const H of [844, 400]) for (const id of ids) {
   await page.locator('[data-ueben]').first().click();
   await page.waitForFunction(() => window.zb?.laeuft, null, { timeout: 20000 });
   await page.waitForFunction(() => window.zb.dran && window.zb.dran === window.zb.ich, null, { timeout: 60000 }).catch(() => fehler.push(id + ': nie dran'));
-  await page.fill('#antwort', 'Mün'); await page.waitForTimeout(600);
+  // Knall genau zwischen „dran“ und Tippen: Feld kurz weg, dann nur Bild ohne Text (kein App-Fehler)
+  await page.fill('#antwort', 'Mün', { timeout: 3000 }).catch(() => fehler.push(id + ' @' + H + ': Feld gerade nicht sichtbar (Knall?)'));
+  await page.waitForTimeout(600);
   await page.screenshot({ path: `${ziel}/${typ}-${H}-${id}.png` });
   // ragt etwas aus dem sichtbaren Bereich?
   const raus = await page.evaluate(() => [...document.querySelectorAll('.frage-karte, .frage, #antwort')].filter((e) => e.offsetParent).map((e) => { const r = e.getBoundingClientRect(); return { k: e.className || e.id, oben: Math.round(r.top), unten: Math.round(r.bottom) }; }));
