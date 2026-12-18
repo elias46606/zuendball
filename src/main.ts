@@ -82,9 +82,25 @@ function masse() {
   }
   return { W, H };
 }
-window.visualViewport?.addEventListener('resize', masse);
+// iPad (und manchmal iPhone): das erste resize kommt, bevor die Tastatur fertig aufgeklappt ist, ein letztes fehlt.
+// Darum nach jedem Anlass ein paar Bilder lang nachmessen, bis die sichtbare Höhe 250 ms gleich bleibt (höchstens 1,5 s).
+let nachmessen = 0;
+function masseBald() {
+  cancelAnimationFrame(nachmessen);
+  let letzte = -1, seit = performance.now();
+  const start = performance.now();
+  const schritt = () => {
+    const h = Math.round(window.visualViewport?.height ?? innerHeight);
+    if (h !== letzte) { letzte = h; seit = performance.now(); masse(); }
+    if (performance.now() - seit < 250 && performance.now() - start < 1500) nachmessen = requestAnimationFrame(schritt);
+    else masse();
+  };
+  nachmessen = requestAnimationFrame(schritt);
+}
+window.visualViewport?.addEventListener('resize', () => { masse(); masseBald(); });
 window.visualViewport?.addEventListener('scroll', masse);
-window.addEventListener('resize', masse);
+window.addEventListener('resize', () => { masse(); masseBald(); });
+window.addEventListener('orientationchange', masseBald);
 
 // ---------- Szene ----------
 
@@ -134,19 +150,30 @@ function setzeIchDran(ja: boolean) {
 }
 
 function zeigeVorschlaege() {
-  vorschlagBox.innerHTML = '';
   // Eigene Fragen bekommen keine Vorschläge: es gibt keine große Namensliste, die nichts verrät
   const vi = vIndex.get(art);
   const liste = vi ? vorschlaege(vi, input.value) : [];
-  for (const n of liste) vorschlagBox.append(knopf(n, () => { input.value = n; schiessen(); }));
+  // Nur neu zeichnen, wenn sich etwas ändert: ein ausgetauschter Knopf verschluckt sonst den Tipp, der gerade läuft
+  const da = [...vorschlagBox.children] as HTMLElement[];
+  if (da.length === liste.length && da.every((k, i) => k.dataset.v === liste[i])) return;
+  vorschlagBox.innerHTML = '';
+  for (const n of liste) { const k = knopf(n, () => { input.value = n; schiessen(); }); k.dataset.v = n; vorschlagBox.append(k); }
 }
 
 function knopf(text: string, klick: () => void, klasse = '') {
   const b = document.createElement('button');
   b.type = 'button'; b.textContent = text; if (klasse) b.className = klasse;
-  // Fokus bleibt im Eingabefeld: sonst klappt auf dem iPhone die Tastatur zu
-  b.addEventListener('pointerdown', (e) => e.preventDefault());
-  b.addEventListener('click', klick);
+  // Schon beim Berühren auslösen (nicht erst beim Loslassen): auf dem iPad gingen Tipps verloren, wenn der Knopf
+  // dazwischen neu gezeichnet wurde. preventDefault hält den Fokus im Eingabefeld, sonst klappt die Tastatur zu.
+  let schonAusgeloest = false;
+  b.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
+    if (!e.isPrimary || e.button > 0) return;
+    schonAusgeloest = true;
+    klick();
+  });
+  // Klick ohne Zeiger (Tastatur, Bedienhilfen) oder falls pointerdown nicht kam
+  b.addEventListener('click', () => { if (schonAusgeloest) { schonAusgeloest = false; return; } klick(); });
   return b;
 }
 
@@ -300,7 +327,7 @@ document.addEventListener('visibilitychange', () => {
     masse();
   }
 });
-input.addEventListener('focus', () => { $('.weiter-tippen').hidden = true; });
+input.addEventListener('focus', () => { $('.weiter-tippen').hidden = true; masseBald(); });
 
 const tonKnopf = $<HTMLButtonElement>('.ton');
 function zeigeTon() { tonKnopf.textContent = tonAn() ? 'Ton an' : 'Ton aus'; tonKnopf.setAttribute('aria-pressed', String(tonAn())); }

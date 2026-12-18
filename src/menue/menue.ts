@@ -993,7 +993,7 @@ function klick(e: Event) {
   if ('tagLos' in d) { if (!P.name) return namensBlatt(); starteTag(); return; }
   if ('tagWeiter' in d) { naechsteFrage(); wurzel.querySelector<HTMLInputElement>('[data-tag-feld]')?.focus({ preventScroll: true }); return; }
   if ('tagWahl' in d) { richtig(Number(d.tagWahl)); wurzel.querySelector<HTMLInputElement>('[data-tag-feld]')?.focus({ preventScroll: true }); return; }
-  if ('tagVorschlag' in d) { const f = wurzel.querySelector<HTMLInputElement>('[data-tag-feld]'); if (f) { f.value = d.tagVorschlag!; tagSchuss(f.value); f.focus({ preventScroll: true }); } return; }
+  if ('tagVorschlag' in d) { if (el.dataset.schon) { delete el.dataset.schon; return; } waehleTagVorschlag(d.tagVorschlag!); return; }
   if ('teilenTag' in d) { teileTag(d.teilenTag!); return; }
   if (d.reiter) { spindReiter = d.reiter; spind(); return; }
   if (d.zu) { zeigeMeldung(passStufeFuer(d.zu) ? `Gibt’s ab Stufe ${passStufeFuer(d.zu)} im Spielerpass.` : 'Gibt’s nur in Tütchen.'); return; }
@@ -1025,9 +1025,23 @@ function eingabe(e: Event) {
   if (t.matches('[data-tag-feld]') && lauf) {
     const box = wurzel.querySelector('.vorschlaege')!;
     const v = vorschlaege(vix(lauf.fragen[lauf.nr].art), t.value);
+    // Nur neu zeichnen, wenn sich etwas ändert (ein ausgetauschter Knopf verschluckt den laufenden Tipp)
+    const da = [...box.querySelectorAll<HTMLElement>('button')];
+    if (da.length === v.length && da.every((b, i) => b.dataset.tagVorschlag === v[i])) return;
     box.innerHTML = v.map((n) => `<button type="button" data-tag-vorschlag="${esc(n)}">${esc(n)}</button>`).join('');
-    box.querySelectorAll('button').forEach((b) => b.addEventListener('pointerdown', (ev) => ev.preventDefault()));
+    // Schon beim Berühren auswählen (iPad: Tipps gingen sonst manchmal verloren); preventDefault hält die Tastatur offen
+    box.querySelectorAll<HTMLElement>('button').forEach((b) => b.addEventListener('pointerdown', (ev) => {
+      ev.preventDefault();
+      if (!ev.isPrimary || ev.button > 0) return;
+      b.dataset.schon = '1';
+      waehleTagVorschlag(b.dataset.tagVorschlag!);
+    }));
   }
+}
+
+function waehleTagVorschlag(n: string) {
+  const f = wurzel.querySelector<HTMLInputElement>('[data-tag-feld]');
+  if (f) { f.value = n; tagSchuss(f.value); f.focus({ preventScroll: true }); }
 }
 
 function codeRein() {
