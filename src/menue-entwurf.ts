@@ -1,4 +1,4 @@
-// Etappe 4: Entwürfe fürs Hauptmenü. ?s=start|spind|team|tag|pass|tuete
+// Etappe 4/5: Entwürfe fürs Hauptmenü. ?s=start|spind|team|tag|pass|tuete|tabelle|welt|vitrine
 import '@fontsource/atkinson-hyperlegible-next/500.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '@fontsource/atkinson-hyperlegible-next/800.css';
@@ -24,10 +24,11 @@ const ball = (nerv: 0 | 1 | 2 | 3, blick = 0, lunte = 1) => url(ballSVG({ nerv, 
 const VEREIN = { name: 'SC Freiburg', f1: '#c8102e', f2: '#1d1d1f' };
 const LAND = { name: 'Deutschland', f1: '#1d1d1f', f2: '#f4f4f0' };
 
-const nav = (aktiv: 'spind' | 'spielen' | 'album') => `
-<nav class="leiste">
+const nav = (aktiv: 'spind' | 'spielen' | 'album' | 'tabelle') => `
+<nav class="leiste${s === 'tabelle' || s === 'welt' || s === 'vitrine' || s === 'start5' ? ' vier' : ''}">
   <button class="${aktiv === 'spind' ? 'an' : ''}"><span class="zeichen">${Z.buegel()}</span>Spind</button>
   <button class="${aktiv === 'spielen' ? 'an' : ''}"><span class="zeichen ball"><img src="${ball(0, 0, 0.6)}" alt=""></span>Spielen</button>
+  ${s === 'tabelle' || s === 'welt' || s === 'vitrine' || s === 'start5' ? `<button class="${aktiv === 'tabelle' ? 'an' : ''}"><span class="zeichen">${Z.schaukasten()}</span>Tabelle</button>` : ''}
   <button class="${aktiv === 'album' ? 'an' : ''}"><span class="zeichen">${Z.album()}</span>Album<b class="zahl">2</b></button>
 </nav>`;
 
@@ -215,5 +216,93 @@ function tuete() {
   </section>`;
 }
 
-({ start, spind, team, tag, pass, tuete } as Record<string, () => void>)[s]?.();
+
+// ---------- Etappe 5: Bestenliste (Entwürfe) ----------
+const kopfBildE = (a: Aussehen) => `<span class="t-kopf kopf-ausschnitt"><img src="${fig(a)}" alt=""></span>`;
+const TRUPPE: Array<{ n: string; a: Aussehen; tage: number; pkt: number; pokale: string[]; ich?: boolean }> = [
+  { n: 'Jule', a: FIGUREN[2], tage: 61, pkt: 148_320, pokale: ['p', 'p', 'p', 's'] },
+  { n: 'Elias', a: ICH, tage: 58, pkt: 141_905, pokale: ['p', 'p', 'w'], ich: true },
+  { n: 'Linus', a: FIGUREN[1], tage: 49, pkt: 102_660, pokale: ['p', 's'] },
+  { n: 'Kofi', a: FIGUREN[3], tage: 52, pkt: 98_410, pokale: ['w'] },
+  { n: 'Mats', a: FIGUREN[5], tage: 23, pkt: 41_780, pokale: [] },
+];
+const mini = (k: string) => k === 'p' ? Z.pokal() : k === 's' ? Z.schale() : Z.wimpel('1', '#2c4f9e');
+const reiter = (an: 'truppe' | 'welt' | 'vitrine') => `<div class="t-reiter">
+  <button class="${an === 'truppe' ? 'an' : ''}">Unsere Truppe</button><button class="${an === 'welt' ? 'an' : ''}">Weltweit</button><button class="${an === 'vitrine' ? 'an' : ''}">Pokale</button></div>`;
+
+function tabelle() {
+  app.className = 'look-a menue s-tabelle';
+  app.style.setProperty('--bild', `url(${kabineBild})`);
+  app.innerHTML = `
+  <header class="kopf"><button class="rund zurueck" aria-label="Zurück">${Z.pfeilZurueck()}</button><h1 class="seiten-titel">Tabelle</h1><button class="knopf klein">Einladen</button></header>
+  ${reiter('truppe')}
+  <section class="kasten">
+    <div class="aushang-blatt">
+      <div class="ab-kopf"><b>Die Truppe</b><span>Ewige Tabelle · Tagesaufgabe</span></div>
+      <table class="ewig">
+        <thead><tr><th>Pl.</th><th></th><th class="l">Name</th><th>Tage</th><th>Punkte</th></tr></thead>
+        <tbody>${TRUPPE.map((t, i) => `<tr class="${t.ich ? 'ich' : ''}"><td class="pl">${i + 1}.</td><td>${kopfBildE(t.a)}</td>
+          <td class="l"><b>${t.n}</b><span class="t-pokale">${t.pokale.map((k) => `<i>${mini(k)}</i>`).join('')}</span></td><td>${t.tage}</td><td class="pkt">${t.pkt.toLocaleString('de-DE')}</td></tr>`).join('')}</tbody>
+      </table>
+      <div class="ab-fuss"><span>Diese Woche führt <b>Elias</b> mit 9.870.</span><span class="ab-stempel">${Z.stempel('KW 51', -9)}</span></div>
+    </div>
+    <span class="glas"></span>
+  </section>
+  <section class="neuigkeit"><span class="nz-bild">${Z.pokal()}</span><p><b>Jule</b> holt den Wochenpokal (KW 50) mit 12.410 Punkten.</p></section>
+  ${nav('tabelle')}`;
+}
+
+function welt() {
+  app.className = 'look-a menue s-tabelle s-welt';
+  app.style.setProperty('--bild', `url(${kabineBild})`);
+  const top: Array<[string, number, string, string]> = [
+    ['Kevin aus Kiel', 4_910, '#1f5fbf', '#f4f4f0'], ['Libero_86', 4_875, '#c62f2b', '#f4f4f0'], ['Sanne', 4_790, '#1b8a4a', '#f4f4f0'],
+    ['Abseitsfalle', 4_760, '#f2c230', '#1d1d1f'], ['Opa Gerd', 4_702, '#5d2a86', '#f4f4f0'], ['Maradonna Kebab', 4_688, '#c62f2b', '#1d1d1f'],
+    ['Flanke links', 4_655, '#3a8fd6', '#f4f4f0'],
+  ];
+  app.innerHTML = `
+  <header class="kopf"><button class="rund zurueck" aria-label="Zurück">${Z.pfeilZurueck()}</button><h1 class="seiten-titel">Tabelle</h1><span class="platzhalter"></span></header>
+  ${reiter('welt')}
+  <div class="w-umschalter"><button class="an">Heute</button><button>Ewig</button></div>
+  <section class="kasten">
+    <div class="aushang-blatt">
+      <div class="ab-kopf"><b>Tagesaufgabe weltweit</b><span>Fr, 18. Dez. · 9.314 Spieler</span></div>
+      <ol class="welt-liste">${top.map(([n, p, f1, f2], i) => `<li><span class="pl">${i + 1}.</span><span class="w-schal">${Z.schal(f1, f2)}</span><b>${n}</b><span class="pkt">${p.toLocaleString('de-DE')}</span></li>`).join('')}
+        <li class="luecke">…</li>
+        <li class="ich"><span class="pl">1.284.</span><span class="w-schal">${Z.schal(VEREIN.f1, VEREIN.f2)}</span><b>Elias</b><span class="pkt">2.715</span></li>
+      </ol>
+      <div class="ab-fuss"><span>Du bist besser als <b>86 %</b> heute.</span></div>
+    </div>
+    <span class="glas"></span>
+  </section>
+  <p class="w-hinweis">Nur Spitznamen, keine Konten. Die Punkte rechnet der Server nach.</p>
+  ${nav('tabelle')}`;
+}
+
+function vitrine() {
+  app.className = 'look-a menue s-tabelle s-vitrine';
+  app.style.setProperty('--bild', `url(${kabineBild})`);
+  const fach = (bild: string, titel: string, wer: string, leer = false, anzahl = '') => `<div class="pokal-fach ${leer ? 'leer' : ''}">
+    <span class="pf-bild">${bild}${anzahl ? `<b class="pf-anzahl">${anzahl}</b>` : ''}</span><span class="pf-schild"><b>${titel}</b><span>${wer}</span></span></div>`;
+  app.innerHTML = `
+  <header class="kopf"><button class="rund zurueck" aria-label="Zurück">${Z.pfeilZurueck()}</button><h1 class="seiten-titel">Tabelle</h1><span class="platzhalter"></span></header>
+  ${reiter('vitrine')}
+  <section class="vitrine">
+    <div class="regal">
+      ${fach(Z.pokal(), 'Wochenpokal', 'beste Woche der Truppe', false, '×2')}
+      ${fach(Z.schale(true), 'Monatsschale', 'bester Monat · Dezember läuft', true)}
+      ${fach(Z.wimpel('1:240', '#2c4f9e'), 'Seltenheits-Wimpel', 'Patrik Andersson, Nov.')}
+    </div>
+    <div class="regal">
+      ${fach(Z.medaille('7'), 'Serie', '7 Tage am Stück')}
+      ${fach(Z.medaille('30', true), 'Serie 30', 'noch 23 Tage', true)}
+      ${fach(Z.wimpel('Top 100', '#c62f2b', true), 'Welt-Wimpel', 'einmal Top 100 weltweit', true)}
+    </div>
+    <span class="glas"></span>
+  </section>
+  <section class="neuigkeit"><span class="nz-bild">${Z.schale()}</span><p>Am 31. Dezember wird die <b>Monatsschale</b> vergeben. Du liegst 1.240 hinter Jule.</p></section>
+  ${nav('tabelle')}`;
+}
+
+({ start, spind, team, tag, pass, tuete, tabelle, welt, vitrine } as Record<string, () => void>)[s]?.();
 document.fonts.ready.then(() => setTimeout(() => (document.body.dataset.fertig = '1'), 300));

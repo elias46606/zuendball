@@ -38,14 +38,14 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - iPhone zuerst: Spielansicht muss bei 390×400 sichtbarer Fläche komplett funktionieren (`visualViewport`). Fokus beim Tipp auf „Bereit“ setzen und Feld das ganze Spiel aktiv lassen. Ton erst nach Tipp, alles Wichtige auch sichtbar. Kein Vibrieren einplanen. Nach Sperre/App-Wechsel automatisch wieder drin.
 - Fragen: Wikidata oder Listen mit zweiter Quelle abgeglichen, nichts aus dem Gedächtnis. Je Frage: Text, Stufe (Stammtisch/Kenner/Nerd), Antworten mit Schreibweisen, Stichtag, Quelle. Lieber weniger, dafür belegt. Rund 35–40 % Deutschland-Bezug (bis 2026-12-17: 60 %).
 - Daten: nur Spitzname, Figur, Spielergebnisse. Keine Konten, kein Tracking, keine Werbung. Gruppen löschen sich nach 12 Monaten ohne Spiel.
-- Nicht bauen: Shop, Münzen, Glücksrad, Rangliste/Chat mit Fremden, App-Store-Version, Bezahlen mit echtem Geld (vorerst). Tütchen mit Aussehen und Sammelkarten gibt es seit 2026-12-17, aber nur erspielt, nie gekauft.
+- Nicht bauen: Shop, Münzen, Glücksrad, Chat mit Fremden, Rangliste mit Fremden außer der weltweiten Tagesaufgaben-Liste (seit 2026-12-18), App-Store-Version, Bezahlen mit echtem Geld (vorerst). Tütchen mit Aussehen und Sammelkarten gibt es seit 2026-12-17, aber nur erspielt, nie gekauft.
 
 ## Etappen
 1. Look: drei Standbilder A/B/C, 390×844 und mit Tastatur. **STOPP: Auftraggeber wählt.**
 2. Ein perfekter Moment: eine Runde gegen Bots, alle Animationen und Ton, fünf Fragen. **STOPP: er spielt.**
 3. Online: Räume, Link, Kabine, Wiederverbinden, 2–10 Spieler. **STOPP: Test mit Freund auf zwei Handys.**
 4. Alles drumherum: Hauptmenü (Spind mit Figur und Lieblingsteam, Tagesaufgabe, Spielerpass, Tütchen und Album), Bank, VAR, Ende, Spielbericht, alle Fragen, eigene Fragen. **STOPP: Menü-Look zeigen (`docs/etappe4/`).**
-5. Dranbleiben: feste Gruppe, ewige Tabelle, Titel. **STOPP vor dem Veröffentlichen.**
+5. Dranbleiben: feste Gruppe („Truppe“), ewige Tabelle, Titel/Pokale, weltweite Tagesaufgaben-Liste. **STOPP: Entwürfe zeigen (`docs/etappe5/`), STOPP vor dem Veröffentlichen.**
 
 ## Befehle
 - `npm run dev` – Vite auf http://127.0.0.1:5173 (`/stills.html?look=a|b|c&kb=0|1`, `/lab.html` Figuren, `/lab-ball.html` Ball)
@@ -148,3 +148,4 @@ Fußball-Partyspiel fürs Handy, auf Deutsch. Ein Ball mit brennender Lunte geht
 - 2026-12-18: 82 Fragen (25 international neu) online auf Wunsch des Auftraggebers („Fragen online stellen“). Commit e353250, Worker-Version 96a2a997.
 - 2026-12-18: Auftraggeber: „viel mehr Fragen, auch über Clubs selbst, auch schwieriger“. 31 neue: Spieler mit 100+ Spielen für 18 Vereine (Bayern, BVB, HSV, Werder, Gladbach, Eintracht, VfB, Arminia, Real, Barça, Man United, Liverpool, Arsenal, Inter, Benfica, Leeds, Aston Villa, Leicester; Schwelle je nach Liste Liga- oder Pflichtspiele), Nationalspieler mit 50+ Länderspielen (England, Frankreich, Italien, Niederlande, Österreich, Schweiz; Schottland 40+), DFB-Spielerinnen 50+, Spieler mit 100+ Länderspielen bzw. 50+ Länderspieltoren, Torschützenkönige Landesmeister/Champions League, UEFA-Pokal/Europa League, Ligue 1. Jetzt 113 Fragen (Kenner 52, Nerd 52, Stammtisch 9), Deutschland-Bezug 35 %. Nicht genommen: Galatasaray (de-Liste ohne Spielzahlen), Trainerlisten der Vereine (keine de-Listen), Schalke/Köln/Leverkusen/Juventus/Milan/Chelsea (keine Liste in einer der Sprachen). Einzeldatei jetzt 3,6 MB (gzip 1,4 MB). `anz()` in katalog.py liest Spielzahlen (größte Zahl der Zelle, Spaltenname genau vor Anfang).
 - 2026-12-18: 113 Fragen online auf Wunsch des Auftraggebers („Fragen online stellen“). Commit a10ac00, Worker-Version 3109191e.
+- 2026-12-18: Auftraggeber will eine „all time high“-Bestenliste: beides, eure Gruppe und weltweit. Gezählt werden Tagesaufgabe und Titel/Pokale (nicht Siege). Damit ist eine weltweite Liste mit Fremden erlaubt, aber nur für die Tagesaufgabe, mit Spitznamen, ohne Konten. Dafür muss der Server die Tagesaufgabe nachrechnen (Antworten prüfen), sonst kann jeder Punkte erfinden. Entwürfe: `node tools/menue-bilder.mjs docs/etappe5` mit `NUR=tabelle,welt,vitrine`.

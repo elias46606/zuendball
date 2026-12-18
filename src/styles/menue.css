@@ -421,3 +421,77 @@
 [data-hoehe=eng] .eigene-form .e-label span { display: none; }
 [data-hoehe=eng] .eigene-form textarea { min-height: 70px; }
 [data-hoehe=eng] .eigene-form { margin-bottom: 8px; }
+
+/* ---------- Etappe 5: Tabelle (Schaukasten), Weltweit, Pokalvitrine ---------- */
+.leiste.vier { grid-template-columns: 1fr 1.1fr 1fr 1fr; gap: 6px; }
+.leiste.vier button { font-size: 14px; }
+.s-tabelle { background-position: center 40%; }
+.t-reiter { flex: none; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px; margin: 8px 0 10px; }
+.t-reiter button { height: 42px; border-radius: 10px; border: 3px solid var(--ol); background: var(--tafel); color: var(--kreide); font-weight: 800; font-size: 15px; box-shadow: 0 3px 0 var(--ol); }
+.t-reiter button.an { background: var(--kreide); color: var(--ol); }
+
+/* Schaukasten: Holzrahmen, Glas, Aushang aus Papier */
+.kasten { position: relative; flex: none; padding: 10px; background: linear-gradient(180deg, #9a6a3f, var(--holz) 40%, var(--holz-dunkel)); border: 3px solid var(--ol); border-radius: 10px;
+  box-shadow: 0 6px 0 var(--ol), inset 0 0 0 3px rgba(255,255,255,.12); }
+.kasten .glas { position: absolute; inset: 10px; pointer-events: none; border-radius: 2px;
+  background: linear-gradient(115deg, rgba(255,255,255,0) 52%, rgba(255,255,255,.28) 55%, rgba(255,255,255,.06) 63%, rgba(255,255,255,0) 66%, rgba(255,255,255,.14) 70%, rgba(255,255,255,0) 73%); }
+.aushang-blatt { background: var(--papier); border: 2px solid var(--ol); padding: 10px 10px 8px; transform: rotate(-.6deg); box-shadow: 0 2px 6px rgba(0,0,0,.35); }
+.ab-kopf { display: flex; flex-direction: column; border-bottom: 3px double var(--ol); padding-bottom: 6px; margin-bottom: 4px; }
+.ab-kopf b { font: 400 24px 'Alfa Slab One', serif; color: var(--rot); line-height: 1.1; }
+.ab-kopf span { font-size: 15px; font-weight: 700; color: #5a4a3e; }
+table.ewig { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.ewig th { font-size: 15px; font-weight: 800; color: #5a4a3e; text-align: right; padding: 4px 2px; border-bottom: 2px solid var(--ol); }
+table.ewig td { font-size: 17px; font-weight: 700; text-align: right; padding: 5px 2px; border-bottom: 1.5px dashed #c9b99a; vertical-align: middle; }
+table.ewig .l { text-align: left; }
+table.ewig td.l b { display: block; font-size: 18px; font-weight: 800; line-height: 1.1; }
+table.ewig .pl { width: 30px; font-weight: 800; text-align: left; }
+table.ewig .pkt { font-weight: 800; }
+table.ewig tr.ich td { background: #f5e7b8; }
+table.ewig tr.ich td.l b { color: var(--rot); }
+.t-kopf { display: block; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; border: 2px solid var(--ol); background: #cfe3f2; position: relative; }
+.t-kopf img { position: absolute; width: 76px; left: 50%; top: -2px; transform: translateX(-50%); }
+.t-pokale { display: flex; gap: 1px; margin-top: 2px; height: 20px; }
+.t-pokale i { width: 18px; height: 20px; display: block; }
+.t-pokale svg { width: 100%; height: 100%; }
+.ab-fuss { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; font-size: 15px; font-weight: 700; }
+.ab-stempel { width: 58px; height: 58px; margin: -10px -4px -8px 0; flex: none; }
+.ab-stempel svg { width: 100%; height: 100%; }
+.ab-stempel text { font-size: 11px; }
+
+.neuigkeit { flex: none; display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 8px 12px 8px 8px; background: var(--kreide); border: 3px solid var(--ol); border-radius: 12px; box-shadow: 0 4px 0 var(--ol); transform: rotate(.6deg); }
+.neuigkeit .nz-bild { width: 48px; height: 56px; flex: none; }
+.neuigkeit .nz-bild svg { width: 100%; height: 100%; }
+.neuigkeit p { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.3; }
+
+/* Weltweit */
+.w-umschalter { flex: none; align-self: center; display: flex; margin: 0 0 10px; border: 3px solid var(--ol); border-radius: 22px; overflow: hidden; box-shadow: 0 3px 0 var(--ol); }
+.w-umschalter button { height: 38px; padding: 0 22px; border: 0; background: var(--papier); font-weight: 800; font-size: 16px; }
+.w-umschalter button.an { background: var(--stempel); color: #fff; }
+.welt-liste { list-style: none; margin: 0; padding: 0; font-variant-numeric: tabular-nums; }
+.welt-liste li { display: grid; grid-template-columns: 50px 34px 1fr auto; align-items: center; gap: 6px; padding: 5px 2px; border-bottom: 1.5px dashed #c9b99a; font-size: 17px; }
+.welt-liste li b { font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.welt-liste .pl { font-weight: 800; }
+.welt-liste .pkt { font-weight: 800; }
+.welt-liste .w-schal svg { width: 34px; height: 12px; display: block; }
+.welt-liste li:nth-child(-n+3) .pl { color: var(--rot); }
+.welt-liste .luecke { display: block; text-align: center; border: 0; font-weight: 800; color: #8a7a66; padding: 0; line-height: 1; }
+.welt-liste .ich { background: #f5e7b8; border: 2px solid var(--ol); border-radius: 6px; margin-top: 2px; }
+.welt-liste .ich b { color: var(--rot); }
+.w-hinweis { flex: none; margin: 10px 4px 0; font-size: 15px; font-weight: 700; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.85); text-align: center; }
+
+/* Pokalvitrine: zwei Holzregale hinter Glas */
+.vitrine { position: relative; flex: none; padding: 10px; background: #3b2516; border: 3px solid var(--ol); border-radius: 10px;
+  box-shadow: 0 6px 0 var(--ol), inset 0 0 30px rgba(0,0,0,.6); }
+.vitrine .glas { position: absolute; inset: 6px; pointer-events: none;
+  background: linear-gradient(115deg, rgba(255,255,255,0) 40%, rgba(255,255,255,.18) 43%, rgba(255,255,255,0) 50%, rgba(255,255,255,.1) 56%, rgba(255,255,255,0) 59%); }
+.regal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 8px 4px 0; border-bottom: 10px solid var(--holz); box-shadow: 0 3px 0 var(--ol); margin-bottom: 14px; position: relative; }
+.regal:last-of-type { margin-bottom: 4px; }
+.pokal-fach { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-bottom: 6px; }
+.pf-bild { position: relative; width: 74px; height: 84px; display: grid; place-items: end center; }
+.pf-bild svg { width: 100%; height: 100%; filter: drop-shadow(0 3px 2px rgba(0,0,0,.5)); }
+.pokal-fach.leer .pf-bild svg { filter: none; opacity: .75; }
+.pf-anzahl { position: absolute; top: -4px; right: -6px; font: 400 16px 'Alfa Slab One', serif; color: var(--ol); background: var(--kreide); border: 2.5px solid var(--ol); border-radius: 12px; padding: 0 6px; }
+.pf-schild { display: flex; flex-direction: column; align-items: center; text-align: center; background: linear-gradient(#e7c873, #c79a3b); border: 2px solid var(--ol); border-radius: 4px; padding: 3px 4px; width: 100%; min-height: 48px; justify-content: center; }
+.pf-schild b { font-size: 15px; font-weight: 800; line-height: 1.1; }
+.pf-schild span { font-size: 15px; font-weight: 500; line-height: 1.1; }
+.pokal-fach.leer .pf-schild { background: #6a5444; color: var(--kreide); border-color: #2b1b14; }

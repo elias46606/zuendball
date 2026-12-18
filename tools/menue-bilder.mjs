@@ -7,7 +7,7 @@ await server.listen();
 const ziel = process.argv[2] || 'docs/etappe4';
 mkdirSync(ziel, { recursive: true });
 const browser = await chromium.launch();
-for (const s of ['start', 'spind', 'team', 'tag', 'pass', 'tuete']) {
+for (const s of (process.env.NUR || 'start,spind,team,tag,pass,tuete').split(',')) {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: Number(process.env.DPR || 2) });
   const fehler = [];
   page.on('pageerror', e => fehler.push(e.message));

@@ -47,3 +47,59 @@ export const pfeilZurueck = () => `<svg viewBox="0 0 24 24" aria-hidden="true"><
 
 export const lautsprecher = () => `<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M3 9 H8 L14 4 V20 L8 15 H3 Z" fill="#f5e7b8" stroke="${OL}" stroke-width="2.4" stroke-linejoin="round"/>
   <path d="M18 8 C20 10 20 14 18 16 M21 5 C25 9 25 15 21 19" fill="none" stroke="#f5e7b8" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+
+// ---------- Etappe 5: Pokale für die Vitrine und die Tabelle ----------
+const GOLD = '#e0a93a', GOLD_D = '#a8721c', SILBER = '#cfd6dc', SILBER_D = '#8b97a1';
+
+/** Henkelpokal (Wochenpokal). leer = nur Kreide-Umriss (noch nicht gewonnen) */
+export const pokal = (leer = false, farbe = GOLD, dunkel = GOLD_D) => {
+  const f = leer ? 'none' : farbe, s = leer ? '#f5e7b8' : OL, d = leer ? '6 5' : '';
+  return `<svg viewBox="0 0 80 96" aria-hidden="true">
+  <path d="M20 12 C4 12 4 40 24 42 M60 12 C76 12 76 40 56 42" fill="none" stroke="${s}" stroke-width="5" stroke-dasharray="${d}"/>
+  <path d="M16 8 H64 C64 34 56 48 40 50 C24 48 16 34 16 8 Z" fill="${f}" stroke="${s}" stroke-width="3.4" stroke-linejoin="round" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<path d="M24 14 C24 30 28 40 36 44" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="4" stroke-linecap="round"/><path d="M52 14 C52 28 50 38 44 44" fill="none" stroke="${dunkel}" stroke-width="3" stroke-linecap="round" opacity=".6"/>`}
+  <path d="M34 50 H46 L44 64 H36 Z" fill="${f}" stroke="${s}" stroke-width="3" stroke-dasharray="${d}"/>
+  <rect x="22" y="64" width="36" height="10" rx="2" fill="${leer ? 'none' : '#5e3a1f'}" stroke="${s}" stroke-width="3" stroke-dasharray="${d}"/>
+  <rect x="16" y="74" width="48" height="16" rx="3" fill="${leer ? 'none' : '#8a5a33'}" stroke="${s}" stroke-width="3" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<rect x="26" y="78" width="28" height="8" rx="1" fill="${farbe}" stroke="${OL}" stroke-width="1.6"/>`}</svg>`;
+};
+
+/** Meisterschale (Monatsmeister) */
+export const schale = (leer = false) => {
+  const s = leer ? '#f5e7b8' : OL, d = leer ? '6 5' : '';
+  return `<svg viewBox="0 0 96 96" aria-hidden="true">
+  <ellipse cx="48" cy="54" rx="42" ry="34" fill="${leer ? 'none' : SILBER}" stroke="${s}" stroke-width="3.4" stroke-dasharray="${d}"/>
+  <ellipse cx="48" cy="54" rx="30" ry="24" fill="${leer ? 'none' : '#e9eef2'}" stroke="${leer ? s : SILBER_D}" stroke-width="2.4" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<ellipse cx="48" cy="54" rx="13" ry="10" fill="${GOLD}" stroke="${OL}" stroke-width="2.4"/>
+  ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const w = (i / 8) * Math.PI * 2; return `<circle cx="${(48 + Math.cos(w) * 36).toFixed(1)}" cy="${(54 + Math.sin(w) * 29).toFixed(1)}" r="2.6" fill="${GOLD}" stroke="${OL}" stroke-width="1.2"/>`; }).join('')}
+  <path d="M18 42 C24 30 36 24 50 23" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>`}</svg>`;
+};
+
+/** Wimpel mit Schrift (Seltenheits-Wimpel, Welt-Wimpel). farbe = Stoff */
+export const wimpel = (text: string, farbe = '#c62f2b', leer = false) => {
+  const s = leer ? '#f5e7b8' : OL, d = leer ? '6 5' : '';
+  return `<svg viewBox="0 0 80 100" aria-hidden="true">
+  <path d="M10 6 V96" stroke="${leer ? s : '#5e3a1f'}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${d}"/>
+  <path d="M12 10 H72 L42 84 Z" fill="${leer ? 'none' : farbe}" stroke="${s}" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<path d="M16 16 H66" stroke="#f5e7b8" stroke-width="3"/><path d="M14 10 L18 4 L22 10 L26 4 L30 10 L34 4 L38 10 L42 4 L46 10 L50 4 L54 10 L58 4 L62 10 L66 4 L70 10" fill="none" stroke="#f5e7b8" stroke-width="2"/>
+  <text x="42" y="40" text-anchor="middle" font-family="Alfa Slab One, serif" font-size="13" fill="#f5e7b8" stroke="${OL}" stroke-width=".6">${text}</text>`}</svg>`;
+};
+
+/** Medaille am Band (Serie) */
+export const medaille = (text: string, leer = false) => {
+  const s = leer ? '#f5e7b8' : OL, d = leer ? '6 5' : '';
+  return `<svg viewBox="0 0 80 100" aria-hidden="true">
+  <path d="M22 4 L40 46 L58 4" fill="none" stroke="${s}" stroke-width="3" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<path d="M24 4 H36 L46 34 L40 46 Z" fill="#2c4f9e" stroke="${OL}" stroke-width="2.6"/><path d="M56 4 H44 L34 34 L40 46 Z" fill="#c62f2b" stroke="${OL}" stroke-width="2.6"/>`}
+  <circle cx="40" cy="66" r="26" fill="${leer ? 'none' : GOLD}" stroke="${s}" stroke-width="3.4" stroke-dasharray="${d}"/>
+  ${leer ? '' : `<circle cx="40" cy="66" r="19" fill="none" stroke="${GOLD_D}" stroke-width="2"/>
+  <text x="40" y="73" text-anchor="middle" font-family="Alfa Slab One, serif" font-size="20" fill="${OL}">${text}</text>`}</svg>`;
+};
+
+/** Schaukasten-Symbol für die Leiste unten */
+export const schaukasten = () => `<svg viewBox="0 0 48 40" aria-hidden="true">
+  <rect x="4" y="4" width="40" height="30" rx="2" fill="#8a5a33" stroke="${OL}" stroke-width="3.2"/>
+  <rect x="9" y="8" width="30" height="22" fill="#fffdf6" stroke="${OL}" stroke-width="2"/>
+  <path d="M13 13 H35 M13 18 H35 M13 23 H30" stroke="${OL}" stroke-width="2" stroke-linecap="round"/>
+  <path d="M30 9 L37 29" stroke="rgba(255,255,255,.7)" stroke-width="3"/>
+  <path d="M14 34 V38 M34 34 V38" stroke="${OL}" stroke-width="3.2" stroke-linecap="round"/></svg>`;
