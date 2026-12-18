@@ -17,7 +17,7 @@ describe('Fragenkatalog', () => {
   });
 
   it('Deutschland-Bezug rund ein Drittel bis 45 % (Wunsch 2026-12-18: mehr international)', () => {
-    const de = FRAGEN.filter((f) => /deutsch|bundesliga|dfb|ddr|bundestrainer|fußballer(in)? des jahres in deutschland|em 2024|weltmeisterinnen|spieler-(bayern|bvb|hsv|werder|gladbach|eintracht|vfb|arminia)/i.test(f.text + f.id));
+    const de = FRAGEN.filter((f) => /deutsch|bundesliga|dfb|ddr|bundestrainer|fußballer(in)? des jahres in deutschland|em 2024|weltmeisterinnen|spieler-(bayern|bvb|hsv|werder|gladbach|eintracht|vfb|arminia|fcn)|supercup|3\. liga/i.test(f.text + f.id));
     expect(de.length / FRAGEN.length).toBeGreaterThanOrEqual(0.3);
     expect(de.length / FRAGEN.length).toBeLessThanOrEqual(0.45);
   });

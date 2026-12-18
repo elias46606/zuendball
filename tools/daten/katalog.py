@@ -288,3 +288,61 @@ def katalog(frage):
           hinweis='je Saison, auch geteilte Titel')
     frage('ligue1-torschuetzenkoenige', 'Nenn einen Torschützenkönig der französischen Liga', 'nerd', 'person',
           L(EN, 'List of Ligue 1 top scorers', 1, 'Player', alle=True), L(DE, 'Liste der Torschützenkönige der Ligue 1', 0, 'Bester', alle=True), hinweis='seit 1932/33')
+
+    # ---------------- Runde 4 (2026-12-18: „Wir brauchen mehr Fragen“): WM 2026, laufende Saison, Pokale, Kader ----------------
+    frage('wm2026-teilnehmer', 'Nenn ein Land, das bei der WM 2026 dabei war', 'stammtisch', 'land',
+          L(EN, '2026 FIFA World Cup', 20, 'Team'), L(DE, 'Fußball-Weltmeisterschaft 2026', range(5, 28, 2), 'Land', slash=True), hinweis='48 Teams')
+    frage('wm2026-stadien', 'Nenn ein Stadion der WM 2026', 'kenner', 'stadion',
+          L(EN, '2026 FIFA World Cup', 3, 'Stadium'), L(DE, 'Fußball-Weltmeisterschaft 2026', 1, 'Stadion'), hinweis='Kanada, Mexiko, USA')
+    frage('em2024-teilnehmer', 'Nenn ein Land, das bei der EM 2024 dabei war', 'stammtisch', 'land',
+          L(EN, 'UEFA Euro 2024', 3, 'Team'), L(DE, 'Fußball-Europameisterschaft 2024', 2, 'Nation', slash=True))
+    frage('bl-2627-vereine', 'Nenn einen Verein der Bundesliga-Saison 2026/27', 'stammtisch', 'verein',
+          L(EN, '2026–27 Bundesliga', 1, 'Team'), L(DE, 'Fußball-Bundesliga 2026/27', 0, 'Verein'))
+    frage('zweite-liga-2627-vereine', 'Nenn einen Verein der 2. Bundesliga 2026/27', 'kenner', 'verein',
+          L(EN, '2026–27 2. Bundesliga', 1, 'Team'), L(DE, '2. Fußball-Bundesliga 2026/27', 0, 'Verein'))
+    frage('dritte-liga-2627-vereine', 'Nenn einen Verein der 3. Liga 2026/27', 'nerd', 'verein',
+          L(EN, '2026–27 3. Liga', 1, 'Team'), L(DE, '3. Fußball-Liga 2026/27', 0, 'Verein'))
+    frage('pl-2627-vereine', 'Nenn einen Verein der Premier-League-Saison 2026/27', 'stammtisch', 'verein',
+          L(EN, '2026–27 Premier League', 0, 'Team'), L(DE, 'Premier League 2026/27', 1, 'Verein'))
+    frage('laliga-2627-vereine', 'Nenn einen Verein der LaLiga-Saison 2026/27', 'kenner', 'verein',
+          L(EN, '2026–27 La Liga', 1, 'Team'), L(DE, 'Primera División 2026/27', 1, 'Verein'))
+    frage('seriea-2627-vereine', 'Nenn einen Verein der Serie-A-Saison 2026/27', 'kenner', 'verein',
+          L(EN, '2026–27 Serie A', 1, 'Team'), L(DE, 'Serie A 2026/27', 1, 'Verein'))
+    frage('ligue1-2627-vereine', 'Nenn einen Verein der Ligue-1-Saison 2026/27', 'kenner', 'verein',
+          L(EN, '2026–27 Ligue 1', 1, 'Club'), L(DE, 'Ligue 1 2026/27', 0, 'Verein'))
+    frage('cl-2627-ligaphase', 'Nenn einen Verein aus der Ligaphase der Champions League 2026/27', 'kenner', 'verein',
+          L(EN, '2026–27 UEFA Champions League league phase', 6, 'Team'), L(DE, 'UEFA Champions League 2026/27', 9, 'Verein'), hinweis='36 Vereine')
+    frage('wm-finalisten', 'Nenn ein Land, das mal in einem WM-Finale stand', 'kenner', 'land',
+          L(EN, 'List of FIFA World Cup finals', 2, 'Team'), L(DE, 'Liste der FIFA-Weltmeisterschafts-Endspiele der Männer', 2, 'Team'), hinweis='Männer, bis 2026')
+    frage('wm-finalstadien', 'Nenn ein Stadion, in dem ein WM-Finale gespielt wurde', 'nerd', 'stadion',
+          L(EN, 'List of FIFA World Cup finals', 1, 'Venue'), L(DE, 'Liste der FIFA-Weltmeisterschafts-Endspiele der Männer', 1, 'Stadion'), hinweis='Männer, bis 2026')
+    frage('supercup-sieger', 'Nenn einen Verein, der den deutschen Supercup gewonnen hat', 'kenner', 'verein',
+          L(EN, 'DFL-Supercup', 1, 'Team', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Franz-Beckenbauer-Supercup', 1, 'Verein', lambda r: zahl(r, 'Siege') > 0),
+          hinweis='seit 1987 (DFB-/DFL-Supercup, heute Franz-Beckenbauer-Supercup)')
+    frage('league-cup-sieger', 'Nenn einen Verein, der den englischen Ligapokal gewonnen hat', 'nerd', 'verein',
+          L(EN, 'List of EFL Cup finals', 2, 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'EFL Cup', 1, 'Verein'), hinweis='EFL Cup, seit 1961')
+    frage('taca-sieger', 'Nenn einen Verein, der den portugiesischen Pokal gewonnen hat', 'nerd', 'verein',
+          L(EN, 'Taça de Portugal', 3, 'Club', lambda r: zahl(r, 'Winners') > 0), L(DE, 'Taça de Portugal', 1, 'Verein'), hinweis='Taça de Portugal, seit 1938/39')
+    frage('nati-kroatien', 'Nenn einen kroatischen Nationalspieler mit 50+ Länderspielen', 'nerd', 'person',
+          L(EN, 'List of Croatia international footballers', 1, 'Name', lambda r: anz(r, 'Caps') >= 50),
+          L(DE, 'Liste der kroatischen Fußballnationalspieler', 0, 'Spieler', lambda r: anz(r, 'Einsätze') >= 50), hinweis='Männer, seit 1990')
+    for id, verein, de, dt, dk, df, en, et, ek, ef in [
+        # Lautern weggelassen: die de-Liste verlinkt fast keine Spieler (nur 1 gemeinsamer).
+        ('spieler-fcn', 'den 1. FC Nürnberg', 'Liste der Spieler des 1. FC Nürnberg', 0, 'Spieler', 'Ligaspiele', 'List of 1. FC Nürnberg players', 0, 'Name', 'Appearances'),
+    ]:
+        frage(id, f'Nenn einen Spieler mit mindestens 100 Spielen für {verein}', 'kenner', 'person',
+              L(EN, en, et, ek, H(ef)), L(DE, de, dt, dk, H(df)),
+              hinweis='nach den Spielerlisten der Vereine (Liga- bzw. Pflichtspiele); wer in einer Liste fehlt, kann per VAR gelten')
+    for id, text, stufe, de, tab, kopf, en, abschn in [
+        ('wm2026-spanien', 'Nenn einen Spieler aus dem spanischen Weltmeister-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/Spanien', 3, 'Spieler', '2026 FIFA World Cup squads', 'Spain'),
+        ('wm2026-deutschland', 'Nenn einen Spieler aus dem deutschen WM-Kader 2026', 'stammtisch', 'Fußball-Weltmeisterschaft 2026/Deutschland', 3, 'Name', '2026 FIFA World Cup squads', 'Germany'),
+        ('wm2026-argentinien', 'Nenn einen Spieler aus dem argentinischen WM-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/Argentinien', 3, 'Name', '2026 FIFA World Cup squads', 'Argentina'),
+        ('wm2026-frankreich', 'Nenn einen Spieler aus dem französischen WM-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/Frankreich', 3, 'Name', '2026 FIFA World Cup squads', 'France'),
+        ('wm2026-england', 'Nenn einen Spieler aus dem englischen WM-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/England', 3, 'Spieler', '2026 FIFA World Cup squads', 'England'),
+        ('wm2026-brasilien', 'Nenn einen Spieler aus dem brasilianischen WM-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/Brasilien', 3, 'Name', '2026 FIFA World Cup squads', 'Brazil'),
+        ('wm2026-portugal', 'Nenn einen Spieler aus dem portugiesischen WM-Kader 2026', 'kenner', 'Fußball-Weltmeisterschaft 2026/Portugal', 3, 'Name', '2026 FIFA World Cup squads', 'Portugal'),
+        ('em2012-spanien', 'Nenn einen Spieler aus dem spanischen Europameister-Kader 2012', 'nerd', 'Fußball-Europameisterschaft 2012/Spanien', 2, 'Name', 'UEFA Euro 2012 squads', 'Spain'),
+        ('em2024-spanien', 'Nenn einen Spieler aus dem spanischen Europameister-Kader 2024', 'kenner', 'Fußball-Europameisterschaft 2024/Spanien', 2, 'Name', 'UEFA Euro 2024 squads', 'Spain'),
+    ]:
+        a, b = kader(de, tab, kopf, en, abschn, False)
+        frage(id, text, stufe, 'person', a, b)

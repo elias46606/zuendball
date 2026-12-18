@@ -2849,5 +2849,299 @@
   ],
   "quelle_b": "Liste der Torschützenkönige der Ligue 1",
   "nur_b": []
+ },
+ {
+  "frage": "wm2026-teilnehmer",
+  "quelle_a": "2026 FIFA World Cup",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-stadien",
+  "quelle_a": "2026 FIFA World Cup",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026",
+  "nur_b": []
+ },
+ {
+  "frage": "em2024-teilnehmer",
+  "quelle_a": "UEFA Euro 2024",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024",
+  "nur_b": []
+ },
+ {
+  "frage": "bl-2627-vereine",
+  "quelle_a": "2026–27 Bundesliga",
+  "nur_a": [],
+  "quelle_b": "Fußball-Bundesliga 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "zweite-liga-2627-vereine",
+  "quelle_a": "2026–27 2. Bundesliga",
+  "nur_a": [],
+  "quelle_b": "2. Fußball-Bundesliga 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "dritte-liga-2627-vereine",
+  "quelle_a": "2026–27 3. Liga",
+  "nur_a": [
+   "TSG 1899 Hoffenheim II",
+   "VfB Stuttgart II"
+  ],
+  "quelle_b": "3. Fußball-Liga 2026/27",
+  "nur_b": [
+   "TSG 1899 Hoffenheim",
+   "VfB Stuttgart"
+  ]
+ },
+ {
+  "frage": "pl-2627-vereine",
+  "quelle_a": "2026–27 Premier League",
+  "nur_a": [],
+  "quelle_b": "Premier League 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "laliga-2627-vereine",
+  "quelle_a": "2026–27 La Liga",
+  "nur_a": [],
+  "quelle_b": "Primera División 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "seriea-2627-vereine",
+  "quelle_a": "2026–27 Serie A",
+  "nur_a": [],
+  "quelle_b": "Serie A 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "ligue1-2627-vereine",
+  "quelle_a": "2026–27 Ligue 1",
+  "nur_a": [],
+  "quelle_b": "Ligue 1 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "cl-2627-ligaphase",
+  "quelle_a": "2026–27 UEFA Champions League league phase",
+  "nur_a": [
+   "AEK Athens F.C."
+  ],
+  "quelle_b": "UEFA Champions League 2026/27",
+  "nur_b": [
+   "AEK Athen"
+  ]
+ },
+ {
+  "frage": "wm-finalisten",
+  "quelle_a": "List of FIFA World Cup finals",
+  "nur_a": [],
+  "quelle_b": "Liste der FIFA-Weltmeisterschafts-Endspiele der Männer",
+  "nur_b": []
+ },
+ {
+  "frage": "wm-finalstadien",
+  "quelle_a": "List of FIFA World Cup finals",
+  "nur_a": [],
+  "quelle_b": "Liste der FIFA-Weltmeisterschafts-Endspiele der Männer",
+  "nur_b": []
+ },
+ {
+  "frage": "supercup-sieger",
+  "quelle_a": "DFL-Supercup",
+  "nur_a": [],
+  "quelle_b": "Franz-Beckenbauer-Supercup",
+  "nur_b": []
+ },
+ {
+  "frage": "league-cup-sieger",
+  "quelle_a": "List of EFL Cup finals",
+  "nur_a": [],
+  "quelle_b": "EFL Cup",
+  "nur_b": []
+ },
+ {
+  "frage": "taca-sieger",
+  "quelle_a": "Taça de Portugal",
+  "nur_a": [],
+  "quelle_b": "Taça de Portugal",
+  "nur_b": [
+   "Atlético CP",
+   "CD Tondela",
+   "FC Paços de Ferreira",
+   "GD Chaves",
+   "GD Estoril Praia",
+   "Marítimo Funchal",
+   "Rio Ave FC",
+   "SC Campomaiorense",
+   "SC Covilhã",
+   "SC Farense",
+   "SC Olhanense",
+   "União Leiria"
+  ]
+ },
+ {
+  "frage": "nati-kroatien",
+  "quelle_a": "List of Croatia international footballers",
+  "nur_a": [
+   "Joško Gvardiol"
+  ],
+  "quelle_b": "Liste der kroatischen Fußballnationalspieler",
+  "nur_b": []
+ },
+ {
+  "frage": "spieler-fcn",
+  "quelle_a": "List of 1. FC Nürnberg players",
+  "nur_a": [
+   "Peter Stocker",
+   "Tommy Svindal Larsen"
+  ],
+  "quelle_b": "Liste der Spieler des 1. FC Nürnberg",
+  "nur_b": [
+   "Adolf Kallenborn",
+   "Adolf Knoll (Fußballspieler, 1924)",
+   "Albert Bittlmayer",
+   "Alfred Mirsberger",
+   "Alfred Pfänder",
+   "Andreas Munkert",
+   "Anton Kugler",
+   "Armin Störzenhofecker",
+   "Baptist Reinmann",
+   "Carl Riegel",
+   "Dietmar Schabacker",
+   "Eduard Schaffer",
+   "Emil Köpplinger",
+   "Fritz Kreißel",
+   "Georg Friedel (Fußballspieler)",
+   "Georg Hochgesang",
+   "Georg Kennemann",
+   "Georg Köhl (Fußballspieler)",
+   "Georg Luber (Fußballspieler)",
+   "Georg Winter (Fußballspieler)",
+   "Gerhard Bergner",
+   "Gustav Bark",
+   "Gustav Flachenecker",
+   "Günther Glomb",
+   "Günther Michl",
+   "Hans Kalb",
+   "Hans Pöschl",
+   "Hans Schmidt (Fußballspieler, 1893)",
+   "Hans Sutor",
+   "Hans Uebelein",
+   "Hans-Jürgen Brunner",
+   "Heinrich Stuhlfauth",
+   "Heinrich Träg",
+   "Heinz Carolin",
+   "Heinz Kreißel",
+   "Helmut Herbolsheimer",
+   "Horst Schade",
+   "Horst Weyerich",
+   "Jan Majkowski",
+   "Josef Hornauer",
+   "Josef Schmitt (Fußballspieler)",
+   "Josef Zenger",
+   "Julius Uebelein",
+   "Jürgen Täuber",
+   "Karl Aldebert",
+   "Karl Gußner",
+   "Konrad Winterstein",
+   "Kurt Ucko",
+   "Leonhard Weiß",
+   "Ludwig Philipp (Fußballspieler)",
+   "Ludwig Wieder",
+   "Luitpold Popp",
+   "Manfred Greif",
+   "Max Eiberger",
+   "Max Schmid (Fußballspieler)",
+   "Michael Grünerwald",
+   "Paul Derbfuß",
+   "Peter Stocker",
+   "Reinhold Schöll",
+   "Richard Albrecht (Fußballspieler)",
+   "Richard Oehm",
+   "Rudi Sturz",
+   "Rudolf Hannakampf",
+   "Rudolf Kröner",
+   "Ulrich Pechtold",
+   "Walter Zeitler",
+   "Werner Heck",
+   "Willi Billmann",
+   "Willi Kund",
+   "Willi Spieß (Fußballspieler)",
+   "Willy Böß",
+   "Wolfgang Strobel (Fußballspieler)"
+  ]
+ },
+ {
+  "frage": "wm2026-spanien",
+  "quelle_a": "2026 FIFA World Cup squads#Spain",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Spanien",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-deutschland",
+  "quelle_a": "2026 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Deutschland",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-argentinien",
+  "quelle_a": "2026 FIFA World Cup squads#Argentina",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Argentinien",
+  "nur_b": [
+   "Lionel Scaloni"
+  ]
+ },
+ {
+  "frage": "wm2026-frankreich",
+  "quelle_a": "2026 FIFA World Cup squads#France",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Frankreich",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-england",
+  "quelle_a": "2026 FIFA World Cup squads#England",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/England",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-brasilien",
+  "quelle_a": "2026 FIFA World Cup squads#Brazil",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Brasilien",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-portugal",
+  "quelle_a": "2026 FIFA World Cup squads#Portugal",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Portugal",
+  "nur_b": []
+ },
+ {
+  "frage": "em2012-spanien",
+  "quelle_a": "UEFA Euro 2012 squads#Spain",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2012/Spanien",
+  "nur_b": [
+   "Vicente del Bosque"
+  ]
+ },
+ {
+  "frage": "em2024-spanien",
+  "quelle_a": "UEFA Euro 2024 squads#Spain",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024/Spanien",
+  "nur_b": []
  }
 ]
