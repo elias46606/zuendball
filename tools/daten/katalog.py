@@ -49,6 +49,28 @@ def anz(r, kopf):
     z = [int(x) for x in re.findall(r'\d+', re.sub(r'\[[^\]]*\]', '', r[k][0])) if int(x) <= 3000]
     return max(z) if z else 0
 
+def A(site, seite, tabs, stopp=('Manager:', 'Head coach:', 'Coach:')):
+    """Quelle für Aufstellungen: alle Links in den Tabellen tabs (auch ohne wikitable-Klasse) in Lesereihenfolge.
+    Je Tabelle wird beim ersten Text aus stopp aufgehört (en-Aufstellungen: danach kommt der Trainer).
+    Schiedsrichter, Trainer und Orte fallen durch den Abgleich mit der zweiten Quelle bzw. die Typprüfung (nur Menschen) heraus."""
+    from bs4 import NavigableString
+    tabs = tabs if isinstance(tabs, (list, tuple, range)) else [tabs]
+    def f():
+        s, rev = abschnitt_html(site, seite)
+        T = tabellen(s, True)
+        out = []
+        for i in tabs:
+            for x in T[i].descendants:
+                if isinstance(x, NavigableString):
+                    if stopp and any(w in x for w in stopp): break
+                    continue
+                if x.name != 'a' or not x.get('href', '').startswith('/wiki/'): continue
+                h = x['href'][6:]
+                if ':' in h or x.find_parent('sup') or not x.get_text(strip=True): continue
+                out.append(x.get('title') or h)
+        return site, seite, rev, out
+    return f
+
 def katalog(frage):
     # ---------------- Deutschland: Vereine und Wettbewerbe ----------------
     frage('dfb-pokal-sieger', 'Nenn einen Verein, der den DFB-Pokal gewonnen hat', 'kenner', 'verein',
@@ -346,3 +368,42 @@ def katalog(frage):
     ]:
         a, b = kader(de, tab, kopf, en, abschn, False)
         frage(id, text, stufe, 'person', a, b)
+
+    # ---------------- Besondere Spiele (2026-12-18: „Fragen zu bestimmten besonderen Spielen“) ----------------
+    # Antwort = eingesetzte Spieler (Startelf und Einwechslungen). de-Spielberichte nennen nur Eingesetzte, en auch die Ersatzbank:
+    # der Abgleich lässt nur Eingesetzte übrig; Trainer stehen in en hinter „Manager:“ und fallen so heraus.
+    for id, text, stufe, de, dt, en, et in [
+        ('spiel-7-1', 'Nenn einen Spieler, der beim 7:1 Brasilien – Deutschland (WM 2014) spielte', 'kenner',
+         'Fußball-WM-Halbfinale Brasilien – Deutschland 2014', 0, 'Brazil v Germany (2014 FIFA World Cup)', [5, 6]),
+        ('spiel-wm-finale-2014', 'Nenn einen Spieler, der im WM-Finale 2014 (Deutschland – Argentinien) spielte', 'kenner',
+         'Finale der Fußball-Weltmeisterschaft 2014', 0, '2014 FIFA World Cup final', [7, 8]),
+        ('spiel-bern-1954', 'Nenn einen Spieler, der beim „Wunder von Bern“ 1954 spielte', 'nerd',
+         'Wunder von Bern', 0, '1954 FIFA World Cup final', [8, 9]),
+        ('spiel-jahrhundertspiel', 'Nenn einen Spieler, der im „Jahrhundertspiel“ Italien – Deutschland 1970 spielte', 'nerd',
+         'Jahrhundertspiel', 0, 'Italy v West Germany (1970 FIFA World Cup)', [5, 6]),
+        ('spiel-sevilla-1982', 'Nenn einen Spieler, der in der „Nacht von Sevilla“ 1982 spielte', 'nerd',
+         'Nacht von Sevilla', 0, 'West Germany v France (1982 FIFA World Cup)', [6, 7]),
+        ('spiel-wembley-1966', 'Nenn einen Spieler, der im WM-Finale 1966 (England – Deutschland) spielte', 'nerd',
+         'Fußball-Weltmeisterschaft 1966/Finalrunde', 16, '1966 FIFA World Cup final', [7, 8]),
+        ('spiel-wm-finale-1990', 'Nenn einen Spieler, der im WM-Finale 1990 (Deutschland – Argentinien) spielte', 'nerd',
+         'Fußball-Weltmeisterschaft 1990/Finalrunde', 33, '1990 FIFA World Cup final', [8, 9]),
+        ('spiel-wm-finale-2022', 'Nenn einen Spieler, der im WM-Finale 2022 (Argentinien – Frankreich) spielte', 'kenner',
+         'Fußball-Weltmeisterschaft 2022/Finalrunde', 33, '2022 FIFA World Cup final', [7, 8]),
+        ('spiel-wm-finale-2026', 'Nenn einen Spieler, der im WM-Finale 2026 (Spanien – Argentinien) spielte', 'kenner',
+         'Fußball-Weltmeisterschaft 2026/Finalrunde', 67, '2026 FIFA World Cup final', [7, 8]),
+        ('spiel-cl-finale-1997', 'Nenn einen Spieler, der im CL-Finale 1997 (Dortmund – Juventus) spielte', 'nerd',
+         'UEFA-Champions-League-Finale 1997', 12, '1997 UEFA Champions League final', [8, 9]),
+        ('spiel-cl-finale-1999', 'Nenn einen Spieler, der im CL-Finale 1999 (Man United – Bayern) spielte', 'nerd',
+         'UEFA Champions League 1998/99', 17, '1999 UEFA Champions League final', [8, 9]),
+        ('spiel-cl-finale-2005', 'Nenn einen Spieler, der im CL-Finale 2005 (Milan – Liverpool) spielte', 'nerd',
+         'UEFA Champions League 2004/05', 23, '2005 UEFA Champions League final', [8, 9]),
+        ('spiel-cl-finale-2012', 'Nenn einen Spieler, der im „Finale dahoam“ 2012 (Bayern – Chelsea) spielte', 'kenner',
+         'UEFA-Champions-League-Finale 2012', 2, '2012 UEFA Champions League final', [8, 9]),
+        ('spiel-cl-finale-2013', 'Nenn einen Spieler, der im CL-Finale 2013 (Dortmund – Bayern) spielte', 'kenner',
+         'UEFA-Champions-League-Finale 2013', 1, '2013 UEFA Champions League final', [8, 9]),
+        ('spiel-cl-finale-2020', 'Nenn einen Spieler, der im CL-Finale 2020 (PSG – Bayern) spielte', 'kenner',
+         'UEFA-Champions-League-Finale 2020', 4, '2020 UEFA Champions League final', [9, 10]),
+        ('spiel-cl-finale-2024', 'Nenn einen Spieler, der im CL-Finale 2024 (Dortmund – Real Madrid) spielte', 'kenner',
+         'UEFA-Champions-League-Finale 2024', 4, '2024 UEFA Champions League final', [9, 10]),
+    ]:
+        frage(id, text, stufe, 'person', A(EN, en, et), A(DE, de, dt, stopp=()), hinweis='nur wer auf dem Platz stand: Startelf und Eingewechselte')

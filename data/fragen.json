@@ -70122,5 +70122,5115 @@
     "etwa_1_von": 8
    }
   ]
+ },
+ {
+  "id": "spiel-7-1",
+  "text": "Nenn einen Spieler, der beim 7:1 Brasilien – Deutschland (WM 2014) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "Brazil v Germany (2014 FIFA World Cup)",
+    "revision": 1391290555
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-WM-Halbfinale Brasilien – Deutschland 2014",
+    "revision": 272676867
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q110053",
+    "name": "Mats Hummels",
+    "varianten": [
+     "Mats Julian Hummels"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.74,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q131234",
+    "name": "Toni Kroos",
+    "varianten": [],
+    "sprachversionen": 81,
+    "bekanntheit": 0.844,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q38136",
+    "name": "Marcelo da Silva Júnior",
+    "varianten": [
+     "Marcelo Vieira",
+     "Marcelo Vieira da Silva Júnior",
+     "Marcelo"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.792,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.958,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43682",
+    "name": "Philipp Lahm",
+    "varianten": [],
+    "sprachversionen": 80,
+    "bekanntheit": 0.833,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q44298",
+    "name": "Bastian Schweinsteiger",
+    "varianten": [
+     "Schweini"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q54094",
+    "name": "Sami Khedira",
+    "varianten": [],
+    "sprachversionen": 73,
+    "bekanntheit": 0.76,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q80471",
+    "name": "Miroslav Klose",
+    "varianten": [
+     "Mirosław Klose",
+     "Mirosław Marian Klose",
+     "Miroslav Josef Klose",
+     "Miro Klose",
+     "Klose"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q83488",
+    "name": "Mesut Özil",
+    "varianten": [
+     "Mezut Özil",
+     "Özil"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q152897",
+    "name": "Benedikt Höwedes",
+    "varianten": [
+     "Höwedes"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.604,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q177686",
+    "name": "Maicon",
+    "varianten": [
+     "Maicon Douglas Sisenando"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.594,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q182459",
+    "name": "Julio Cesar Soares Espíndola",
+    "varianten": [
+     "Júlio César",
+     "Soares de Espinola Julio Cesar",
+     "Julio Cesar Soares de Espindola",
+     "Julio Cesar",
+     "Júlio César Soares Espíndola"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.646,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q193706",
+    "name": "David Luiz",
+    "varianten": [
+     "David Luiz Moreira Marinho"
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.719,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19497",
+    "name": "Oscar",
+    "varianten": [
+     "Oscar dos Santos Emboaba Júnior",
+     "Oscar dos Santos Emboaba Junior"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.625,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q312772",
+    "name": "Fred (Fußballspieler, 1983)",
+    "varianten": [
+     "Fred",
+     "Chaves Guedes",
+     "Frederico Chaves Guedes"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.625,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q315697",
+    "name": "Julian Draxler",
+    "varianten": [
+     "Draxler"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.677,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q459356",
+    "name": "Fernandinho",
+    "varianten": [
+     "Fernando Luis Roza",
+     "Fernando Luiz Roza"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.615,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q58377",
+    "name": "André Schürrle",
+    "varianten": [
+     "André Horst Schürrle",
+     "Schürrle, André",
+     "Andre Horst Schurrle",
+     "Andre Horst Schuerrle",
+     "Andre Schurrle",
+     "Andre Schuerrle",
+     "Schurrle, Andre",
+     "Schuerrle, Andre"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.708,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q62786",
+    "name": "Hulk",
+    "varianten": [
+     "Givanildo Vieira de Souza",
+     "Givanildo Vieira de Sousa"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.667,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q70550",
+    "name": "Per Mertesacker",
+    "varianten": [
+     "Big Fucking German",
+     "Big German",
+     "BFG"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.688,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q73480",
+    "name": "Willian",
+    "varianten": [
+     "Willian Borges da Silva"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.615,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q204407",
+    "name": "Ramires",
+    "varianten": [
+     "Ramires Santos do Nascimento"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q329451",
+    "name": "Luiz Gustavo",
+    "varianten": [
+     "Luiz Gustavo Dias"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.521,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q73082",
+    "name": "Paulinho",
+    "varianten": [
+     "José Paulo Bezerra Maciel Júnior",
+     "José Paulo Bezerra Maciel Junior"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.583,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q80761",
+    "name": "Dante",
+    "varianten": [
+     "Dante Bonfim Costa Santos"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.521,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q137242",
+    "name": "Bernard Anício Caldeira Duarte",
+    "varianten": [
+     "Bernard"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.438,
+    "etwa_1_von": 6
+   }
+  ]
+ },
+ {
+  "id": "spiel-wm-finale-2014",
+  "text": "Nenn einen Spieler, der im WM-Finale 2014 (Deutschland – Argentinien) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2014 FIFA World Cup final",
+    "revision": 1392058348
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Finale der Fußball-Weltmeisterschaft 2014",
+    "revision": 263780250
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.485,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.465,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q80471",
+    "name": "Miroslav Klose",
+    "varianten": [
+     "Mirosław Klose",
+     "Mirosław Marian Klose",
+     "Miroslav Josef Klose",
+     "Miro Klose",
+     "Klose"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.485,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q83488",
+    "name": "Mesut Özil",
+    "varianten": [
+     "Mezut Özil",
+     "Özil"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.485,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q119562",
+    "name": "Sergio Agüero",
+    "varianten": [
+     "Kun Agüero",
+     "Sergio Leonel Agüero del Castillo"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q131234",
+    "name": "Toni Kroos",
+    "varianten": [],
+    "sprachversionen": 81,
+    "bekanntheit": 0.409,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q43682",
+    "name": "Philipp Lahm",
+    "varianten": [],
+    "sprachversionen": 80,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q104454",
+    "name": "Mario Götze",
+    "varianten": [
+     "Mario Gotze",
+     "Mario Goetze"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q44298",
+    "name": "Bastian Schweinsteiger",
+    "varianten": [
+     "Schweini"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q110053",
+    "name": "Mats Hummels",
+    "varianten": [
+     "Mats Julian Hummels"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.359,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q161571",
+    "name": "Javier Mascherano",
+    "varianten": [
+     "Javier Alejandro Mascherano"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.359,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q483846",
+    "name": "Gonzalo Higuaín",
+    "varianten": [
+     "Gonzalo Gerardo Higuaín"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.359,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q58377",
+    "name": "André Schürrle",
+    "varianten": [
+     "André Horst Schürrle",
+     "Schürrle, André",
+     "Andre Horst Schurrle",
+     "Andre Horst Schuerrle",
+     "Andre Schurrle",
+     "Andre Schuerrle",
+     "Schurrle, Andre",
+     "Schuerrle, Andre"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.343,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q215463",
+    "name": "Sergio Romero",
+    "varianten": [
+     "Sergio Germán Romero"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q70550",
+    "name": "Per Mertesacker",
+    "varianten": [
+     "Big Fucking German",
+     "Big German",
+     "BFG"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q150947",
+    "name": "Martín Demichelis",
+    "varianten": [
+     "Martin Demichelis",
+     "Martín Gastón Demichelis"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q152897",
+    "name": "Benedikt Höwedes",
+    "varianten": [
+     "Höwedes"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q187426",
+    "name": "Fernando Gago",
+    "varianten": [
+     "Fernando Rubén Gago"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q507890",
+    "name": "Marcos Rojo",
+    "varianten": [
+     "Faustino Marcos Alberto Rojo",
+     "Marquitos Rojo",
+     "Marquitos",
+     "marquiñoooo"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q244790",
+    "name": "Pablo Zabaleta",
+    "varianten": [
+     "Pablo Javier Zabaleta",
+     "Pablo Javier Zabaleta Girod",
+     "Pablo Javier Zabaleta junior"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q296684",
+    "name": "Ezequiel Garay",
+    "varianten": [
+     "Ezequiel Marcelo Garay González"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q275415",
+    "name": "Ezequiel Lavezzi",
+    "varianten": [
+     "Ezequiel Iván Lavezzi",
+     "El Pocho"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q310635",
+    "name": "Rodrigo Palacio",
+    "varianten": [
+     "Rodrigo Sebastián Palacio",
+     "Rodrigo Sebastián Palacio Alcalde"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q436230",
+    "name": "Lucas Biglia",
+    "varianten": [
+     "Lucas Rodrigo Biglia"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q1085348",
+    "name": "Christoph Kramer",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q926353",
+    "name": "Enzo Pérez",
+    "varianten": [
+     "Enzo Nicolás Pérez",
+     "(Enzo Pérez)"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.227,
+    "etwa_1_von": 16
+   }
+  ]
+ },
+ {
+  "id": "spiel-bern-1954",
+  "text": "Nenn einen Spieler, der beim „Wunder von Bern“ 1954 spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "1954 FIFA World Cup final",
+    "revision": 1389073607
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Wunder von Bern",
+    "revision": 272517203
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q482931",
+    "name": "Ferenc Puskás",
+    "varianten": [
+     "Puskas Ferenc",
+     "Ferenc Puskas",
+     "Puskás Ferenc",
+     "Puskás Öcsi",
+     "Ferenc Purczeld",
+     "Franz Purzeld",
+     "Ferenc Purczeld Bíró",
+     "Ferenc Purczeld Biró",
+     "Ferenc Purczeld Biro",
+     "Puskas"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q22717",
+    "name": "Fritz Walter",
+    "varianten": [
+     "Friedrich Walter"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.644,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q295265",
+    "name": "Sándor Kocsis",
+    "varianten": [
+     "Sandor Kocsis"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.598,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q60691",
+    "name": "Helmut Rahn",
+    "varianten": [
+     "H. Rahn",
+     "Rahn",
+     "Rahn, Helmut"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.529,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q166035",
+    "name": "Nándor Hidegkuti",
+    "varianten": [
+     "Hidegkuti",
+     "Nandor Hidegkuti"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.46,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q318752",
+    "name": "József Bozsik",
+    "varianten": [
+     "Jozsef Bozsik",
+     "Jòzsef Bozsik"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.471,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q366361",
+    "name": "Max Morlock",
+    "varianten": [
+     "Maxl Morlock",
+     "Maximilian Morlock",
+     "Maximilian Wilhelm Morlock"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.46,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q218915",
+    "name": "Zoltán Czibor",
+    "varianten": [
+     "Zoltan Czibor"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.437,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q315704",
+    "name": "Ottmar Walter",
+    "varianten": [
+     "Ottmar Kurt Herrmann Walter",
+     "Ottes"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.437,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q371557",
+    "name": "Gyula Grosics",
+    "varianten": [],
+    "sprachversionen": 37,
+    "bekanntheit": 0.425,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q455823",
+    "name": "Hans Schäfer",
+    "varianten": [],
+    "sprachversionen": 38,
+    "bekanntheit": 0.437,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q516790",
+    "name": "Horst Eckel",
+    "varianten": [],
+    "sprachversionen": 36,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q376015",
+    "name": "Toni Turek",
+    "varianten": [
+     "Anton Turek"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q551314",
+    "name": "Gyula Lóránt",
+    "varianten": [
+     "Gyula Lorant",
+     "Lóránt",
+     "Lorant Gyula",
+     "Lóránt Gyula",
+     "Gyula Lipovics"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.345,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q551474",
+    "name": "Werner Liebrich",
+    "varianten": [],
+    "sprachversionen": 31,
+    "bekanntheit": 0.356,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q60947",
+    "name": "Werner Kohlmeyer",
+    "varianten": [],
+    "sprachversionen": 31,
+    "bekanntheit": 0.356,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q643287",
+    "name": "Mihály Lantos",
+    "varianten": [
+     "Mihaly Lantos"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q691209",
+    "name": "Jenő Buzánszky",
+    "varianten": [],
+    "sprachversionen": 29,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q252788",
+    "name": "Karl Mai",
+    "varianten": [
+     "Charly Mai"
+    ],
+    "sprachversionen": 27,
+    "bekanntheit": 0.31,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q706786",
+    "name": "Josef Posipal",
+    "varianten": [
+     "Jupp Posipal"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.299,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q776629",
+    "name": "József Zakariás",
+    "varianten": [
+     "Jozsef Zakarias"
+    ],
+    "sprachversionen": 25,
+    "bekanntheit": 0.287,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q929087",
+    "name": "Mihály Tóth",
+    "varianten": [
+     "Mihaly Toth"
+    ],
+    "sprachversionen": 17,
+    "bekanntheit": 0.195,
+    "etwa_1_von": 20
+   }
+  ]
+ },
+ {
+  "id": "spiel-jahrhundertspiel",
+  "text": "Nenn einen Spieler, der im „Jahrhundertspiel“ Italien – Deutschland 1970 spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "Italy v West Germany (1970 FIFA World Cup)",
+    "revision": 1370476981
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Jahrhundertspiel",
+    "revision": 272668466
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q43744",
+    "name": "Gerd Müller",
+    "varianten": [
+     "Bomber der Nation",
+     "Kleines dickes Müller",
+     "Gerd Muller",
+     "Gerd Mueller",
+     "Gerhard Müller",
+     "Gerhard Muller",
+     "Gerhard Mueller"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.879,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q4457",
+    "name": "Franz Beckenbauer",
+    "varianten": [
+     "Kaiser Franz",
+     "der Kaiser",
+     "Fußballkaiser",
+     "Franz Anton Beckenbauer",
+     "Franz A. Beckenbauer",
+     "F. A. Beckenbauer",
+     "F. Beckenbauer",
+     "Franz Anton Albert Beckenbauer",
+     "Beckenbauer, Franz Anton Albert",
+     "Der Kaiser"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q219390",
+    "name": "Giacinto Facchetti",
+    "varianten": [],
+    "sprachversionen": 51,
+    "bekanntheit": 0.515,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q230046",
+    "name": "Gianni Rivera",
+    "varianten": [
+     "Giovanni Rivera"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.525,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q276026",
+    "name": "Luigi Riva",
+    "varianten": [
+     "Gigi Riva"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.566,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44194",
+    "name": "Sepp Maier",
+    "varianten": [
+     "Josef Dieter Maier",
+     "Joseph Dieter Maier",
+     "Sepp Mayer",
+     "Josef D. Maier",
+     "Joseph D. Meier",
+     "Josef Maier",
+     "Joseph Maier",
+     "J. D. Maier",
+     "J. Maier",
+     "S. Maier",
+     "Maier",
+     "Maier, Sep",
+     "Maier, Josef Dieter",
+     "Maier, Joseph Dieter"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.515,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44470",
+    "name": "Uwe Seeler",
+    "varianten": [
+     "Uns' Uwe",
+     "Uns Uwe",
+     "Uwe Erwin Seeler",
+     "Uwe E. Seeler",
+     "U. E. Seeler",
+     "U. Seeler",
+     "Seeler",
+     "Seeler, Uwe Erwin"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.525,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q828203",
+    "name": "Berti Vogts",
+    "varianten": [
+     "Hans-Hubert Vogts",
+     "Hans Hubert Vogts",
+     "Vogts, Hans-Hubert",
+     "Terrier",
+     "Böörti"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.505,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q314856",
+    "name": "Sandro Mazzola",
+    "varianten": [
+     "Alessandro Mazzola"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q44688",
+    "name": "Wolfgang Overath",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q509178",
+    "name": "Sigfried Held",
+    "varianten": [
+     "Siegfried Held",
+     "Sigi Held",
+     "Siggi Held"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.455,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q44917",
+    "name": "Jürgen Grabowski",
+    "varianten": [],
+    "sprachversionen": 43,
+    "bekanntheit": 0.434,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q448752",
+    "name": "Roberto Boninsegna",
+    "varianten": [
+     "Boninsegna"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.354,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q459778",
+    "name": "Enrico Albertosi",
+    "varianten": [
+     "Albertosi",
+     "Ricky Albertosi"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q503297",
+    "name": "Tarcisio Burgnich",
+    "varianten": [
+     "Burgnich"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q60435",
+    "name": "Karl-Heinz Schnellinger",
+    "varianten": [
+     "Schnellinger"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q451321",
+    "name": "Roberto Rosato",
+    "varianten": [],
+    "sprachversionen": 32,
+    "bekanntheit": 0.323,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q535905",
+    "name": "Angelo Domenghini",
+    "varianten": [],
+    "sprachversionen": 30,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q143250",
+    "name": "Willi Schulz",
+    "varianten": [
+     "World-Cup-Willi"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q633667",
+    "name": "Giancarlo De Sisti",
+    "varianten": [],
+    "sprachversionen": 28,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q702406",
+    "name": "Hannes Löhr",
+    "varianten": [
+     "Hennes Löhr",
+     "Johannes Löhr"
+    ],
+    "sprachversionen": 28,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q340143",
+    "name": "Reinhard Libuda",
+    "varianten": [
+     "Stan Libuda"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q946948",
+    "name": "Mario Bertini",
+    "varianten": [],
+    "sprachversionen": 26,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q658070",
+    "name": "Bernd Patzke",
+    "varianten": [],
+    "sprachversionen": 20,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q1612730",
+    "name": "Pierluigi Cera",
+    "varianten": [
+     "Pier Luigi Cera"
+    ],
+    "sprachversionen": 19,
+    "bekanntheit": 0.192,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q1378264",
+    "name": "Fabrizio Poletti",
+    "varianten": [],
+    "sprachversionen": 18,
+    "bekanntheit": 0.182,
+    "etwa_1_von": 23
+   }
+  ]
+ },
+ {
+  "id": "spiel-sevilla-1982",
+  "text": "Nenn einen Spieler, der in der „Nacht von Sevilla“ 1982 spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "West Germany v France (1982 FIFA World Cup)",
+    "revision": 1384947595
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Nacht von Sevilla",
+    "revision": 271454348
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q4261",
+    "name": "Michel Platini",
+    "varianten": [
+     "Michel François Platini",
+     "Michel Francois Platini"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q152871",
+    "name": "Karl-Heinz Rummenigge",
+    "varianten": [
+     "Kalle Rummenigge"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.641,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q44458",
+    "name": "Paul Breitner",
+    "varianten": [
+     "P. Breitner",
+     "Breitner",
+     "Breitner, Paul"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.652,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q47516",
+    "name": "Pierre Littbarski",
+    "varianten": [
+     "Litti",
+     "Litti Littbarski"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.598,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q153293",
+    "name": "Felix Magath",
+    "varianten": [
+     "Wolfgang Magath",
+     "Wolfgang Felix Magath"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.489,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q157847",
+    "name": "Toni Schumacher",
+    "varianten": [
+     "Harald Schumacher",
+     "Toni Schuhmacher",
+     "Harald Anton Schumacher"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.467,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q295559",
+    "name": "Jean Tigana",
+    "varianten": [
+     "Tigana",
+     "Amadou Jean Tigana",
+     "Jean Amadou Tigana"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.467,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q312170",
+    "name": "Alain Giresse",
+    "varianten": [
+     "Giresse",
+     "Alain Jean Giresse"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.457,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q361953",
+    "name": "Manuel Amoros",
+    "varianten": [],
+    "sprachversionen": 37,
+    "bekanntheit": 0.402,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q366559",
+    "name": "Horst Hrubesch",
+    "varianten": [
+     "Kopfballungeheuer",
+     "Hotte Hrubesch"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.424,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q366577",
+    "name": "Manfred Kaltz",
+    "varianten": [
+     "Kaltz",
+     "Manny Kaltz",
+     "Manni Kalz"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.413,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q437341",
+    "name": "Hans-Peter Briegel",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.424,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q169999",
+    "name": "Klaus Fischer",
+    "varianten": [],
+    "sprachversionen": 34,
+    "bekanntheit": 0.37,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q312580",
+    "name": "Uli Stielike",
+    "varianten": [
+     "Ulrich Stielike"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.391,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q313405",
+    "name": "Marius Trésor",
+    "varianten": [
+     "Marius Tresor",
+     "Marius Paul Trésor",
+     "Marius Paul Tresor"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.391,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q62091",
+    "name": "Karlheinz Förster",
+    "varianten": [
+     "Karlheinz Helmut Förster",
+     "Karl-Heinz Förster"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.38,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q433193",
+    "name": "Dominique Rocheteau",
+    "varianten": [
+     "Rocheteau",
+     "Dominique Claude Rocheteau"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.348,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q435808",
+    "name": "Patrick Battiston",
+    "varianten": [
+     "Patrick Raymond Jean Battiston"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.348,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q62076",
+    "name": "Bernd Förster",
+    "varianten": [],
+    "sprachversionen": 32,
+    "bekanntheit": 0.348,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q706782",
+    "name": "Wolfgang Dremmler",
+    "varianten": [
+     "Dremmler"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.359,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q431255",
+    "name": "Bernard Genghini",
+    "varianten": [
+     "Bernard Francis Genghini"
+    ],
+    "sprachversionen": 31,
+    "bekanntheit": 0.337,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q444341",
+    "name": "Didier Six",
+    "varianten": [],
+    "sprachversionen": 30,
+    "bekanntheit": 0.326,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q472740",
+    "name": "Maxime Bossis",
+    "varianten": [
+     "Bossis",
+     "Maxime Jean Marcel Bossis"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.326,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q559326",
+    "name": "Jean-Luc Ettori",
+    "varianten": [
+     "Ettori"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q687895",
+    "name": "Gérard Janvion",
+    "varianten": [
+     "Gerard Janvion"
+    ],
+    "sprachversionen": 24,
+    "bekanntheit": 0.261,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q953285",
+    "name": "Christian Lopez",
+    "varianten": [],
+    "sprachversionen": 23,
+    "bekanntheit": 0.25,
+    "etwa_1_von": 14
+   }
+  ]
+ },
+ {
+  "id": "spiel-wembley-1966",
+  "text": "Nenn einen Spieler, der im WM-Finale 1966 (England – Deutschland) spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "1966 FIFA World Cup final",
+    "revision": 1392186128
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 1966/Finalrunde",
+    "revision": 270793831
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q171583",
+    "name": "Bobby Charlton",
+    "varianten": [
+     "Robert Charlton",
+     "Sir Robert Charlton",
+     "Sir Bobby Charlton"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.788,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q4457",
+    "name": "Franz Beckenbauer",
+    "varianten": [
+     "Kaiser Franz",
+     "der Kaiser",
+     "Fußballkaiser",
+     "Franz Anton Beckenbauer",
+     "Franz A. Beckenbauer",
+     "F. A. Beckenbauer",
+     "F. Beckenbauer",
+     "Franz Anton Albert Beckenbauer",
+     "Beckenbauer, Franz Anton Albert",
+     "Der Kaiser"
+    ],
+    "sprachversionen": 99,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q213879",
+    "name": "Gordon Banks",
+    "varianten": [],
+    "sprachversionen": 59,
+    "bekanntheit": 0.596,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q191492",
+    "name": "Bobby Moore",
+    "varianten": [],
+    "sprachversionen": 56,
+    "bekanntheit": 0.566,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44470",
+    "name": "Uwe Seeler",
+    "varianten": [
+     "Uns' Uwe",
+     "Uns Uwe",
+     "Uwe Erwin Seeler",
+     "Uwe E. Seeler",
+     "U. E. Seeler",
+     "U. Seeler",
+     "Seeler",
+     "Seeler, Uwe Erwin"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.525,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q212738",
+    "name": "Geoff Hurst",
+    "varianten": [
+     "Geoffrey Charles Hurst",
+     "Geoffrey Hurst",
+     "Sir Geoff Hurst"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q313674",
+    "name": "Jack Charlton",
+    "varianten": [
+     "Jackie Charlton",
+     "John Charlton"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.444,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q44688",
+    "name": "Wolfgang Overath",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.475,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q509178",
+    "name": "Sigfried Held",
+    "varianten": [
+     "Siegfried Held",
+     "Sigi Held",
+     "Siggi Held"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.455,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q310058",
+    "name": "Alan Ball",
+    "varianten": [
+     "Alan Ball Jr.",
+     "James Alan Ball",
+     "Alan James Ball"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.404,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q366022",
+    "name": "Roger Hunt",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.394,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q446908",
+    "name": "George Cohen",
+    "varianten": [
+     "George Reginald Cohen"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q505028",
+    "name": "Martin Peters",
+    "varianten": [
+     "Martin Stanford Peters"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.384,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q344152",
+    "name": "Nobby Stiles",
+    "varianten": [
+     "Norbert Peter Stiles"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.343,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q57375",
+    "name": "Helmut Haller",
+    "varianten": [],
+    "sprachversionen": 36,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q60435",
+    "name": "Karl-Heinz Schnellinger",
+    "varianten": [
+     "Schnellinger"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.364,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q498268",
+    "name": "Hans Tilkowski",
+    "varianten": [],
+    "sprachversionen": 32,
+    "bekanntheit": 0.323,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q505919",
+    "name": "Horst-Dieter Höttges",
+    "varianten": [
+     "Eisenfuß"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.333,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q249912",
+    "name": "Ray Wilson",
+    "varianten": [
+     "Ramon Wilson"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q509064",
+    "name": "Wolfgang Weber",
+    "varianten": [],
+    "sprachversionen": 30,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q143250",
+    "name": "Willi Schulz",
+    "varianten": [
+     "World-Cup-Willi"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q498257",
+    "name": "Lothar Emmerich",
+    "varianten": [
+     "Emma Emmerich",
+     "Emma"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   }
+  ]
+ },
+ {
+  "id": "spiel-wm-finale-1990",
+  "text": "Nenn einen Spieler, der im WM-Finale 1990 (Deutschland – Argentinien) spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "1990 FIFA World Cup final",
+    "revision": 1380321328
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 1990/Finalrunde",
+    "revision": 269850519
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q17515",
+    "name": "Diego Maradona",
+    "varianten": [
+     "Diego Armando Maradona",
+     "Diego Armando Maradona Franco",
+     "D10S",
+     "Maradona"
+    ],
+    "sprachversionen": 149,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q36386",
+    "name": "Lothar Matthäus",
+    "varianten": [
+     "Lothar Matthaus",
+     "Lothar Matthaeus",
+     "Lothar Herbert Matthäus",
+     "Lothar Herbert Matthaus",
+     "Lothar Herbert Matthaeus",
+     "Lothar H. Matthäus",
+     "Lothar H. Matthaus",
+     "Lothar H. Matthaeus",
+     "L. H. Matthäus",
+     "L. H. Matthaus",
+     "L. H. Matthaeus",
+     "L. Matthäus",
+     "L. Matthaus",
+     "L. Matthaeus",
+     "Matthäus, Lothar Herbert",
+     "Matthaus, Lothar Herbert",
+     "Matthaeus, Lothar Herbert"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.523,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q57079",
+    "name": "Jürgen Klinsmann",
+    "varianten": [
+     "Jay Goeppingen",
+     "Jay Goppingen",
+     "Jay Göppingen",
+     "Jurgen Klinsmann",
+     "Juergen Klinsmann"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.477,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q159045",
+    "name": "Andreas Brehme",
+    "varianten": [
+     "Andi Brehme"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.403,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q44464",
+    "name": "Rudi Völler",
+    "varianten": [
+     "Rudolf Völler",
+     "Tante Käthe",
+     "Rudi Voller",
+     "Rudi Voeller",
+     "Rudolf Voller",
+     "Rudolf Voeller"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.383,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q47516",
+    "name": "Pierre Littbarski",
+    "varianten": [
+     "Litti",
+     "Litti Littbarski"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.369,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q77305",
+    "name": "Guido Buchwald",
+    "varianten": [
+     "Guido Ulrich Buchwald"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.349,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q308925",
+    "name": "Jürgen Kohler",
+    "varianten": [],
+    "sprachversionen": 49,
+    "bekanntheit": 0.329,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q509107",
+    "name": "Pedro Troglio",
+    "varianten": [
+     "Troglio",
+     "Pedro Antonio Troglio"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.329,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q155911",
+    "name": "Thomas Häßler",
+    "varianten": [
+     "Icke Häßler",
+     "Thomas Hässler",
+     "Thomas Jurgen Häßler"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.302,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q313774",
+    "name": "Jorge Burruchaga",
+    "varianten": [
+     "Burruchaga",
+     "Jorge Luis Burruchaga"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.309,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q159948",
+    "name": "Klaus Augenthaler",
+    "varianten": [
+     "Auge"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.289,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q833002",
+    "name": "Bodo Illgner",
+    "varianten": [
+     "Illgner"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.295,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q316205",
+    "name": "Sergio Goycochea",
+    "varianten": [
+     "Goycochea",
+     "Sergio Javier Goycochea",
+     "El rulo"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q346942",
+    "name": "Oscar Ruggeri",
+    "varianten": [
+     "Óscar Ruggeri",
+     "Oscar Alfredo Ruggeri"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.275,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q327285",
+    "name": "Stefan Reuter",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.262,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q57433",
+    "name": "Thomas Berthold",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.262,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q369133",
+    "name": "Roberto Néstor Sensini",
+    "varianten": [
+     "Roberto Sensini",
+     "Roberto Nestor Sensini",
+     "Néstor Sensini",
+     "Nestor Sensini",
+     "Nestor Roberto Sensini"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.235,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q655975",
+    "name": "Néstor Lorenzo",
+    "varianten": [
+     "Nestor Lorenzo"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.195,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q974253",
+    "name": "Gustavo Dezotti",
+    "varianten": [
+     "Dezotti",
+     "Gustavo Abel Dezotti"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.174,
+    "etwa_1_von": 25
+   },
+   {
+    "qid": "Q517906",
+    "name": "Gabriel Calderón",
+    "varianten": [
+     "Gabriel Calderon",
+     "Gabriel Humberto Calderón"
+    ],
+    "sprachversionen": 25,
+    "bekanntheit": 0.168,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q1382164",
+    "name": "José Basualdo",
+    "varianten": [
+     "Jose Basualdo",
+     "Basualdo",
+     "Jose Horacio Basualdo",
+     "José Horacio Basualdo"
+    ],
+    "sprachversionen": 24,
+    "bekanntheit": 0.161,
+    "etwa_1_von": 28
+   },
+   {
+    "qid": "Q973807",
+    "name": "Pedro Monzón",
+    "varianten": [
+     "Pedro Damián Monzón",
+     "Pedro Monzon"
+    ],
+    "sprachversionen": 24,
+    "bekanntheit": 0.161,
+    "etwa_1_von": 28
+   },
+   {
+    "qid": "Q967164",
+    "name": "Juan Simón",
+    "varianten": [
+     "Juan Simon"
+    ],
+    "sprachversionen": 22,
+    "bekanntheit": 0.148,
+    "etwa_1_von": 32
+   },
+   {
+    "qid": "Q2339265",
+    "name": "José Serrizuela",
+    "varianten": [
+     "Jose Serrizuela"
+    ],
+    "sprachversionen": 21,
+    "bekanntheit": 0.141,
+    "etwa_1_von": 34
+   }
+  ]
+ },
+ {
+  "id": "spiel-wm-finale-2022",
+  "text": "Nenn einen Spieler, der im WM-Finale 2022 (Argentinien – Frankreich) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2022 FIFA World Cup final",
+    "revision": 1388111039
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2022/Finalrunde",
+    "revision": 269132984
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé",
+    "varianten": [
+     "Kylian Mbappé Lottin",
+     "Mbappé",
+     "Kylian Mbappe",
+     "Kylian Mbappe Lottin",
+     "Mbappe"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 0.601,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q455462",
+    "name": "Antoine Griezmann",
+    "varianten": [],
+    "sprachversionen": 95,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q1907",
+    "name": "Hugo Lloris",
+    "varianten": [
+     "Hugo Hadrien Dominique Lloris"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.409,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1911",
+    "name": "Olivier Giroud",
+    "varianten": [
+     "Olivier Jonathan Giroud"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q20851003",
+    "name": "Ousmane Dembélé",
+    "varianten": [
+     "Masour Ousmane Dembélé",
+     "Dembélé",
+     "Ousmane Dembele",
+     "Masour Ousmane Dembele"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q251683",
+    "name": "Ángel Di María",
+    "varianten": [
+     "Ángel Fabián Di María Hernández",
+     "Ángel Fabián Di María"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.414,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q166317",
+    "name": "Paulo Dybala",
+    "varianten": [
+     "Paulo Exequiel Dybala"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q489039",
+    "name": "Raphaël Varane",
+    "varianten": [
+     "Raphael Varane",
+     "Varane",
+     "Raphaël Xavier Varane",
+     "Raphael Xavier Varane"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.369,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q3275904",
+    "name": "Emiliano Martínez",
+    "varianten": [
+     "Damián Emiliano Martínez Romero",
+     "Damián Martínez Romero",
+     "Emiliano Martínez Romero",
+     "Damián Emiliano Martínez",
+     "Emiliano Martinez",
+     "Damian Emiliano Martinez",
+     "Emi Martínez",
+     "Emi Martinez",
+     "Dibu"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q59381180",
+    "name": "Julián Álvarez",
+    "varianten": [
+     "Julián Alvarez",
+     "Julian Alvarez"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q182063",
+    "name": "Nicolás Otamendi",
+    "varianten": [
+     "Nicolás Hernán Gonzalo Otamendi"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q21484126",
+    "name": "Lautaro Martínez",
+    "varianten": [
+     "Lautaro Javier Martínez",
+     "Lautaro Martinez",
+     "Lautaro Javier Martinez"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q96105248",
+    "name": "Enzo Fernández",
+    "varianten": [
+     "Enzo Fernandez",
+     "Enzo Jeremías Fernández",
+     "Enzo Jeremias Fernandez"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q18962",
+    "name": "Adrien Rabiot",
+    "varianten": [
+     "Adrien Thibault Marie Rabiot"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q33297140",
+    "name": "Alexis Mac Allister",
+    "varianten": [],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q46951844",
+    "name": "Aurélien Tchouaméni",
+    "varianten": [
+     "Aurélien Djani Tchouaméni",
+     "Aurelien Tchouameni",
+     "Aurelien Djani Tchouameni"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q62960177",
+    "name": "Eduardo Camavinga",
+    "varianten": [
+     "Eduardo Celmi Camavinga"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q6413296",
+    "name": "Kingsley Coman",
+    "varianten": [
+     "Kingsley Junior Coman"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q30301454",
+    "name": "Ibrahima Konaté",
+    "varianten": [
+     "Ibrahima Konate"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q47170176",
+    "name": "Jules Koundé",
+    "varianten": [
+     "Jules Olivier Koundé",
+     "Jules Kounde",
+     "Jules Olivier Kounde"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q23703372",
+    "name": "Theo Hernández",
+    "varianten": [
+     "Théo Hernandez",
+     "Theo",
+     "Theo Hernandez",
+     "Théo Bernard François Hernandez",
+     "Theo Bernard Francois Hernandez"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q6110670",
+    "name": "Rodrigo de Paul",
+    "varianten": [
+     "Rodrigo De Paul",
+     "Rodrigo Javier De Paul"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q630170",
+    "name": "Leandro Paredes",
+    "varianten": [
+     "Leandro Daniel Paredes"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q19903718",
+    "name": "Marcus Thuram",
+    "varianten": [
+     "Marcus Lilian Thuram-Ulien"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.247,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q20723878",
+    "name": "Dayot Upamecano",
+    "varianten": [
+     "Dayotchanculle Oswald Upamecano"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.253,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q22082590",
+    "name": "Nahuel Molina",
+    "varianten": [
+     "Nahuel Molina Lucero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q28058687",
+    "name": "Cristian Romero",
+    "varianten": [
+     "Cristian Gabriel Romero",
+     "Cuti",
+     "Cuti Romero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q3876530",
+    "name": "Nicolás Tagliafico",
+    "varianten": [
+     "Nicolás Alejandro Tagliafico"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q59655998",
+    "name": "Randal Kolo",
+    "varianten": [
+     "Randal Kolo Muani"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q26255087",
+    "name": "Gonzalo Montiel",
+    "varianten": [
+     "Gonzalo Ariel Montiel"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.217,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q17462635",
+    "name": "Marcos Acuña",
+    "varianten": [
+     "Marcos Javier Acuña"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.207,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q3761173",
+    "name": "Germán Pezzella",
+    "varianten": [
+     "Germán Alejo Pezzella"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q23887767",
+    "name": "Axel Disasi",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.197,
+    "etwa_1_von": 20
+   },
+   {
+    "qid": "Q56282611",
+    "name": "Youssouf Fofana",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.197,
+    "etwa_1_von": 20
+   }
+  ]
+ },
+ {
+  "id": "spiel-wm-finale-2026",
+  "text": "Nenn einen Spieler, der im WM-Finale 2026 (Spanien – Argentinien) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2026 FIFA World Cup final",
+    "revision": 1391576493
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "Fußball-Weltmeisterschaft 2026/Finalrunde",
+    "revision": 272817949
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q615",
+    "name": "Lionel Messi",
+    "varianten": [
+     "Lionel Andrés Messi Cuccittini",
+     "Leo Messi",
+     "Messi, Leo",
+     "LM10",
+     "La Pulga",
+     "The Little Boy from Rosario",
+     "Lío",
+     "Leo",
+     "Leíto",
+     "El Messías",
+     "Lío Messi",
+     "D10S",
+     "The Boy from Rosario",
+     "Lionel Andrés Messi",
+     "Messi, Lionel Andrés",
+     "Messi, Lionel",
+     "Messi Cuccittini, Leo",
+     "Messi Cuccittini, Lionel",
+     "Messi Cuccittini, Lionel Andrés"
+    ],
+    "sprachversionen": 198,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q113704154",
+    "name": "Lamine Yamal",
+    "varianten": [
+     "Lamine Yamal Nasraoui Ebana"
+    ],
+    "sprachversionen": 97,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q20994118",
+    "name": "Rodri",
+    "varianten": [
+     "Rodrigo Hernández Cascante",
+     "Rodrigo"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.374,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q44297797",
+    "name": "Ferran Torres",
+    "varianten": [
+     "Ferran Torres García",
+     "El Tiburón",
+     "Ferran Torres Garcia"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.338,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q66606355",
+    "name": "Pedri",
+    "varianten": [
+     "Pedro González López",
+     "Pedri González",
+     "Pedri Gonzalez Lopez/Pedri poter"
+    ],
+    "sprachversionen": 68,
+    "bekanntheit": 0.343,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q3275904",
+    "name": "Emiliano Martínez",
+    "varianten": [
+     "Damián Emiliano Martínez Romero",
+     "Damián Martínez Romero",
+     "Emiliano Martínez Romero",
+     "Damián Emiliano Martínez",
+     "Emiliano Martinez",
+     "Damian Emiliano Martinez",
+     "Emi Martínez",
+     "Emi Martinez",
+     "Dibu"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q59381180",
+    "name": "Julián Álvarez",
+    "varianten": [
+     "Julián Alvarez",
+     "Julian Alvarez"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.318,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q182063",
+    "name": "Nicolás Otamendi",
+    "varianten": [
+     "Nicolás Hernán Gonzalo Otamendi"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q19560313",
+    "name": "Dani Olmo",
+    "varianten": [
+     "Daniel Olmo Carvajal"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.308,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q96105248",
+    "name": "Enzo Fernández",
+    "varianten": [
+     "Enzo Fernandez",
+     "Enzo Jeremías Fernández",
+     "Enzo Jeremias Fernandez"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.303,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q104414736",
+    "name": "Nico Williams",
+    "varianten": [
+     "Nicolas Williams Arthuer",
+     "Nico Williams Arthuer",
+     "Nicholas Williams Arthuer"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q17612631",
+    "name": "Mikel Merino",
+    "varianten": [
+     "Mikel Merino Zazón",
+     "Mikel Merino Zazon"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.283,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q21195147",
+    "name": "Mikel Oyarzabal",
+    "varianten": [
+     "Mikel Oyarzabal Ugarte"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q22082505",
+    "name": "Marc Cucurella",
+    "varianten": [
+     "Marc Hagit Cucurella",
+     "Marc Cucurella i Saseta",
+     "Marc Cucurella Saseta"
+    ],
+    "sprachversionen": 58,
+    "bekanntheit": 0.293,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q33297140",
+    "name": "Alexis Mac Allister",
+    "varianten": [],
+    "sprachversionen": 57,
+    "bekanntheit": 0.288,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q118473161",
+    "name": "Pau Cubarsí",
+    "varianten": [
+     "Pau Cubarsí Paredes",
+     "Pau Cubarsi Paredes",
+     "Pau Cubarsi"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q18637930",
+    "name": "Fabián Ruiz",
+    "varianten": [
+     "Fabián Ruiz Peña",
+     "Fabián",
+     "Fabian Ruiz Pena",
+     "Fabian"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q23908113",
+    "name": "Unai Simón",
+    "varianten": [
+     "Unai Simón Mendibil",
+     "Unai Simon",
+     "Unai Simon Mendibil"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.273,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q3855340",
+    "name": "Aymeric Laporte",
+    "varianten": [],
+    "sprachversionen": 53,
+    "bekanntheit": 0.268,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q30881092",
+    "name": "Lisandro Martínez",
+    "varianten": [],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q6110670",
+    "name": "Rodrigo de Paul",
+    "varianten": [
+     "Rodrigo De Paul",
+     "Rodrigo Javier De Paul"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q630170",
+    "name": "Leandro Paredes",
+    "varianten": [
+     "Leandro Daniel Paredes"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.263,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q22082590",
+    "name": "Nahuel Molina",
+    "varianten": [
+     "Nahuel Molina Lucero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q28058687",
+    "name": "Cristian Romero",
+    "varianten": [
+     "Cristian Gabriel Romero",
+     "Cuti",
+     "Cuti Romero"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q3876530",
+    "name": "Nicolás Tagliafico",
+    "varianten": [
+     "Nicolás Alejandro Tagliafico"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q59938996",
+    "name": "Eric García",
+    "varianten": [
+     "Eric García Martret",
+     "Eric Garcia"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.253,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q63384759",
+    "name": "Martín Zubimendi",
+    "varianten": [
+     "Martín Zubimendi Ibáñez",
+     "Martin Zubimendi",
+     "Martin Zubimendi Ibanez"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.237,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q26255087",
+    "name": "Gonzalo Montiel",
+    "varianten": [
+     "Gonzalo Ariel Montiel"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.217,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q43381082",
+    "name": "Nicolás González",
+    "varianten": [
+     "Nicolás Iván González",
+     "Nico González",
+     "El Chori",
+     "Nico",
+     "Nicolas Ivan Gonzalez",
+     "Nicolas Gozalez",
+     "Nico Gonzalez"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.217,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q44080929",
+    "name": "Pedro Porro",
+    "varianten": [
+     "Pedro Antonio Porro Sauceda"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.222,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q97404267",
+    "name": "Álex Baena",
+    "varianten": [
+     "Alejandro Baena Rodríguez"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.222,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q111672750",
+    "name": "Giuliano Simeone",
+    "varianten": [
+     "Giuliano Simeone Baldini"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q23413053",
+    "name": "Marcos Senesi",
+    "varianten": [
+     "Marcos Nicolás Senesi",
+     "Marcos Nicolás Senesi Barón",
+     "Marcos Nicolas Senesi Baron"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.182,
+    "etwa_1_von": 23
+   },
+   {
+    "qid": "Q28056787",
+    "name": "Facundo Medina",
+    "varianten": [
+     "Facundo Axel Medina"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.177,
+    "etwa_1_von": 24
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-1997",
+  "text": "Nenn einen Spieler, der im CL-Finale 1997 (Dortmund – Juventus) spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "1997 UEFA Champions League final",
+    "revision": 1370720103
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA-Champions-League-Finale 1997",
+    "revision": 268921977
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q1835",
+    "name": "Zinédine Zidane",
+    "varianten": [
+     "Zinedine Zidane",
+     "Zinedine Yazid Zidane"
+    ],
+    "sprachversionen": 124,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q624",
+    "name": "Alessandro Del Piero",
+    "varianten": [
+     "Alex Del Piero",
+     "Pinturicchio"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.629,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q508711",
+    "name": "Didier Deschamps",
+    "varianten": [
+     "Didier Claude Deschamps"
+    ],
+    "sprachversionen": 73,
+    "bekanntheit": 0.589,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q188696",
+    "name": "Christian Vieri",
+    "varianten": [
+     "Cristian Vieri",
+     "Bobo Vieri"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q57183",
+    "name": "Matthias Sammer",
+    "varianten": [
+     "M. Sammer",
+     "Sammer",
+     "Sammer, Matthias"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.411,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q155919",
+    "name": "Andreas Möller",
+    "varianten": [
+     "Andi Möller",
+     "Andy Möller",
+     "Andreas Walter Möller"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.379,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q308925",
+    "name": "Jürgen Kohler",
+    "varianten": [],
+    "sprachversionen": 49,
+    "bekanntheit": 0.395,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q294565",
+    "name": "Angelo Peruzzi",
+    "varianten": [],
+    "sprachversionen": 42,
+    "bekanntheit": 0.339,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q159951",
+    "name": "Karl-Heinz Riedle",
+    "varianten": [
+     "Karlheinz Riedle"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.306,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q313518",
+    "name": "Alen Bokšić",
+    "varianten": [
+     "Alen Boksic",
+     "Bokšić"
+    ],
+    "sprachversionen": 37,
+    "bekanntheit": 0.298,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q314078",
+    "name": "Ciro Ferrara",
+    "varianten": [],
+    "sprachversionen": 38,
+    "bekanntheit": 0.306,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q327285",
+    "name": "Stefan Reuter",
+    "varianten": [],
+    "sprachversionen": 39,
+    "bekanntheit": 0.315,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q314440",
+    "name": "Paulo Sousa",
+    "varianten": [
+     "Paulo Manuel Carvalho Sousa",
+     "Paulo Souza"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.29,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q353046",
+    "name": "Mark Iuliano",
+    "varianten": [
+     "Iuliano"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.29,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q122294",
+    "name": "Angelo Di Livio",
+    "varianten": [
+     "Di Livio"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.266,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q246724",
+    "name": "Paul Lambert",
+    "varianten": [],
+    "sprachversionen": 33,
+    "bekanntheit": 0.266,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q342484",
+    "name": "Paolo Montero",
+    "varianten": [
+     "Ronald Paolo Montero Iglesias"
+    ],
+    "sprachversionen": 34,
+    "bekanntheit": 0.274,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q313438",
+    "name": "Stéphane Chapuisat",
+    "varianten": [
+     "Stephane Chapuisat",
+     "Chappi"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.258,
+    "etwa_1_von": 13
+   },
+   {
+    "qid": "Q146119",
+    "name": "Vladimir Jugović",
+    "varianten": [
+     "Vladimir Jugovic",
+     "Jugovic",
+     "Jugović"
+    ],
+    "sprachversionen": 30,
+    "bekanntheit": 0.242,
+    "etwa_1_von": 15
+   },
+   {
+    "qid": "Q382193",
+    "name": "Alessio Tacchinardi",
+    "varianten": [],
+    "sprachversionen": 28,
+    "bekanntheit": 0.226,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q506919",
+    "name": "Lars Ricken",
+    "varianten": [],
+    "sprachversionen": 27,
+    "bekanntheit": 0.218,
+    "etwa_1_von": 17
+   },
+   {
+    "qid": "Q390159",
+    "name": "Jörg Heinrich",
+    "varianten": [],
+    "sprachversionen": 25,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   },
+   {
+    "qid": "Q677546",
+    "name": "Heiko Herrlich",
+    "varianten": [],
+    "sprachversionen": 24,
+    "bekanntheit": 0.194,
+    "etwa_1_von": 21
+   },
+   {
+    "qid": "Q598387",
+    "name": "Michael Zorc",
+    "varianten": [],
+    "sprachversionen": 21,
+    "bekanntheit": 0.169,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q704253",
+    "name": "Stefan Klos",
+    "varianten": [],
+    "sprachversionen": 21,
+    "bekanntheit": 0.169,
+    "etwa_1_von": 26
+   },
+   {
+    "qid": "Q62244",
+    "name": "Nicola Amoruso",
+    "varianten": [
+     "Amoruso I"
+    ],
+    "sprachversionen": 19,
+    "bekanntheit": 0.153,
+    "etwa_1_von": 30
+   },
+   {
+    "qid": "Q551555",
+    "name": "Martin Kree",
+    "varianten": [],
+    "sprachversionen": 15,
+    "bekanntheit": 0.121,
+    "etwa_1_von": 44
+   },
+   {
+    "qid": "Q941300",
+    "name": "Sergio Porrini",
+    "varianten": [
+     "Porrini"
+    ],
+    "sprachversionen": 15,
+    "bekanntheit": 0.121,
+    "etwa_1_von": 44
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-1999",
+  "text": "Nenn einen Spieler, der im CL-Finale 1999 (Man United – Bayern) spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "1999 UEFA Champions League final",
+    "revision": 1390236757
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA Champions League 1998/99",
+    "revision": 268922083
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q10520",
+    "name": "David Beckham",
+    "varianten": [
+     "Sir David Robert Joseph Beckham",
+     "David Robert Joseph Beckham",
+     "Sir David Beckham",
+     "Becks"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q10524",
+    "name": "Ryan Giggs",
+    "varianten": [
+     "Ryan Wilson",
+     "Ryan Joseph Giggs"
+    ],
+    "sprachversionen": 84,
+    "bekanntheit": 0.706,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q131261",
+    "name": "Oliver Kahn",
+    "varianten": [
+     "Oli Kahn",
+     "Oliver Rolf Kahn"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.647,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q36386",
+    "name": "Lothar Matthäus",
+    "varianten": [
+     "Lothar Matthaus",
+     "Lothar Matthaeus",
+     "Lothar Herbert Matthäus",
+     "Lothar Herbert Matthaus",
+     "Lothar Herbert Matthaeus",
+     "Lothar H. Matthäus",
+     "Lothar H. Matthaus",
+     "Lothar H. Matthaeus",
+     "L. H. Matthäus",
+     "L. H. Matthaus",
+     "L. H. Matthaeus",
+     "L. Matthäus",
+     "L. Matthaus",
+     "L. Matthaeus",
+     "Matthäus, Lothar Herbert",
+     "Matthaus, Lothar Herbert",
+     "Matthaeus, Lothar Herbert"
+    ],
+    "sprachversionen": 78,
+    "bekanntheit": 0.655,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q182314",
+    "name": "Peter Schmeichel",
+    "varianten": [
+     "Peter Bolesław Schmeichel",
+     "Peter Boleslaw Schmeichel"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.521,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q348857",
+    "name": "Gary Neville",
+    "varianten": [
+     "Gary Alexander Neville",
+     "el putito neville"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.513,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q18976",
+    "name": "Ole Gunnar Solskjær",
+    "varianten": [
+     "Ole Gunnar Solskjaer",
+     "Solskjaer",
+     "Solskjær",
+     "OGS",
+     "Baby Faced Assassin",
+     "Ole Solskjær",
+     "Ole Solskjaer"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.496,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q192175",
+    "name": "Dwight Yorke",
+    "varianten": [
+     "Dwight Eversley Yorke"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.412,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q216928",
+    "name": "Andrew Cole",
+    "varianten": [
+     "Andy Cole",
+     "Andrew Alexander Cole"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.429,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q234576",
+    "name": "Teddy Sheringham",
+    "varianten": [
+     "Edward Sheringham",
+     "Edward Paul Sheringham"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.437,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q153387",
+    "name": "Hasan Salihamidžić",
+    "varianten": [
+     "Hasan Salihamidzic",
+     "Brazzo"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.378,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q154156",
+    "name": "Mehmet Scholl",
+    "varianten": [
+     "Mehmet Yüksel",
+     "Mehmet Tobias Scholl",
+     "Mehmet Tobias Yüksel"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.395,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q216917",
+    "name": "Jaap Stam",
+    "varianten": [
+     "Jakob Stam"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.387,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q44522",
+    "name": "Stefan Effenberg",
+    "varianten": [],
+    "sprachversionen": 44,
+    "bekanntheit": 0.37,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q317807",
+    "name": "Denis Irwin",
+    "varianten": [
+     "Denis Joseph Irwin",
+     "Joseph Denis Irwin"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.345,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q295506",
+    "name": "Nicky Butt",
+    "varianten": [
+     "Nicholas Butt"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.336,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q61225",
+    "name": "Markus Babbel",
+    "varianten": [],
+    "sprachversionen": 40,
+    "bekanntheit": 0.336,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q951342",
+    "name": "Samuel Kuffour",
+    "varianten": [
+     "Samuel Osei Kuffour"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.319,
+    "etwa_1_von": 9
+   },
+   {
+    "qid": "Q366109",
+    "name": "Mario Basler",
+    "varianten": [],
+    "sprachversionen": 34,
+    "bekanntheit": 0.286,
+    "etwa_1_von": 11
+   },
+   {
+    "qid": "Q167962",
+    "name": "Jens Jeremies",
+    "varianten": [],
+    "sprachversionen": 33,
+    "bekanntheit": 0.277,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q170150",
+    "name": "Carsten Jancker",
+    "varianten": [],
+    "sprachversionen": 32,
+    "bekanntheit": 0.269,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q381460",
+    "name": "Ronny Johnsen",
+    "varianten": [
+     "Jean Ronny Johnsen"
+    ],
+    "sprachversionen": 33,
+    "bekanntheit": 0.277,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q558041",
+    "name": "Thorsten Fink",
+    "varianten": [],
+    "sprachversionen": 32,
+    "bekanntheit": 0.269,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q163040",
+    "name": "Thomas Linke",
+    "varianten": [],
+    "sprachversionen": 30,
+    "bekanntheit": 0.252,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q342387",
+    "name": "Jesper Blomqvist",
+    "varianten": [
+     "Lars Jesper Blomqvist"
+    ],
+    "sprachversionen": 29,
+    "bekanntheit": 0.244,
+    "etwa_1_von": 14
+   },
+   {
+    "qid": "Q142283",
+    "name": "Michael Tarnat",
+    "varianten": [],
+    "sprachversionen": 27,
+    "bekanntheit": 0.227,
+    "etwa_1_von": 16
+   },
+   {
+    "qid": "Q453242",
+    "name": "Alexander Zickler",
+    "varianten": [
+     "Zico"
+    ],
+    "sprachversionen": 24,
+    "bekanntheit": 0.202,
+    "etwa_1_von": 19
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-2005",
+  "text": "Nenn einen Spieler, der im CL-Finale 2005 (Milan – Liverpool) spielte",
+  "stufe": "nerd",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2005 UEFA Champions League final",
+    "revision": 1391510089
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA Champions League 2004/05",
+    "revision": 268922503
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q160206",
+    "name": "Hernán Crespo",
+    "varianten": [
+     "Hernan Crespo",
+     "Hernan Jorge Crespo",
+     "Hernán Jorge Crespo"
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.806,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q208104",
+    "name": "Xabi Alonso",
+    "varianten": [
+     "Xabier Alonso Olano",
+     "Xabier Alonso"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.892,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q41244",
+    "name": "Andrij Schewtschenko",
+    "varianten": [
+     "Andriy Shevchenko",
+     "Andrej Schewtschenko",
+     "Andrij Mykolajowytsch Schewtschenko",
+     "Andriy Mykolayovych Shevchenko"
+    ],
+    "sprachversionen": 81,
+    "bekanntheit": 0.871,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43926",
+    "name": "Andrea Pirlo",
+    "varianten": [
+     "Pirlo"
+    ],
+    "sprachversionen": 77,
+    "bekanntheit": 0.828,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q459830",
+    "name": "Steven Gerrard",
+    "varianten": [
+     "Steven George Gerrard",
+     "Stevie G"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.935,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q483027",
+    "name": "Paolo Maldini",
+    "varianten": [
+     "Paolo Cesare Maldini"
+    ],
+    "sprachversionen": 79,
+    "bekanntheit": 0.849,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q531814",
+    "name": "Kaká",
+    "varianten": [
+     "Ricardo Kaká",
+     "Ricardo Izecson dos Santos Leite"
+    ],
+    "sprachversionen": 93,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q116980",
+    "name": "Gennaro Gattuso",
+    "varianten": [
+     "Gennaro Ivan Gattuso",
+     "Rino Gattuso",
+     "Ringhio Gattuso",
+     "Gattuso"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.656,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q172211",
+    "name": "Jamie Carragher",
+    "varianten": [
+     "Carragher",
+     "James Lee Duncan Carragher",
+     "Carra"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.656,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q178683",
+    "name": "Cafu",
+    "varianten": [
+     "Marcos Evangelista de Moraes",
+     "Marcos Cafu"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.677,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q180581",
+    "name": "Milan Baroš",
+    "varianten": [
+     "Milan Baros",
+     "Baroš"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.591,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q190608",
+    "name": "Rui Costa",
+    "varianten": [
+     "Manuel Rui Costa",
+     "Rui Manuel César Costa"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.613,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q227892",
+    "name": "Alessandro Nesta",
+    "varianten": [
+     "Nesta"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.634,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q484909",
+    "name": "Clarence Seedorf",
+    "varianten": [
+     "Clarence Clyde Seedorf"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.677,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q188544",
+    "name": "Dida",
+    "varianten": [
+     "Nelson de Jesús Silva",
+     "Nélson de Jesus Silva"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.581,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q189827",
+    "name": "John Arne Riise",
+    "varianten": [
+     "John Arne Semundseth Riise"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.581,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q190651",
+    "name": "Jerzy Dudek",
+    "varianten": [
+     "Jerzy Henryk Dudek"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.516,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q192840",
+    "name": "Sami Hyypiä",
+    "varianten": [
+     "Sami Tuomas Hyypiä",
+     "Hyypiä",
+     "Sami Hyypia",
+     "Sami Tuomas Hyypia"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.538,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q1936",
+    "name": "Djibril Cissé",
+    "varianten": [
+     "Djibril Cisse"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.548,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q204429",
+    "name": "Harry Kewell",
+    "varianten": [
+     "Harold Kewell",
+     "Kewell"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.527,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q203657",
+    "name": "Jon Dahl Tomasson",
+    "varianten": [
+     "Dahl Tomasson",
+     "Tomasson"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q216917",
+    "name": "Jaap Stam",
+    "varianten": [
+     "Jakob Stam"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q239914",
+    "name": "Steve Finnan",
+    "varianten": [
+     "Finnan",
+     "Stephen Finnan",
+     "Stephen John Finnan"
+    ],
+    "sprachversionen": 42,
+    "bekanntheit": 0.452,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q155903",
+    "name": "Dietmar Hamann",
+    "varianten": [
+     "Didi Hamann",
+     "Dietmar Johann Wolfgang Hamann"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.43,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q295416",
+    "name": "Luis García",
+    "varianten": [
+     "Luis Garcia",
+     "Luis Javier García Sanz",
+     "Luis García Sanz",
+     "Luis Garcia Sanz"
+    ],
+    "sprachversionen": 41,
+    "bekanntheit": 0.441,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q311342",
+    "name": "Vladimír Šmicer",
+    "varianten": [
+     "Vladimir Šmicer",
+     "Vladimír Smicer",
+     "Vladimir Smicer",
+     "Smicer",
+     "Šmicer"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.419,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q312140",
+    "name": "Serginho",
+    "varianten": [
+     "Sérgio Cláudio dos Santos",
+     "Serginho dos Santos"
+    ],
+    "sprachversionen": 35,
+    "bekanntheit": 0.376,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q250978",
+    "name": "Djimi Traoré",
+    "varianten": [
+     "Djimi Traore"
+    ],
+    "sprachversionen": 26,
+    "bekanntheit": 0.28,
+    "etwa_1_von": 12
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-2012",
+  "text": "Nenn einen Spieler, der im „Finale dahoam“ 2012 (Bayern – Chelsea) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2012 UEFA Champions League final",
+    "revision": 1391874422
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA-Champions-League-Finale 2012",
+    "revision": 271480924
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q131234",
+    "name": "Toni Kroos",
+    "varianten": [],
+    "sprachversionen": 81,
+    "bekanntheit": 0.844,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q168740",
+    "name": "Juan Mata",
+    "varianten": [
+     "Juan Manuel Mata",
+     "Juan Manuel Mata García",
+     "Juan Manuel Mata Garcia"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.75,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1918",
+    "name": "Franck Ribéry",
+    "varianten": [
+     "Bilal Yusuf Mohammed",
+     "Franck Henry Pierre Ribéry",
+     "Franck Ribery",
+     "Franck Henry Pierre Ribery"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.885,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q41533",
+    "name": "Frank Lampard",
+    "varianten": [
+     "Frank James Lampard"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q42731",
+    "name": "Fernando Torres",
+    "varianten": [
+     "Fernando José Torres Sanz"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.885,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.958,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43682",
+    "name": "Philipp Lahm",
+    "varianten": [],
+    "sprachversionen": 80,
+    "bekanntheit": 0.833,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43913",
+    "name": "Arjen Robben",
+    "varianten": [],
+    "sprachversionen": 90,
+    "bekanntheit": 0.938,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q44298",
+    "name": "Bastian Schweinsteiger",
+    "varianten": [
+     "Schweini"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.771,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q45766",
+    "name": "Mario Gómez",
+    "varianten": [
+     "Mario Gomez",
+     "Mario Gómez García",
+     "Mario Gomez Garcia",
+     "Gómez García",
+     "Gomez Garcia"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.729,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q483137",
+    "name": "Petr Čech",
+    "varianten": [
+     "Petr Cech",
+     "Cech"
+    ],
+    "sprachversionen": 72,
+    "bekanntheit": 0.75,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q48892",
+    "name": "Didier Drogba",
+    "varianten": [
+     "Didier Yves Drogba Tébily",
+     "Didier Yves Drogba Tebily",
+     "Dahizoko",
+     "Gbagbadè"
+    ],
+    "sprachversionen": 87,
+    "bekanntheit": 0.906,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q133556",
+    "name": "Ashley Cole",
+    "varianten": [],
+    "sprachversionen": 69,
+    "bekanntheit": 0.719,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q166984",
+    "name": "John Obi Mikel",
+    "varianten": [
+     "Mikel John Obi",
+     "John Michael Nchekwube Obinna",
+     "Juan Obi Mikel",
+     "Jon Obi Mikel"
+    ],
+    "sprachversionen": 61,
+    "bekanntheit": 0.635,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q1913",
+    "name": "Florent Malouda",
+    "varianten": [
+     "Florent Johan Malouda"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.594,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q193706",
+    "name": "David Luiz",
+    "varianten": [
+     "David Luiz Moreira Marinho"
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.719,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q223827",
+    "name": "Gary Cahill",
+    "varianten": [
+     "Gary James Cahill"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.615,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q150484",
+    "name": "Ivica Olić",
+    "varianten": [
+     "Ivica Olic"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.583,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q180462",
+    "name": "Salomon Kalou",
+    "varianten": [
+     "Salomon Armand Magloire Kalou"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.573,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q44309",
+    "name": "Daniel Van Buyten",
+    "varianten": [
+     "Van Buyten",
+     "Buyten"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.552,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q211996",
+    "name": "José Bosingwa",
+    "varianten": [
+     "Jose Bosingwa",
+     "Bosingwa",
+     "José Bosingwa da Silva"
+    ],
+    "sprachversionen": 45,
+    "bekanntheit": 0.469,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q296391",
+    "name": "Ryan Bertrand",
+    "varianten": [
+     "Ryan Dominic Bertrand"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.448,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q44181",
+    "name": "Anatolij Tymoschtschuk",
+    "varianten": [
+     "Anatolii Tymoshchuk",
+     "Anatoliy Tymoshchuk",
+     "Anatoli Timoschtschuk",
+     "Anatolij Olexandrowytsch Tymoschtschuk",
+     "Anatoliy Oleksandrovych Tymoshchuk",
+     "Anatoli Alexandrowitsch Timoschtschuk",
+     "Anatolij Oleksandrowytsch Tymoschtschuk"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q155054",
+    "name": "Diego Contento",
+    "varianten": [
+     "Contento",
+     "Diego Armando Valentin Contento"
+    ],
+    "sprachversionen": 39,
+    "bekanntheit": 0.406,
+    "etwa_1_von": 6
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-2013",
+  "text": "Nenn einen Spieler, der im CL-Finale 2013 (Dortmund – Bayern) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2013 UEFA Champions League final",
+    "revision": 1386494705
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA-Champions-League-Finale 2013",
+    "revision": 256551823
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.98,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.755,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q151269",
+    "name": "Robert Lewandowski",
+    "varianten": [
+     "Lewy"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q152377",
+    "name": "Marco Reus",
+    "varianten": [
+     "Marko Reus"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.755,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q1918",
+    "name": "Franck Ribéry",
+    "varianten": [
+     "Bilal Yusuf Mohammed",
+     "Franck Henry Pierre Ribéry",
+     "Franck Ribery",
+     "Franck Henry Pierre Ribery"
+    ],
+    "sprachversionen": 85,
+    "bekanntheit": 0.867,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.939,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43682",
+    "name": "Philipp Lahm",
+    "varianten": [],
+    "sprachversionen": 80,
+    "bekanntheit": 0.816,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q43913",
+    "name": "Arjen Robben",
+    "varianten": [],
+    "sprachversionen": 90,
+    "bekanntheit": 0.918,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q44298",
+    "name": "Bastian Schweinsteiger",
+    "varianten": [
+     "Schweini"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.755,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q110053",
+    "name": "Mats Hummels",
+    "varianten": [
+     "Mats Julian Hummels"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.724,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q151025",
+    "name": "Jakub Błaszczykowski",
+    "varianten": [
+     "Jakub Blaszczykowski",
+     "Kuba Błaszczykowski",
+     "Błaszczykowski",
+     "Blaszczykowski"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.612,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q161089",
+    "name": "İlkay Gündoğan",
+    "varianten": [
+     "Ilkay Gundogan",
+     "Ilkay Gündogan"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.653,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q187171",
+    "name": "Mario Mandžukić",
+    "varianten": [
+     "Mandzukic",
+     "Mario Mandzukic",
+     "Mandžukić"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.724,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q31981",
+    "name": "David Alaba",
+    "varianten": [
+     "David Olatukunbo Alaba"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.673,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q45766",
+    "name": "Mario Gómez",
+    "varianten": [
+     "Mario Gomez",
+     "Mario Gómez García",
+     "Mario Gomez Garcia",
+     "Gómez García",
+     "Gomez Garcia"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.714,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q154397",
+    "name": "Roman Weidenfeller",
+    "varianten": [],
+    "sprachversionen": 54,
+    "bekanntheit": 0.551,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q201752",
+    "name": "Javi Martínez",
+    "varianten": [
+     "Javier Martinez Aguinaga",
+     "Javier Martínez Aguinaga",
+     "Javier Martinez",
+     "Javi Martinez",
+     "Javier Martínez"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.561,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q329451",
+    "name": "Luiz Gustavo",
+    "varianten": [
+     "Luiz Gustavo Dias"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q75857",
+    "name": "Nuri Şahin",
+    "varianten": [
+     "Nuri Sahin"
+    ],
+    "sprachversionen": 55,
+    "bekanntheit": 0.561,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q80761",
+    "name": "Dante",
+    "varianten": [
+     "Dante Bonfim Costa Santos"
+    ],
+    "sprachversionen": 50,
+    "bekanntheit": 0.51,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q153266",
+    "name": "Łukasz Piszczek",
+    "varianten": [
+     "Łukasz Piotr Piszczek"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.48,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q153416",
+    "name": "Marcel Schmelzer",
+    "varianten": [
+     "Schmelzer, Marcel",
+     "Schmelle"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.5,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q158367",
+    "name": "Kevin Großkreutz",
+    "varianten": [
+     "Kevin Grosskreutz"
+    ],
+    "sprachversionen": 48,
+    "bekanntheit": 0.49,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q165697",
+    "name": "Sven Bender",
+    "varianten": [],
+    "sprachversionen": 44,
+    "bekanntheit": 0.449,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q161038",
+    "name": "Neven Subotić",
+    "varianten": [
+     "Neven Subotic"
+    ],
+    "sprachversionen": 43,
+    "bekanntheit": 0.439,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q61371",
+    "name": "Julian Schieber",
+    "varianten": [],
+    "sprachversionen": 34,
+    "bekanntheit": 0.347,
+    "etwa_1_von": 8
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-2020",
+  "text": "Nenn einen Spieler, der im CL-Finale 2020 (PSG – Bayern) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2020 UEFA Champions League final",
+    "revision": 1387589599
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA-Champions-League-Finale 2020",
+    "revision": 270325339
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q142794",
+    "name": "Neymar",
+    "varianten": [
+     "Neymar Jr.",
+     "Neymar Junior",
+     "Neymar da Silva Santos Júnior",
+     "Neymar Júnior",
+     "Neymar da Silva Santos Junior"
+    ],
+    "sprachversionen": 144,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q21621995",
+    "name": "Kylian Mbappé",
+    "varianten": [
+     "Kylian Mbappé Lottin",
+     "Mbappé",
+     "Kylian Mbappe",
+     "Kylian Mbappe Lottin",
+     "Mbappe"
+    ],
+    "sprachversionen": 119,
+    "bekanntheit": 0.826,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q107365",
+    "name": "Manuel Neuer",
+    "varianten": [
+     "Manuel Peter Neuer"
+    ],
+    "sprachversionen": 96,
+    "bekanntheit": 0.667,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q151269",
+    "name": "Robert Lewandowski",
+    "varianten": [
+     "Lewy"
+    ],
+    "sprachversionen": 98,
+    "bekanntheit": 0.681,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q43666",
+    "name": "Thomas Müller",
+    "varianten": [
+     "Thomas Muller"
+    ],
+    "sprachversionen": 92,
+    "bekanntheit": 0.639,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q151260",
+    "name": "Jérôme Boateng",
+    "varianten": [
+     "Jerome Agyenim Boateng",
+     "Jerome Boateng",
+     "Jérôme Agyenim Boateng"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.514,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q251683",
+    "name": "Ángel Di María",
+    "varianten": [
+     "Ángel Fabián Di María Hernández",
+     "Ángel Fabián Di María"
+    ],
+    "sprachversionen": 82,
+    "bekanntheit": 0.569,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q13865408",
+    "name": "Joshua Kimmich",
+    "varianten": [
+     "Jo Kimmich",
+     "Joshua Walter Kimmich"
+    ],
+    "sprachversionen": 70,
+    "bekanntheit": 0.486,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q161054",
+    "name": "Ivan Perišić",
+    "varianten": [
+     "Ivan Perisic"
+    ],
+    "sprachversionen": 69,
+    "bekanntheit": 0.479,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q210453",
+    "name": "Thiago Silva",
+    "varianten": [
+     "Thiago Emiliano da Silva"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.465,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q311872",
+    "name": "Philippe Coutinho",
+    "varianten": [
+     "Philippe Coutinho Correia"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.493,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q315697",
+    "name": "Julian Draxler",
+    "varianten": [
+     "Draxler"
+    ],
+    "sprachversionen": 65,
+    "bekanntheit": 0.451,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q31981",
+    "name": "David Alaba",
+    "varianten": [
+     "David Olatukunbo Alaba"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.458,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q969423",
+    "name": "Keylor Navas",
+    "varianten": [
+     "Keylor Antonio Navas Gamboa",
+     "Keilor Antonio Navas Gamboa",
+     "Halcón",
+     "Keylord",
+     "Esclaviza Almas"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.493,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q17493",
+    "name": "Thiago",
+    "varianten": [
+     "Thiago Alcântara",
+     "Thiago Alcántara",
+     "Thiago Alcântara do Nascimento",
+     "Thiago Alcántara do Nascimento",
+     "Thiago Alcântara do Nascimiento",
+     "Thiago Alcantara",
+     "Thiago Alcantara do Nascimento",
+     "Thiago Alcantara do Nascimiento"
+    ],
+    "sprachversionen": 63,
+    "bekanntheit": 0.438,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q1639968",
+    "name": "Ander Herrera",
+    "varianten": [
+     "Ander Herrera Agüera",
+     "miAu"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.368,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q23540953",
+    "name": "Alphonso Davies",
+    "varianten": [
+     "Alphonso Boyle Davies"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.375,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q309532",
+    "name": "Eric Maxim Choupo-Moting",
+    "varianten": [
+     "Éric Maxim Choupo-Moting",
+     "Jean-Éric Maxim Choupo-Moting"
+    ],
+    "sprachversionen": 53,
+    "bekanntheit": 0.368,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q337623",
+    "name": "Marco Verratti",
+    "varianten": [],
+    "sprachversionen": 57,
+    "bekanntheit": 0.396,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q39230",
+    "name": "Marcos Aoas Correa",
+    "varianten": [
+     "Marquinhos",
+     "Marcos Aoás Corrêa"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.375,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q520721",
+    "name": "Leon Goretzka",
+    "varianten": [
+     "Leon Christoph Goretzka"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.389,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q59490",
+    "name": "Serge Gnabry",
+    "varianten": [
+     "Serge David Gnabry"
+    ],
+    "sprachversionen": 56,
+    "bekanntheit": 0.389,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q6413296",
+    "name": "Kingsley Coman",
+    "varianten": [
+     "Kingsley Junior Coman"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.396,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q13365847",
+    "name": "Niklas Süle",
+    "varianten": [],
+    "sprachversionen": 50,
+    "bekanntheit": 0.347,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q15406583",
+    "name": "Corentin Tolisso",
+    "varianten": [],
+    "sprachversionen": 49,
+    "bekanntheit": 0.34,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q18325379",
+    "name": "Presnel Kimpembe",
+    "varianten": [],
+    "sprachversionen": 51,
+    "bekanntheit": 0.354,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q630170",
+    "name": "Leandro Paredes",
+    "varianten": [
+     "Leandro Daniel Paredes"
+    ],
+    "sprachversionen": 52,
+    "bekanntheit": 0.361,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q19367",
+    "name": "Juan Bernat",
+    "varianten": [
+     "Juan Bernat Velasco"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.306,
+    "etwa_1_von": 10
+   },
+   {
+    "qid": "Q20823439",
+    "name": "Thilo Kehrer",
+    "varianten": [
+     "Jan Thilo Kehrer"
+    ],
+    "sprachversionen": 40,
+    "bekanntheit": 0.278,
+    "etwa_1_von": 12
+   },
+   {
+    "qid": "Q1809423",
+    "name": "Layvin Kurzawa",
+    "varianten": [
+     "Layvin Marc Kurzawa"
+    ],
+    "sprachversionen": 38,
+    "bekanntheit": 0.264,
+    "etwa_1_von": 13
+   }
+  ]
+ },
+ {
+  "id": "spiel-cl-finale-2024",
+  "text": "Nenn einen Spieler, der im CL-Finale 2024 (Dortmund – Real Madrid) spielte",
+  "stufe": "kenner",
+  "art": "person",
+  "hinweis": "nur wer auf dem Platz stand: Startelf und Eingewechselte",
+  "stichtag": "2026-12-18",
+  "quellen": [
+   {
+    "site": "en.wikipedia.org",
+    "seite": "2024 UEFA Champions League final",
+    "revision": 1390241474
+   },
+   {
+    "site": "de.wikipedia.org",
+    "seite": "UEFA-Champions-League-Finale 2024",
+    "revision": 267074914
+   }
+  ],
+  "antworten": [
+   {
+    "qid": "Q131234",
+    "name": "Toni Kroos",
+    "varianten": [],
+    "sprachversionen": 81,
+    "bekanntheit": 0.786,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q28973866",
+    "name": "Vinícius Júnior",
+    "varianten": [
+     "Vinícius José Paixão de Oliveira Júnior",
+     "Vini Jr."
+    ],
+    "sprachversionen": 75,
+    "bekanntheit": 0.728,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q483837",
+    "name": "Luka Modrić",
+    "varianten": [
+     "Luka Modric"
+    ],
+    "sprachversionen": 103,
+    "bekanntheit": 1.0,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q66241169",
+    "name": "Jude Bellingham",
+    "varianten": [
+     "Jude Victor William Bellingham"
+    ],
+    "sprachversionen": 76,
+    "bekanntheit": 0.738,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q73360",
+    "name": "Thibaut Courtois",
+    "varianten": [
+     "Thibaut Nicolas Marc Courtois"
+    ],
+    "sprachversionen": 83,
+    "bekanntheit": 0.806,
+    "etwa_1_von": 2
+   },
+   {
+    "qid": "Q110053",
+    "name": "Mats Hummels",
+    "varianten": [
+     "Mats Julian Hummels"
+    ],
+    "sprachversionen": 71,
+    "bekanntheit": 0.689,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q127452",
+    "name": "Dani Carvajal",
+    "varianten": [
+     "Daniel Carvajal",
+     "Daniel Carvajal Ramos",
+     "El de la Carvajalinha"
+    ],
+    "sprachversionen": 67,
+    "bekanntheit": 0.65,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q152377",
+    "name": "Marco Reus",
+    "varianten": [
+     "Marko Reus"
+    ],
+    "sprachversionen": 74,
+    "bekanntheit": 0.718,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q19509544",
+    "name": "Federico Valverde",
+    "varianten": [
+     "Federico Santiago Valverde Dipetta",
+     "Fede Valverde"
+    ],
+    "sprachversionen": 66,
+    "bekanntheit": 0.641,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q503137",
+    "name": "José Ignacio Fernández Iglesias",
+    "varianten": [
+     "Nacho",
+     "Jose Ignacio Fernandez Iglesias",
+     "José Ignacio Fernández",
+     "Nacho Fernández",
+     "Nacho Fernández Iglesias"
+    ],
+    "sprachversionen": 62,
+    "bekanntheit": 0.602,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q96755",
+    "name": "Antonio Rüdiger",
+    "varianten": [
+     "Antonio Rudiger"
+    ],
+    "sprachversionen": 64,
+    "bekanntheit": 0.621,
+    "etwa_1_von": 3
+   },
+   {
+    "qid": "Q27694",
+    "name": "Emre Can",
+    "varianten": [],
+    "sprachversionen": 60,
+    "bekanntheit": 0.583,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q29950055",
+    "name": "Éder Gabriel Militão",
+    "varianten": [
+     "Éder Militão",
+     "Eder Militao",
+     "Éder Gabriel Militão Pinheiro",
+     "Eder Gabriel Militao Pinheiro"
+    ],
+    "sprachversionen": 54,
+    "bekanntheit": 0.524,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q30148558",
+    "name": "Jadon Sancho",
+    "varianten": [
+     "Jadon Malik Sancho"
+    ],
+    "sprachversionen": 59,
+    "bekanntheit": 0.573,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q42728914",
+    "name": "Rodrygo",
+    "varianten": [
+     "Rodrygo Silva de Goes",
+     "Rodrygo Goes"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.583,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q5981954",
+    "name": "Lucas Vázquez",
+    "varianten": [
+     "Lucas Vázquez Iglesias",
+     "El Expreso de La Coruña",
+     "Lucas Vazquez"
+    ],
+    "sprachversionen": 60,
+    "bekanntheit": 0.583,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q62960177",
+    "name": "Eduardo Camavinga",
+    "varianten": [
+     "Eduardo Celmi Camavinga"
+    ],
+    "sprachversionen": 57,
+    "bekanntheit": 0.553,
+    "etwa_1_von": 4
+   },
+   {
+    "qid": "Q134729",
+    "name": "Joselu",
+    "varianten": [
+     "Joselu Mato",
+     "José Luis Mato Sanmartín"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.456,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q23884186",
+    "name": "Ferland Mendy",
+    "varianten": [
+     "Ferland Sinna Mendy"
+    ],
+    "sprachversionen": 49,
+    "bekanntheit": 0.476,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q3189078",
+    "name": "Julian Brandt",
+    "varianten": [],
+    "sprachversionen": 49,
+    "bekanntheit": 0.476,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q326159",
+    "name": "Niclas Füllkrug",
+    "varianten": [
+     "Fülle",
+     "Lücke",
+     "Niclas Fullkrug",
+     "Niclas Fuellkrug"
+    ],
+    "sprachversionen": 51,
+    "bekanntheit": 0.495,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q472300",
+    "name": "Marcel Sabitzer",
+    "varianten": [],
+    "sprachversionen": 47,
+    "bekanntheit": 0.456,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q56424307",
+    "name": "Karim Adeyemi",
+    "varianten": [
+     "Karim-David Adeyemi"
+    ],
+    "sprachversionen": 46,
+    "bekanntheit": 0.447,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q7665927",
+    "name": "Sébastien Haller",
+    "varianten": [
+     "Sebastien Haller",
+     "Sébastien Romain Teddy Haller",
+     "Sebastien Romain Teddy Haller"
+    ],
+    "sprachversionen": 47,
+    "bekanntheit": 0.456,
+    "etwa_1_von": 5
+   },
+   {
+    "qid": "Q24084301",
+    "name": "Donyell Malen",
+    "varianten": [],
+    "sprachversionen": 44,
+    "bekanntheit": 0.427,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q28717698",
+    "name": "Julian Ryerson",
+    "varianten": [],
+    "sprachversionen": 42,
+    "bekanntheit": 0.408,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q62015814",
+    "name": "Nico Schlotterbeck",
+    "varianten": [
+     "Nico Cedric Schlotterbeck"
+    ],
+    "sprachversionen": 44,
+    "bekanntheit": 0.427,
+    "etwa_1_von": 6
+   },
+   {
+    "qid": "Q36184031",
+    "name": "Gregor Kobel",
+    "varianten": [],
+    "sprachversionen": 41,
+    "bekanntheit": 0.398,
+    "etwa_1_von": 7
+   },
+   {
+    "qid": "Q69495231",
+    "name": "Ian Maatsen",
+    "varianten": [
+     "Ian Ethan Maatsen"
+    ],
+    "sprachversionen": 36,
+    "bekanntheit": 0.35,
+    "etwa_1_von": 8
+   },
+   {
+    "qid": "Q111627959",
+    "name": "Jamie Gittens",
+    "varianten": [
+     "Jamie Bynoe-Gittens",
+     "Jamie Jermaine Bynoe Gittens",
+     "Jamie Jermaine Gittens",
+     "Jamie Jermaine Bynoe-Gittens"
+    ],
+    "sprachversionen": 32,
+    "bekanntheit": 0.311,
+    "etwa_1_von": 10
+   }
+  ]
  }
 ]

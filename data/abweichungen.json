@@ -3143,5 +3143,292 @@
   "nur_a": [],
   "quelle_b": "Fußball-Europameisterschaft 2024/Spanien",
   "nur_b": []
+ },
+ {
+  "frage": "spiel-7-1",
+  "quelle_a": "Brazil v Germany (2014 FIFA World Cup)",
+  "nur_a": [
+   "Christoph Kramer",
+   "Dani Alves",
+   "Erik Durm",
+   "Henrique (footballer, born October 1986)",
+   "Hernanes",
+   "Jefferson (footballer, born 1983)",
+   "Jô",
+   "Kevin Großkreutz",
+   "Lukas Podolski",
+   "Mario Götze",
+   "Matthias Ginter",
+   "Maxwell (footballer, born 1981)",
+   "Roman Weidenfeller",
+   "Ron-Robert Zieler",
+   "Victor (footballer, born 1983)"
+  ],
+  "quelle_b": "Fußball-WM-Halbfinale Brasilien – Deutschland 2014",
+  "nur_b": [
+   "Joachim Löw",
+   "Luiz Felipe Scolari",
+   "Marco Antonio Rodríguez Moreno"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2014",
+  "quelle_a": "2014 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Finale der Fußball-Weltmeisterschaft 2014",
+  "nur_b": [
+   "Alejandro Sabella",
+   "Joachim Löw",
+   "Nicola Rizzoli"
+  ]
+ },
+ {
+  "frage": "spiel-bern-1954",
+  "quelle_a": "1954 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Wunder von Bern",
+  "nur_b": [
+   "Gusztáv Sebes",
+   "Sepp Herberger",
+   "William Ling"
+  ]
+ },
+ {
+  "frage": "spiel-jahrhundertspiel",
+  "quelle_a": "Italy v West Germany (1970 FIFA World Cup)",
+  "nur_a": [],
+  "quelle_b": "Jahrhundertspiel",
+  "nur_b": [
+   "Arturo Yamasaki",
+   "Ferruccio Valcareggi",
+   "Helmut Schön"
+  ]
+ },
+ {
+  "frage": "spiel-sevilla-1982",
+  "quelle_a": "West Germany v France (1982 FIFA World Cup)",
+  "nur_a": [
+   "Bernd Franke",
+   "Bruno Bellone",
+   "Gérard Soler",
+   "Hansi Müller",
+   "Jean Castaneda",
+   "Wilfried Hannes"
+  ],
+  "quelle_b": "Nacht von Sevilla",
+  "nur_b": [
+   "Charles Corver",
+   "Jupp Derwall",
+   "Michel Hidalgo"
+  ]
+ },
+ {
+  "frage": "spiel-wembley-1966",
+  "quelle_a": "1966 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1966/Finalrunde",
+  "nur_b": [
+   "Alf Ramsey",
+   "Gottfried Dienst",
+   "Helmut Schön"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-1990",
+  "quelle_a": "1990 FIFA World Cup final",
+  "nur_a": [
+   "Abel Balbo",
+   "Edgardo Bauza",
+   "Fabián Cancelarich",
+   "Karl-Heinz Riedle",
+   "Olaf Thon",
+   "Raimond Aumann",
+   "Uwe Bein"
+  ],
+  "quelle_b": "Fußball-Weltmeisterschaft 1990/Finalrunde",
+  "nur_b": [
+   "Carlos Bilardo",
+   "Edgardo Codesal Méndez",
+   "Franz Beckenbauer"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2022",
+  "quelle_a": "2022 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022/Finalrunde",
+  "nur_b": [
+   "Didier Deschamps",
+   "Lionel Scaloni",
+   "Szymon Marciniak (Schiedsrichter)"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2026",
+  "quelle_a": "2026 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Finalrunde",
+  "nur_b": [
+   "Lionel Scaloni",
+   "Luis de la Fuente (Fußballspieler, 1961)",
+   "Slavko Vinčić"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-1997",
+  "quelle_a": "1997 UEFA Champions League final",
+  "nur_a": [
+   "Gianluca Pessotto",
+   "Michelangelo Rampulla",
+   "René Tretschok",
+   "Wolfgang de Beer"
+  ],
+  "quelle_b": "UEFA-Champions-League-Finale 1997",
+  "nur_b": [
+   "Marcello Lippi",
+   "Ottmar Hitzfeld",
+   "Sándor Puhl"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-1999",
+  "quelle_a": "1999 UEFA Champions League final",
+  "nur_a": [
+   "Ali Daei",
+   "Bernd Dreher",
+   "David May (footballer)",
+   "Jonathan Greening",
+   "Phil Neville",
+   "Raimond van der Gouw",
+   "Thomas Helmer",
+   "Thomas Strunz",
+   "Wes Brown"
+  ],
+  "quelle_b": "UEFA Champions League 1998/99",
+  "nur_b": [
+   "Alex Ferguson",
+   "Ottmar Hitzfeld",
+   "Pierluigi Collina"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2005",
+  "quelle_a": "2005 UEFA Champions League final",
+  "nur_a": [
+   "Alessandro Costacurta",
+   "Antonio Núñez Tena",
+   "Christian Abbiati",
+   "Igor Bišćan",
+   "Josemi",
+   "Kakha Kaladze",
+   "Scott Carson",
+   "Vikash Dhorasoo"
+  ],
+  "quelle_b": "UEFA Champions League 2004/05",
+  "nur_b": [
+   "Carlo Ancelotti",
+   "Manuel Mejuto González",
+   "Rafael Benítez"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2012",
+  "quelle_a": "2012 UEFA Champions League final",
+  "nur_a": [
+   "Daniel Sturridge",
+   "Danijel Pranjić",
+   "Hans-Jörg Butt",
+   "Michael Essien",
+   "Nils Petersen",
+   "Oriol Romeu",
+   "Paulo Ferreira",
+   "Rafinha (footballer, born 1985)",
+   "Ross Turnbull",
+   "Takashi Usami"
+  ],
+  "quelle_b": "UEFA-Champions-League-Finale 2012",
+  "nur_b": [
+   "Jupp Heynckes",
+   "Pedro Proença (Schiedsrichter)",
+   "Roberto Di Matteo"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2013",
+  "quelle_a": "2013 UEFA Champions League final",
+  "nur_a": [
+   "Anatoliy Tymoshchuk",
+   "Claudio Pizarro",
+   "Daniel Van Buyten",
+   "Felipe Santana",
+   "Mitchell Langerak",
+   "Moritz Leitner",
+   "Oliver Kirch",
+   "Sebastian Kehl",
+   "Tom Starke",
+   "Xherdan Shaqiri"
+  ],
+  "quelle_b": "UEFA-Champions-League-Finale 2013",
+  "nur_b": [
+   "Jupp Heynckes",
+   "Jürgen Klopp",
+   "Nicola Rizzoli"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2020",
+  "quelle_a": "2020 UEFA Champions League final",
+  "nur_a": [
+   "Abdou Diallo",
+   "Benjamin Pavard",
+   "Colin Dagba",
+   "Idrissa Gueye",
+   "Javi Martínez",
+   "Joshua Zirkzee",
+   "Lucas Hernandez",
+   "Marcin Bułka",
+   "Mauro Icardi",
+   "Michaël Cuisance",
+   "Mitchel Bakker",
+   "Pablo Sarabia",
+   "Ron-Thorben Hoffmann",
+   "Sergio Rico",
+   "Sven Ulreich",
+   "Álvaro Odriozola"
+  ],
+  "quelle_b": "UEFA-Champions-League-Finale 2020",
+  "nur_b": [
+   "Daniele Orsato",
+   "Hansi Flick",
+   "Thomas Tuchel"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2024",
+  "quelle_a": "2024 UEFA Champions League final",
+  "nur_a": [
+   "Alexander Meyer (footballer, born 1991)",
+   "Andriy Lunin",
+   "Arda Güler",
+   "Aurélien Tchouaméni",
+   "Brahim Díaz",
+   "Dani Ceballos",
+   "David Alaba",
+   "Felix Nmecha",
+   "Fran García (footballer, born 1999)",
+   "Kepa Arrizabalaga",
+   "Kjell Wätjen",
+   "Marcel Lotka",
+   "Marius Wolf",
+   "Niklas Süle",
+   "Salih Özcan",
+   "Youssoufa Moukoko"
+  ],
+  "quelle_b": "UEFA-Champions-League-Finale 2024",
+  "nur_b": [
+   "Carlo Ancelotti",
+   "Edin Terzić",
+   "Slavko Vinčić"
+  ]
  }
 ]

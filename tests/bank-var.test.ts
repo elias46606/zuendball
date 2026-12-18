@@ -78,8 +78,9 @@ describe('Bank', () => {
   it('drei richtige Tipps: einmal pro Spiel mit einem Herz zurück', () => {
     const { r, ids } = spiel(4, 11);
     let t = 2000;
-    const bank = ids[3];
     const st = r.stand().spiel!;
+    // Auf die Bank kommt einer, der den Ball nicht gerade hat (welcher anfängt, hängt vom Zufall und vom Fragenbestand ab)
+    const bank = [...ids].reverse().find((id) => id !== st.z.dran)!;
     st.z = { ...st.z, spieler: st.z.spieler.map((s) => (s.id === bank ? { ...s, herzen: 0 } : s)) };
     // Auf der Bank darf man Lebende nicht tippen lassen, wer lebt, darf nicht tippen
     expect(r.nachricht(ids[0], { t: 'tipp', auf: ids[1] }, t)).toEqual([]);
