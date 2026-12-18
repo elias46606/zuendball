@@ -42,6 +42,13 @@ def U(*qs):
 def kader(de_seite, de_tab, de_kopf, en_seite, en_abschnitt, roh=True):
     return (L(EN, en_seite, 0, 'Player', abschnitt=en_abschnitt), L(DE, de_seite, de_tab, de_kopf, roh=roh))
 
+def anz(r, kopf):
+    """Größte Zahl (bis 3000) in der ersten Spalte, deren Kopf mit kopf beginnt: "324 (12)" = 324, Sortierschlüssel "0 9" = 9."""
+    k = kopf if kopf in r else next((k for k in r if k.startswith(kopf)), None)  # genau zuerst: „Spiele“ soll nicht „Spieler“ treffen
+    if not k: return 0
+    z = [int(x) for x in re.findall(r'\d+', re.sub(r'\[[^\]]*\]', '', r[k][0])) if int(x) <= 3000]
+    return max(z) if z else 0
+
 def katalog(frage):
     # ---------------- Deutschland: Vereine und Wettbewerbe ----------------
     frage('dfb-pokal-sieger', 'Nenn einen Verein, der den DFB-Pokal gewonnen hat', 'kenner', 'verein',
@@ -226,3 +233,58 @@ def katalog(frage):
     ]:
         a, b = kader(de, tab, kopf, en, abschn, False)
         frage(id, text, stufe, 'person', a, b)
+
+    # ---------------- Vereine selbst, Torjäger, Nationalspieler (2026-12-18: „viel mehr Fragen, auch über Clubs, auch schwieriger“) ----------------
+    H = lambda k: (lambda r: anz(r, k) >= 100)
+    for id, verein, de, dt, dk, df, en, et, ek, ef in [
+        ('spieler-bayern', 'den FC Bayern', 'Liste der Fußballspieler des FC Bayern München', 0, 'Spieler', None, 'List of FC Bayern Munich players', 0, 'Player', 'League apps'),
+        ('spieler-bvb', 'Borussia Dortmund', 'Liste der Fußballspieler von Borussia Dortmund', 0, 'Spieler', 'Ligaspiele', 'List of Borussia Dortmund players', 0, 'Player', 'Appearances'),
+        ('spieler-hsv', 'den Hamburger SV', 'Liste der Fußballspieler des Hamburger SV', 0, 'Spieler', 'Spiele', 'List of Hamburger SV players', 0, 'Player', 'Appearances'),
+        ('spieler-werder', 'Werder Bremen', 'Liste der Fußballspieler des SV Werder Bremen', 0, 'Spieler', 'Ligaspiele', 'List of SV Werder Bremen players', 0, 'Name', 'Apps'),
+        ('spieler-gladbach', 'Borussia Mönchengladbach', 'Liste von Fußballspielern von Borussia Mönchengladbach', 0, 'Name', 'Anzahl', 'List of Borussia Mönchengladbach players', 0, 'Player', 'Appearances'),
+        ('spieler-eintracht', 'Eintracht Frankfurt', 'Liste der Fußballspieler von Eintracht Frankfurt', 0, 'Spieler', 'Liga', 'List of Eintracht Frankfurt players', 0, 'Name', 'Competitive appearances'),
+        ('spieler-real', 'Real Madrid', 'Liste von Spielern von Real Madrid', 0, 'Name', 'Einsätze', 'List of Real Madrid CF players', 2, 'Player', 'M'),
+        ('spieler-barca', 'den FC Barcelona', 'Liste der Spieler des FC Barcelona', [0, 1], 'Name', 'Spiele', 'List of FC Barcelona players', 1, 'Name', None),
+        ('spieler-manutd', 'Manchester United', 'Liste der Spieler von Manchester United', 1, 'Spieler', 'Liga', 'List of Manchester United F.C. players (100+ appearances)', 1, 'Name', None),
+        ('spieler-liverpool', 'den FC Liverpool', 'Liste der Spieler des FC Liverpool', 1, 'Spieler', 'Ligaspiele', 'List of Liverpool F.C. players', 1, 'Player', None),
+        ('spieler-arsenal', 'den FC Arsenal', 'Liste von Spielern des FC Arsenal', 0, 'Spieler', 'Spiele', 'List of Arsenal F.C. players', 1, 'Player', None),
+        ('spieler-vfb', 'den VfB Stuttgart', 'Liste der Spieler des VfB Stuttgart', 1, 'Spieler', 'LS', 'List of VfB Stuttgart players', 1, 'Player', 'Appearances'),
+        ('spieler-arminia', 'Arminia Bielefeld', 'Liste der Fußballspieler von Arminia Bielefeld', 0, 'Spieler', 'Spiele', 'List of Arminia Bielefeld players', 0, 'Name', 'Games'),
+        ('spieler-inter', 'Inter Mailand', 'Liste der Spieler von Inter Mailand', 0, 'Spieler', 'Liga', 'List of Inter Milan players', 1, 'Player', 'Appearances'),
+        ('spieler-benfica', 'Benfica Lissabon', 'Liste von Spielern von Benfica Lissabon', 0, 'Spieler', None, 'List of S.L. Benfica players', 1, 'Player', 'Apps'),
+        ('spieler-leeds', 'Leeds United', 'Liste der Spieler von Leeds United', 1, 'Spieler', 'LS', 'List of Leeds United F.C. players', 0, 'Name', 'Appearances'),
+        ('spieler-villa', 'Aston Villa', 'Liste der Spieler von Aston Villa', 1, 'Spieler', 'LS', 'List of Aston Villa F.C. players', 0, 'Name', 'Appearances'),
+        ('spieler-leicester', 'Leicester City', 'Liste der Spieler von Leicester City', 1, 'Spieler', 'LS', 'List of Leicester City F.C. players', 0, 'Name', None),
+    ]:
+        frage(id, f'Nenn einen Spieler mit mindestens 100 Spielen für {verein}', 'kenner', 'person',
+              L(EN, en, et, ek, H(ef) if ef else None), L(DE, de, dt, dk, H(df) if df else None),
+              hinweis='nach den Spielerlisten der Vereine (Liga- bzw. Pflichtspiele); wer in einer Liste fehlt, kann per VAR gelten')
+    for id, land, de, dt, dk, dz, en, et, ek, ez, mind in [
+        ('nati-england', 'englischen', 'Liste der englischen Fußballnationalspieler', 0, 'Name', 'Spiele', 'List of England international footballers', 1, 'Player', 'Caps', 50),
+        ('nati-frankreich', 'französischen', 'Liste der französischen Fußballnationalspieler', range(0, 26), 'Name', 'Spiele', 'List of France international footballers', 1, 'Name', 'Caps', 50),
+        ('nati-italien', 'italienischen', 'Liste der italienischen Fußballnationalspieler', 0, 'Name', 'Spiele', 'List of Italy international footballers', 1, 'Player', 'Caps', 50),
+        ('nati-niederlande', 'niederländischen', 'Liste der niederländischen Fußballnationalspieler', 0, 'Name', 'Spiele', 'List of Netherlands international footballers', range(0, 13), 'name', 'number of caps', 50),
+        ('nati-oesterreich', 'österreichischen', 'Liste der österreichischen Fußballnationalspieler', 0, 'Name', 'Spiele', 'List of Austria international footballers', 1, 'Name', 'Caps', 50),
+        ('nati-schweiz', 'Schweizer', 'Liste der Schweizer Fussballnationalspieler', 0, 'Name', 'Spiele', 'List of Switzerland international footballers', 0, 'Player', 'Caps', 50),
+        ('nati-schottland', 'schottischen', 'Liste der schottischen Fußballnationalspieler', 0, 'Name', 'Einsätze', 'List of Scotland international footballers', 1, 'Player', 'Caps', 40),
+    ]:
+        frage(id, f'Nenn einen {land} Nationalspieler mit {mind}+ Länderspielen', 'nerd', 'person',
+              L(EN, en, et, ek, (lambda z, m: lambda r: anz(r, z) >= m)(ez, mind)), L(DE, de, dt, dk, (lambda z, m: lambda r: anz(r, z) >= m)(dz, mind)), hinweis='Männer')
+    frage('dfb-spielerinnen-50', 'Nenn eine deutsche Nationalspielerin mit 50+ Länderspielen', 'nerd', 'person',
+          L(EN, "List of Germany women's international footballers", 1, 'Player', lambda r: anz(r, 'Caps') >= 50),
+          L(DE, 'Liste der deutschen Fußballnationalspielerinnen', 0, 'Name', lambda r: anz(r, 'Einsätze') >= 50))
+    frage('100-laenderspiele', 'Nenn einen Spieler mit 100+ Länderspielen (egal welches Land)', 'kenner', 'person',
+          L(EN, "List of men's footballers with 100 or more international caps", 1, 'Player'),
+          L(DE, 'Liste der Fußballspieler mit mindestens 100 Länderspielen', 0, 'Spieler'), hinweis='Männer')
+    frage('50-laenderspieltore', 'Nenn einen Spieler mit 50+ Länderspieltoren', 'kenner', 'person',
+          L(EN, "List of men's footballers with 50 or more international goals", 1, 'Player'),
+          L(DE, 'Liste der Fußballspieler mit mindestens 50 Länderspieltoren', 0, 'Spieler'), hinweis='Männer')
+    # Torschützenkönige der Bundesliga stehen schon in baue_fragen.py (Etappe 2).
+    frage('cl-torschuetzenkoenige', 'Nenn einen Torschützenkönig von Landesmeister-Pokal oder Champions League', 'nerd', 'person',
+          L(EN, 'List of UEFA Champions League top scorers', 1, 'Player', alle=True), L(DE, 'Liste der Torschützenkönige der UEFA Champions League', [0, 1], 'Spieler', alle=True),
+          hinweis='je Saison, auch geteilte Titel')
+    frage('el-torschuetzenkoenige', 'Nenn einen Torschützenkönig von UEFA-Pokal oder Europa League', 'nerd', 'person',
+          L(EN, 'List of UEFA Cup and Europa League top scorers', [3, 4, 5], 'Player', alle=True), L(DE, 'Liste der Torschützenkönige der UEFA Europa League', [0, 1], 'Spieler', alle=True),
+          hinweis='je Saison, auch geteilte Titel')
+    frage('ligue1-torschuetzenkoenige', 'Nenn einen Torschützenkönig der französischen Liga', 'nerd', 'person',
+          L(EN, 'List of Ligue 1 top scorers', 1, 'Player', alle=True), L(DE, 'Liste der Torschützenkönige der Ligue 1', 0, 'Bester', alle=True), hinweis='seit 1932/33')
