@@ -2927,6 +2927,34 @@
   "nur_b": []
  },
  {
+  "frage": "portugal-2627-vereine",
+  "quelle_a": "2026–27 Primeira Liga",
+  "nur_a": [],
+  "quelle_b": "Primeira Liga 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "eredivisie-2627-vereine",
+  "quelle_a": "2026–27 Eredivisie",
+  "nur_a": [],
+  "quelle_b": "Eredivisie 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "sueperlig-2627-vereine",
+  "quelle_a": "2026–27 Süper Lig",
+  "nur_a": [],
+  "quelle_b": "Süper Lig 2026/27",
+  "nur_b": []
+ },
+ {
+  "frage": "schottland-2627-vereine",
+  "quelle_a": "2026–27 Scottish Premiership",
+  "nur_a": [],
+  "quelle_b": "Scottish Premiership 2026/27",
+  "nur_b": []
+ },
+ {
   "frage": "cl-2627-ligaphase",
   "quelle_a": "2026–27 UEFA Champions League league phase",
   "nur_a": [
@@ -3143,6 +3171,244 @@
   "nur_a": [],
   "quelle_b": "Fußball-Europameisterschaft 2024/Spanien",
   "nur_b": []
+ },
+ {
+  "frage": "wm2022-frankreich",
+  "quelle_a": "2022 FIFA World Cup squads#France",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022/Frankreich",
+  "nur_b": [
+   "Didier Deschamps",
+   "Franck Raviot",
+   "Guy Stéphan"
+  ]
+ },
+ {
+  "frage": "wm2022-marokko",
+  "quelle_a": "2022 FIFA World Cup squads#Morocco",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022/Marokko",
+  "nur_b": [
+   "Gharib Amzine",
+   "Walid Regragui"
+  ]
+ },
+ {
+  "frage": "wm2018-kroatien",
+  "quelle_a": "2018 FIFA World Cup squads#Croatia",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2018/Kroatien",
+  "nur_b": [
+   "Dražen Ladić",
+   "Ivica Olić",
+   "Marjan Mrmić",
+   "Zlatko Dalić"
+  ]
+ },
+ {
+  "frage": "wm2018-belgien",
+  "quelle_a": "2018 FIFA World Cup squads#Belgium",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2018/Belgien",
+  "nur_b": [
+   "Erwin Lemmens",
+   "Graeme Jones",
+   "Iñaki Bergara",
+   "Roberto Martínez",
+   "Thierry Henry"
+  ]
+ },
+ {
+  "frage": "wm2014-argentinien",
+  "quelle_a": "2014 FIFA World Cup squads#Argentina",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2014/Argentinien",
+  "nur_b": [
+   "Alejandro Sabella"
+  ]
+ },
+ {
+  "frage": "wm2014-niederlande",
+  "quelle_a": "2014 FIFA World Cup squads#Netherlands",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2014/Niederlande",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2014-brasilien",
+  "quelle_a": "2014 FIFA World Cup squads#Brazil",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2014/Brasilien",
+  "nur_b": [
+   "Luiz Felipe Scolari"
+  ]
+ },
+ {
+  "frage": "em2021-italien",
+  "quelle_a": "UEFA Euro 2020 squads#Italy",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2021/Italien",
+  "nur_b": [
+   "Roberto Mancini"
+  ]
+ },
+ {
+  "frage": "em2021-england",
+  "quelle_a": "UEFA Euro 2020 squads#England",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2021/England",
+  "nur_b": [
+   "Gareth Southgate"
+  ]
+ },
+ {
+  "frage": "em2024-england",
+  "quelle_a": "UEFA Euro 2024 squads#England",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024/England",
+  "nur_b": [
+   "Gareth Southgate"
+  ]
+ },
+ {
+  "frage": "wm2026-niederlande",
+  "quelle_a": "2026 FIFA World Cup squads#Netherlands",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Niederlande",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-kroatien",
+  "quelle_a": "2026 FIFA World Cup squads#Croatia",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Kroatien",
+  "nur_b": [
+   "Danijel Subašić",
+   "Dražen Ladić",
+   "Marijan Mrmić",
+   "Vedran Ćorluka",
+   "Zlatko Dalić"
+  ]
+ },
+ {
+  "frage": "wm2026-marokko",
+  "quelle_a": "2026 FIFA World Cup squads#Morocco",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Marokko",
+  "nur_b": [
+   "Mohamed Ouahbi"
+  ]
+ },
+ {
+  "frage": "wm2026-usa",
+  "quelle_a": "2026 FIFA World Cup squads#United States",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Vereinigte Staaten",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-belgien",
+  "quelle_a": "2026 FIFA World Cup squads#Belgium",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Belgien",
+  "nur_b": []
+ },
+ {
+  "frage": "wm2026-japan",
+  "quelle_a": "2026 FIFA World Cup squads#Japan",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Japan",
+  "nur_b": [
+   "Hajime Moriyasu",
+   "Hiroshi Nanami",
+   "Makoto Hasebe",
+   "Ryoichi Maeda",
+   "Shunsuke Nakamura",
+   "Takashi Shimoda",
+   "Toshihide Saitō"
+  ]
+ },
+ {
+  "frage": "wm2026-mexiko",
+  "quelle_a": "2026 FIFA World Cup squads#Mexico",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Mexiko",
+  "nur_b": [
+   "Javier Aguirre"
+  ]
+ },
+ {
+  "frage": "wm2026-oesterreich",
+  "quelle_a": "2026 FIFA World Cup squads#Austria",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2026/Österreich",
+  "nur_b": []
+ },
+ {
+  "frage": "em1988-deutschland",
+  "quelle_a": "UEFA Euro 1988 squads#West Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1988/Deutschland",
+  "nur_b": [
+   "Franz Beckenbauer"
+  ]
+ },
+ {
+  "frage": "em2000-deutschland",
+  "quelle_a": "UEFA Euro 2000 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2000/Deutschland",
+  "nur_b": [
+   "Erich Ribbeck"
+  ]
+ },
+ {
+  "frage": "em2012-deutschland",
+  "quelle_a": "UEFA Euro 2012 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2012/Deutschland",
+  "nur_b": []
+ },
+ {
+  "frage": "em2016-deutschland",
+  "quelle_a": "UEFA Euro 2016 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2016/Deutschland",
+  "nur_b": []
+ },
+ {
+  "frage": "em2021-deutschland",
+  "quelle_a": "UEFA Euro 2020 squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2021/Deutschland",
+  "nur_b": [
+   "Joachim Löw"
+  ]
+ },
+ {
+  "frage": "wm2022-deutschland",
+  "quelle_a": "2022 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2022/Deutschland",
+  "nur_b": [
+   "Andreas Kronenberg",
+   "Danny Röhl",
+   "Hansi Flick",
+   "Marcus Sorg",
+   "Michael Fuchs (Torwarttrainer)"
+  ]
+ },
+ {
+  "frage": "wm2014-deutschland",
+  "quelle_a": "2014 FIFA World Cup squads#Germany",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2014/Deutschland",
+  "nur_b": [
+   "Andreas Köpke",
+   "Hansi Flick",
+   "Joachim Löw",
+   "Oliver Bierhoff"
+  ]
  },
  {
   "frage": "spiel-7-1",
@@ -3429,6 +3695,439 @@
    "Carlo Ancelotti",
    "Edin Terzić",
    "Slavko Vinčić"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-1986",
+  "quelle_a": "1986 FIFA World Cup final",
+  "nur_a": [
+   "Eike Immel",
+   "Luis Islas",
+   "Néstor Clausen",
+   "Oscar Garré",
+   "Pedro Pasculli",
+   "Pierre Littbarski",
+   "Wolfgang Rolff"
+  ],
+  "quelle_b": "Fußball-Weltmeisterschaft 1986/Finalrunde",
+  "nur_b": [
+   "Carlos Bilardo",
+   "Franz Beckenbauer",
+   "Romualdo Arppi Filho"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-1998",
+  "quelle_a": "1998 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 1998/Finalrunde",
+  "nur_b": [
+   "Aimé Jacquet",
+   "Mário Zagallo",
+   "Said Belqola"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2002",
+  "quelle_a": "2002 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2002/Finalrunde",
+  "nur_b": [
+   "Luiz Felipe Scolari",
+   "Pierluigi Collina",
+   "Rudi Völler"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2006",
+  "quelle_a": "2006 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2006/Finalrunde",
+  "nur_b": [
+   "Horacio Elizondo",
+   "Marcello Lippi",
+   "Raymond Domenech"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2010",
+  "quelle_a": "2010 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2010/Finalrunde",
+  "nur_b": [
+   "Bert van Marwijk",
+   "Howard Webb",
+   "Vicente del Bosque"
+  ]
+ },
+ {
+  "frage": "spiel-wm-finale-2018",
+  "quelle_a": "2018 FIFA World Cup final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Weltmeisterschaft 2018/Finalrunde",
+  "nur_b": [
+   "Didier Deschamps",
+   "Néstor Pitana",
+   "Zlatko Dalić"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-1996",
+  "quelle_a": "UEFA Euro 1996 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1996/Finalrunde",
+  "nur_b": [
+   "Berti Vogts",
+   "Dušan Uhrin",
+   "Pierluigi Pairetto"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-2004",
+  "quelle_a": "UEFA Euro 2004 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2004/Finalrunde",
+  "nur_b": [
+   "Luiz Felipe Scolari",
+   "Markus Merk",
+   "Otto Rehhagel"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-2008",
+  "quelle_a": "UEFA Euro 2008 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2008/Finalrunde",
+  "nur_b": [
+   "Joachim Löw",
+   "Luis Aragonés",
+   "Roberto Rosetti"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-2016",
+  "quelle_a": "UEFA Euro 2016 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2016/Finalrunde",
+  "nur_b": [
+   "Didier Deschamps",
+   "Fernando Santos (Fußballtrainer)",
+   "Mark Clattenburg"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-2021",
+  "quelle_a": "UEFA Euro 2020 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2021/Finalrunde",
+  "nur_b": [
+   "Björn Kuipers",
+   "Gareth Southgate",
+   "Roberto Mancini"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-2024",
+  "quelle_a": "UEFA Euro 2024 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 2024/Finalrunde",
+  "nur_b": [
+   "François Letexier",
+   "Gareth Southgate",
+   "Luis de la Fuente (Fußballspieler, 1961)"
+  ]
+ },
+ {
+  "frage": "spiel-em-finale-1980",
+  "quelle_a": "UEFA Euro 1980 final",
+  "nur_a": [],
+  "quelle_b": "Fußball-Europameisterschaft 1980",
+  "nur_b": [
+   "Guy Thys",
+   "Jupp Derwall",
+   "Nicolae Rainea"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2001",
+  "quelle_a": "2001 UEFA Champions League final",
+  "nur_a": [
+   "Andrés Palop",
+   "Bernd Dreher",
+   "Ciriaco Sforza",
+   "Didier Deschamps",
+   "Fábio Aurélio",
+   "Michael Tarnat",
+   "Roque Santa Cruz",
+   "Vicente Rodríguez"
+  ],
+  "quelle_b": "UEFA Champions League 2000/01",
+  "nur_b": [
+   "Dick Jol",
+   "Héctor Cúper",
+   "Ottmar Hitzfeld"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2002",
+  "quelle_a": "2002 UEFA Champions League final",
+  "nur_a": [
+   "Aitor Karanka",
+   "Anel Džaka",
+   "Francisco Pavón",
+   "Frank Juric",
+   "Guti",
+   "Jurica Vranješ",
+   "Pedro Munitis",
+   "Thomas Kleine"
+  ],
+  "quelle_b": "UEFA Champions League 2001/02",
+  "nur_b": [
+   "Klaus Toppmöller",
+   "Urs Meier (Schiedsrichter)",
+   "Vicente del Bosque"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2008",
+  "quelle_a": "2008 UEFA Champions League final",
+  "nur_a": [
+   "Alex (footballer, born June 1982)",
+   "Andriy Shevchenko",
+   "Carlo Cudicini",
+   "Darren Fletcher",
+   "John O'Shea",
+   "Mikaël Silvestre",
+   "Mikel John Obi",
+   "Tomasz Kuszczak"
+  ],
+  "quelle_b": "UEFA Champions League 2007/08",
+  "nur_b": [
+   "Alex Ferguson",
+   "Avram Grant",
+   "Ľuboš Micheľ"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2009",
+  "quelle_a": "2009 UEFA Champions League final",
+  "nur_a": [
+   "Bojan Krkić",
+   "Eiður Guðjohnsen",
+   "Jonny Evans",
+   "José Manuel Pinto",
+   "Marc Muniesa",
+   "Martín Cáceres",
+   "Nani (footballer)",
+   "Rafael (footballer, born 1990)",
+   "Tomasz Kuszczak"
+  ],
+  "quelle_b": "UEFA Champions League 2008/09",
+  "nur_b": [
+   "Alex Ferguson",
+   "Massimo Busacca",
+   "Pep Guardiola"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2010",
+  "quelle_a": "2010 UEFA Champions League final",
+  "nur_a": [
+   "Anatoliy Tymoshchuk",
+   "Andreas Görlitz",
+   "Danijel Pranjić",
+   "Diego Contento",
+   "Francesco Toldo",
+   "Iván Córdoba",
+   "Mario Balotelli",
+   "McDonald Mariga",
+   "Michael Rensing"
+  ],
+  "quelle_b": "UEFA Champions League 2009/10",
+  "nur_b": [
+   "Howard Webb",
+   "José Mourinho",
+   "Louis van Gaal"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2011",
+  "quelle_a": "2011 UEFA Champions League final",
+  "nur_a": [
+   "Adriano (footballer, born 1984)",
+   "Anderson (footballer, born 1988)",
+   "Bojan Krkić",
+   "Chris Smalling",
+   "Darren Fletcher",
+   "Michael Owen",
+   "Oier Olazábal",
+   "Thiago Alcântara",
+   "Tomasz Kuszczak"
+  ],
+  "quelle_b": "UEFA Champions League 2010/11",
+  "nur_b": [
+   "Alex Ferguson",
+   "Pep Guardiola",
+   "Viktor Kassai"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2014",
+  "quelle_a": "2014 UEFA Champions League final",
+  "nur_a": [
+   "Asier Illarramendi",
+   "Cristian Rodríguez",
+   "Dani Aranzubia",
+   "Diego (footballer, born 1985)",
+   "Diego López (footballer, born 3 November 1981)",
+   "Mario Suárez (footballer)",
+   "Pepe (footballer, born 1983)",
+   "Álvaro Arbeloa"
+  ],
+  "quelle_b": "UEFA Champions League 2013/14",
+  "nur_b": [
+   "Björn Kuipers",
+   "Carlo Ancelotti",
+   "Diego Simeone"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2019",
+  "quelle_a": "2019 UEFA Champions League final",
+  "nur_a": [
+   "Adam Lallana",
+   "Alberto Moreno",
+   "Alex Oxlade-Chamberlain",
+   "Ben Davies (footballer, born 1993)",
+   "Caoimhín Kelleher",
+   "Daniel Sturridge",
+   "Davinson Sánchez",
+   "Dejan Lovren",
+   "Erik Lamela",
+   "Juan Foyth",
+   "Kyle Walker-Peters",
+   "Michel Vorm",
+   "Paulo Gazzaniga",
+   "Rhian Brewster",
+   "Serge Aurier",
+   "Simon Mignolet",
+   "Victor Wanyama",
+   "Xherdan Shaqiri"
+  ],
+  "quelle_b": "UEFA Champions League 2018/19",
+  "nur_b": [
+   "Damir Skomina",
+   "Jürgen Klopp",
+   "Mauricio Pochettino"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2022",
+  "quelle_a": "2022 UEFA Champions League final",
+  "nur_a": [
+   "Alex Oxlade-Chamberlain",
+   "Andriy Lunin",
+   "Caoimhín Kelleher",
+   "Curtis Jones (footballer, born 2001)",
+   "Eden Hazard",
+   "Gareth Bale",
+   "Harvey Elliott",
+   "Isco",
+   "James Milner",
+   "Joe Gomez (footballer)",
+   "Joël Matip",
+   "Kostas Tsimikas",
+   "Lucas Vázquez",
+   "Marcelo (footballer, born 1988)",
+   "Marco Asensio",
+   "Mariano Díaz",
+   "Nacho (footballer, born 1990)",
+   "Takumi Minamino"
+  ],
+  "quelle_b": "UEFA Champions League 2021/22",
+  "nur_b": [
+   "Carlo Ancelotti",
+   "Clément Turpin",
+   "Jürgen Klopp"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2023",
+  "quelle_a": "2023 UEFA Champions League final",
+  "nur_a": [
+   "Alex Cordaz",
+   "Aymeric Laporte",
+   "Cole Palmer",
+   "Joaquín Correa",
+   "Julián Alvarez",
+   "Kalvin Phillips",
+   "Kristjan Asllani",
+   "Milan Škriniar",
+   "Máximo Perrone",
+   "Rico Lewis",
+   "Riyad Mahrez",
+   "Roberto Gagliardini",
+   "Samir Handanović",
+   "Scott Carson",
+   "Sergio Gómez (footballer, born 2000)",
+   "Stefan Ortega",
+   "Stefan de Vrij"
+  ],
+  "quelle_b": "UEFA Champions League 2022/23",
+  "nur_b": [
+   "Pep Guardiola",
+   "Simone Inzaghi",
+   "Szymon Marciniak (Schiedsrichter)"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2025",
+  "quelle_a": "2025 UEFA Champions League final",
+  "nur_a": [
+   "Arnau Tenas",
+   "Davide Frattesi",
+   "Ibrahim Mbaye",
+   "Josep Martínez",
+   "Lee Kang-in",
+   "Lucas Beraldo",
+   "Marko Arnautović",
+   "Matvey Safonov",
+   "Mehdi Taremi",
+   "Piotr Zieliński",
+   "Presnel Kimpembe",
+   "Raffaele Di Gennaro",
+   "Stefan de Vrij"
+  ],
+  "quelle_b": "UEFA Champions League 2024/25",
+  "nur_b": [
+   "István Kovács (Schiedsrichter)",
+   "Luis Enrique",
+   "Simone Inzaghi"
+  ]
+ },
+ {
+  "frage": "spiel-cl-finale-2026",
+  "quelle_a": "2026 UEFA Champions League final",
+  "nur_a": [
+   "Christian Nørgaard",
+   "Dro Fernández",
+   "Gabriel Jesus",
+   "Ibrahim Mbaye",
+   "Kepa Arrizabalaga",
+   "Lee Kang-in",
+   "Lucas Chevalier",
+   "Lucas Hernandez",
+   "Max Dowman",
+   "Mikel Merino",
+   "Renato Marin",
+   "Riccardo Calafiori",
+   "Senny Mayulu"
+  ],
+  "quelle_b": "UEFA Champions League 2025/26",
+  "nur_b": [
+   "Daniel Siebert",
+   "Luis Enrique",
+   "Mikel Arteta"
   ]
  }
 ]
